@@ -1,11 +1,17 @@
 import { useState } from 'react'
 import { CheckCircle2 } from 'lucide-react'
-import { NavLink, Navigate } from 'react-router-dom'
+import { NavLink, Navigate, useNavigate } from 'react-router-dom'
 import { useAppData } from '../context/AppDataContext'
 import { Label, TextInput, HelperText } from '../components/FormField'
 
+const ADMIN_EMAILS = (import.meta.env.VITE_ADMIN_EMAILS || '')
+  .split(',')
+  .map((email) => email.trim().toLowerCase())
+  .filter(Boolean)
+
 export default function SignIn() {
   const { user, myProfile, authLoading, signInWithPassword, isAdmin } = useAppData()
+  const navigate = useNavigate()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [errorMessage, setErrorMessage] = useState('')
@@ -18,6 +24,8 @@ export default function SignIn() {
 
     try {
       await signInWithPassword({ email, password })
+      const normalizedEmail = email.trim().toLowerCase()
+      navigate(ADMIN_EMAILS.includes(normalizedEmail) ? '/admin' : '/profile', { replace: true })
     } catch (error) {
       setErrorMessage(error.message || 'Could not sign you in.')
     } finally {
