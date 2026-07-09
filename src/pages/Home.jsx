@@ -88,18 +88,18 @@ export default function Home() {
               approval. Contact info is only exposed inside Fall Ball posts and only to approved coaches and directors.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-            <NavLink
-              to="/signup"
-              className="btn-primary px-6 py-3 text-base"
-            >
-              Create your profile <ArrowRight size={18} />
-            </NavLink>
-            <NavLink
-              to="/how-it-works"
-              className="btn-secondary px-6 py-3 text-base"
-            >
-              How it works
-            </NavLink>
+              <NavLink
+                to="/games"
+                className="btn-primary px-6 py-3 text-base"
+              >
+                Browse the board <ArrowRight size={18} />
+              </NavLink>
+              <NavLink
+                to="/how-it-works"
+                className="btn-secondary px-6 py-3 text-base"
+              >
+                How it works
+              </NavLink>
             </div>
             <div className="mt-8 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
               <Stat value={activeCounts.games} label="Games" />

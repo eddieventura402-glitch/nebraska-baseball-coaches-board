@@ -70,18 +70,20 @@ export default function Navbar() {
             <>
               <NavLink
                 to="/profile"
-                className="flex cursor-pointer items-center gap-2 rounded-md border border-white/10 bg-white/8 px-3 py-2 transition duration-200 hover:bg-white/12"
+                className="flex cursor-pointer items-center gap-2 rounded-md border border-white/10 bg-white/8 px-3 py-2 text-sm font-bold uppercase tracking-[0.08em] transition duration-200 hover:bg-white/12"
               >
                 <ProfileColorTag color={me?.profileColor || '#1E3A8A'} name={isAdmin ? 'Admin' : me?.name} size="sm" />
+                <span>{isAdmin ? 'Admin Account' : 'My Profile'}</span>
               </NavLink>
               <button
                 type="button"
                 onClick={logout}
                 aria-label="Log out"
                 title="Log out"
-                className="cursor-pointer rounded-md p-2 text-white/60 transition duration-200 hover:bg-white/10 hover:text-white"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-md border border-white/10 px-3 py-2 text-sm font-bold uppercase tracking-[0.08em] text-white/72 transition duration-200 hover:bg-white/10 hover:text-white"
               >
                 <LogOut size={16} />
+                <span>Log Out</span>
               </button>
             </>
           ) : (

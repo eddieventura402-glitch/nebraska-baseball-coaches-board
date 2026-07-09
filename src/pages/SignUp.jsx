@@ -131,81 +131,8 @@ export default function SignUp() {
     return <Navigate to="/admin" replace />
   }
 
-  if (submitted || isPending) {
-    const activeProfile = submitted || myProfile
-    return (
-      <div className="mx-auto max-w-2xl px-4 py-16 text-center sm:px-6">
-        <div className="panel rounded-xl p-8">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-lg bg-[var(--color-primary)]/10">
-            <CheckCircle2 size={28} className="text-[var(--color-primary)]" />
-          </div>
-          <h1 className="mt-4 text-3xl font-extrabold text-[var(--color-fg)]">
-            {activeProfile?.role === 'admin' ? 'Admin account created' : 'Submitted for approval'}
-          </h1>
-          <p className="mt-3 text-gray-600">
-            {activeProfile?.role === 'admin'
-              ? <>Thanks, {activeProfile?.name}. Your admin account for <strong>{activeProfile?.teamName}</strong> is ready.</>
-              : <>Thanks, {activeProfile?.name}. Your profile for <strong>{activeProfile?.teamName}</strong> is now in the admin queue. You'll be able to post and appear in search once it's approved.</>}
-          </p>
-          <p className="mt-4 text-sm text-gray-500">
-            {activeProfile?.role === 'admin'
-              ? 'This account is treated as the initial board administrator and does not appear in the coach directory.'
-              : 'An admin will review the team link you submitted, like a USSSA page, Facebook page, or team website, before approving. Your contact info stays hidden from anyone who is not approved.'}
-          </p>
-          <div className="mt-6 flex justify-center gap-3">
-            {activeProfile?.role === 'admin' ? (
-              <NavLink to="/admin" className="btn-primary px-5 py-3 text-base">
-                Open admin
-              </NavLink>
-            ) : (
-              <NavLink to="/profile" className="btn-primary px-5 py-3 text-base">
-                View profile
-              </NavLink>
-            )}
-            <NavLink to="/games" className="btn-secondary px-5 py-3 text-base">
-              Browse board
-            </NavLink>
-          </div>
-        </div>
-      </div>
-    )
-  }
-
-  if (isApprovedMember && myProfile) {
-    return (
-      <div className="mx-auto max-w-2xl px-4 py-16 text-center sm:px-6">
-        <div className="panel rounded-xl p-8">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-lg bg-[var(--color-primary)]/10">
-            <CheckCircle2 size={28} className="text-[var(--color-primary)]" />
-          </div>
-          <h1 className="mt-4 text-3xl font-extrabold text-[var(--color-fg)]">
-            {myProfile.role === 'admin' ? 'Admin account active' : 'You are approved'}
-          </h1>
-          <p className="mt-3 text-gray-600">
-            {myProfile.role === 'admin'
-              ? <>Your admin account for <strong>{myProfile.teamName}</strong> is already active.</>
-              : <>Your coach profile for <strong>{myProfile.teamName}</strong> is already active. You can post to the board and use approved-member areas now.</>}
-          </p>
-          <p className="mt-4 text-sm text-gray-500">
-            There is nothing else to fill out here because this account has already been set up.
-          </p>
-          <div className="mt-6 flex justify-center gap-3">
-            {myProfile.role === 'admin' ? (
-              <NavLink to="/admin" className="btn-primary px-5 py-3 text-base">
-                Open admin
-              </NavLink>
-            ) : (
-              <NavLink to="/profile" className="btn-primary px-5 py-3 text-base">
-                My profile
-              </NavLink>
-            )}
-            <NavLink to="/games" className="btn-secondary px-5 py-3 text-base">
-              Browse board
-            </NavLink>
-          </div>
-        </div>
-      </div>
-    )
+  if (user && isApprovedMember && myProfile) {
+    return <Navigate to="/profile" replace />
   }
 
   if (!user) {
@@ -271,6 +198,46 @@ export default function SignUp() {
             </p>
           )}
         </form>
+      </div>
+    )
+  }
+
+  if (submitted || isPending) {
+    const activeProfile = submitted || myProfile
+    return (
+      <div className="mx-auto max-w-2xl px-4 py-16 text-center sm:px-6">
+        <div className="panel rounded-xl p-8">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-lg bg-[var(--color-primary)]/10">
+            <CheckCircle2 size={28} className="text-[var(--color-primary)]" />
+          </div>
+          <h1 className="mt-4 text-3xl font-extrabold text-[var(--color-fg)]">
+            {activeProfile?.role === 'admin' ? 'Admin account created' : 'Submitted for approval'}
+          </h1>
+          <p className="mt-3 text-gray-600">
+            {activeProfile?.role === 'admin'
+              ? <>Thanks, {activeProfile?.name}. Your admin account for <strong>{activeProfile?.teamName}</strong> is ready.</>
+              : <>Thanks, {activeProfile?.name}. Your profile for <strong>{activeProfile?.teamName}</strong> is now in the admin queue. You'll be able to post and appear in search once it's approved.</>}
+          </p>
+          <p className="mt-4 text-sm text-gray-500">
+            {activeProfile?.role === 'admin'
+              ? 'This account is treated as the initial board administrator and does not appear in the coach directory.'
+              : 'An admin will review the team link you submitted, like a USSSA page, Facebook page, or team website, before approving. Your contact info stays hidden from anyone who is not approved.'}
+          </p>
+          <div className="mt-6 flex justify-center gap-3">
+            {activeProfile?.role === 'admin' ? (
+              <NavLink to="/admin" className="btn-primary px-5 py-3 text-base">
+                Open admin
+              </NavLink>
+            ) : (
+              <NavLink to="/profile" className="btn-primary px-5 py-3 text-base">
+                View profile
+              </NavLink>
+            )}
+            <NavLink to="/games" className="btn-secondary px-5 py-3 text-base">
+              Browse board
+            </NavLink>
+          </div>
+        </div>
       </div>
     )
   }

@@ -194,13 +194,23 @@ export function AppDataProvider({ children }) {
 
     if (error) throw error
 
-    setApprovedProfiles((data || []).map(camelizeProfile))
+    setApprovedProfiles(
+      (data || [])
+        .map(camelizeProfile)
+        .filter((profile) => !isBootstrapAdminEmail(profile?.email))
+    )
   }, [])
 
   const loadSelfProfile = useCallback(async (activeUser) => {
     if (!supabase || !activeUser) {
       setMyProfile(null)
       return null
+    }
+
+    if (isBootstrapAdminEmail(activeUser.email)) {
+      const adminProfile = buildVirtualAdminProfile(activeUser)
+      setMyProfile(adminProfile)
+      return adminProfile
     }
 
     const { data, error } = await supabase
@@ -210,12 +220,6 @@ export function AppDataProvider({ children }) {
       .maybeSingle()
 
     if (error) throw error
-
-    if (!data && isBootstrapAdminEmail(activeUser.email)) {
-      const adminProfile = buildVirtualAdminProfile(activeUser)
-      setMyProfile(adminProfile)
-      return adminProfile
-    }
 
     const profile = camelizeProfile(data)
     setMyProfile(profile)
@@ -237,8 +241,9 @@ export function AppDataProvider({ children }) {
     if (error) throw error
 
     const profiles = (data || []).map(camelizeProfile)
-    setPendingProfiles(profiles.filter((entry) => entry.status === 'pending'))
-    setBannedProfiles(profiles.filter((entry) => entry.status === 'banned'))
+    const visibleProfiles = profiles.filter((entry) => !isBootstrapAdminEmail(entry?.email))
+    setPendingProfiles(visibleProfiles.filter((entry) => entry.status === 'pending'))
+    setBannedProfiles(visibleProfiles.filter((entry) => entry.status === 'banned'))
   }, [])
 
   const refreshAllData = useCallback(async (activeUser = user) => {

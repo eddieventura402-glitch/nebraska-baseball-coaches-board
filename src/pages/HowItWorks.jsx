@@ -60,10 +60,10 @@ export default function HowItWorks() {
       </div>
 
       <NavLink
-        to="/signup"
+        to="/games"
         className="btn-primary mt-8"
       >
-        Create your profile <ArrowRight size={16} />
+        View the board <ArrowRight size={16} />
       </NavLink>
     </div>
   )

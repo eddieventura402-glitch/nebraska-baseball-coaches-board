@@ -1,5 +1,4 @@
 import { Phone, MessageSquareText, Mail, Lock } from 'lucide-react'
-import { NavLink } from 'react-router-dom'
 import Modal from './Modal'
 import Badge from './Badge'
 import ProfileColorTag from './ProfileColorTag'
@@ -76,10 +75,6 @@ export default function PostDetailModal({ post, profile, title, badges = [], chi
             <Lock size={16} className="mt-0.5 shrink-0 text-gray-400" />
             <p className="text-sm text-gray-500">
               Contact info is only available on approved Fall Ball posts, and only to approved coaches or directors.
-              {' '}
-              <NavLink to="/signup" onClick={onClose} className="cursor-pointer font-bold text-[var(--color-primary)] hover:underline">
-                Create a profile
-              </NavLink>
             </p>
           </div>
         )}

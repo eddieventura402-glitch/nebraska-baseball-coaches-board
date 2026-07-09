@@ -106,13 +106,6 @@ export default function SignIn() {
         <button type="submit" disabled={submitting} className="btn-primary w-full py-3 text-base disabled:opacity-60">
           {submitting ? 'Signing in...' : 'Sign in'}
         </button>
-
-        <p className="text-center text-sm text-gray-500">
-          Need a new account?{' '}
-          <NavLink to="/signup" className="font-bold text-[var(--color-primary)] hover:underline">
-            Sign up
-          </NavLink>
-        </p>
       </form>
     </div>
   )
