@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Barlow Condensed", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+
+  --color-primary: #0f1b2d;
+  --color-primary-on: #FFFFFF;
+  --color-secondary: #304766;
+  --color-accent: #d61f2c;
+  --color-bg: #f3f5f8;
+  --color-fg: #102033;
+  --color-muted: #edf1f6;
+  --color-border: #d4dce7;
+  --color-destructive: #c0362c;
+  --color-ring: #1d4ed8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-fg);
+  position: relative;
+  min-width: 320px;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(243, 245, 248, 0.98)),
+    linear-gradient(90deg, rgba(214,31,44,0.035) 0, transparent 16%, transparent 84%, rgba(15,27,45,0.05) 100%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+.seam-pattern {
+  background-image:
+    linear-gradient(90deg, rgba(15, 27, 45, 0.03) 0 1px, transparent 1px 100%),
+    linear-gradient(180deg, rgba(15, 27, 45, 0.025) 0 1px, transparent 1px 100%);
+  background-size: 24px 24px;
+}
+
+h1, h2, .font-heading {
+  font-family: var(--font-heading);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 2px;
+}
+
+button,
+a,
+input,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 sm:py-10;
+  }
+
+  .panel {
+    @apply border border-[var(--color-border)] bg-white shadow-[0_12px_32px_rgba(16,32,51,0.08)];
+  }
+
+  .btn-primary {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-md bg-[var(--color-accent)] px-4 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-white shadow-[0_10px_24px_rgba(214,31,44,0.22)] transition duration-200 hover:-translate-y-0.5 hover:bg-[#ba1824];
+  }
+
+  .btn-secondary {
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-md border border-[var(--color-border)] bg-white px-4 py-2.5 text-sm font-bold uppercase tracking-[0.08em] text-[var(--color-primary)] transition duration-200 hover:-translate-y-0.5 hover:border-[var(--color-secondary)] hover:bg-[var(--color-muted)];
+  }
+
+  .field-control {
+    @apply min-h-11 rounded-md border border-[var(--color-border)] bg-white px-4 py-2.5 text-base text-[var(--color-fg)] transition duration-200 placeholder:text-gray-400 focus:border-[var(--color-secondary)] focus:outline-none focus:ring-3 focus:ring-[var(--color-secondary)]/14;
+  }
+
+  .glass-tint {
+    background: linear-gradient(180deg, rgba(255,255,255,1), rgba(248,249,251,1));
+  }
+
+  .post-card {
+    @apply overflow-hidden rounded-lg border border-[var(--color-border)] bg-white shadow-[0_16px_40px_rgba(16,32,51,0.08)];
+  }
+
+  .post-chip {
+    @apply inline-flex items-center rounded-full border border-[var(--color-border)] bg-[var(--color-muted)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--color-secondary)];
+  }
+
+  .meta-row {
+    @apply flex items-start gap-2 text-sm leading-6 text-[color:rgba(16,32,51,0.74)];
+  }
+
+  .section-kicker {
+    @apply text-[11px] font-bold uppercase tracking-[0.18em] text-[var(--color-accent)];
+  }
+
+  .sports-stat {
+    @apply rounded-md border border-[var(--color-border)] bg-white px-4 py-3 shadow-[0_8px_20px_rgba(16,32,51,0.05)];
+  }
+}
