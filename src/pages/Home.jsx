@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import { ClipboardList, Trophy, ArrowRight, MapPin, Search, Newspaper, UserRoundPlus } from 'lucide-react'
+import { ClipboardList, Trophy, ArrowRight, Newspaper, UserRoundPlus } from 'lucide-react'
 import { useAppData } from '../context/AppDataContext'
 import BaseballIcon from '../components/BaseballIcon'
 
@@ -36,6 +36,31 @@ const CATEGORIES = [
 
 export default function Home() {
   const { gamePosts, fallBallPosts, tryoutPosts, tournamentPosts } = useAppData()
+  const previewItems = [
+    ...gamePosts.map((post) => ({
+      id: `game-${post.id}`,
+      title: `Game post${post.ageGroup ? ` · ${post.ageGroup}` : ''}`,
+      meta: [post.region, post.city].filter(Boolean).join(' · ') || 'Approved board post',
+    })),
+    ...fallBallPosts.map((post) => ({
+      id: `fallball-${post.id}`,
+      title: `Fall ball opening${post.ageGroup ? ` · ${post.ageGroup}` : ''}`,
+      meta: [post.region, post.city].filter(Boolean).join(' · ') || 'Approved board post',
+    })),
+    ...tryoutPosts.map((post) => ({
+      id: `tryout-${post.id}`,
+      title: `Tryout post${post.ageGroup ? ` · ${post.ageGroup}` : ''}`,
+      meta: [post.city, post.complexName].filter(Boolean).join(' · ') || 'Approved board post',
+    })),
+    ...tournamentPosts.map((post) => ({
+      id: `tournament-${post.id}`,
+      title: post.title || `Tournament post${post.ageGroup ? ` · ${post.ageGroup}` : ''}`,
+      meta: [post.city, post.expirationDate ? `Closes ${post.expirationDate}` : null].filter(Boolean).join(' · ') || 'Approved board post',
+    })),
+  ]
+    .filter(Boolean)
+    .slice(0, 3)
+
   const activeCounts = {
     games: gamePosts.filter((p) => p.status === 'active').length,
     'fall-ball': fallBallPosts.filter((p) => p.status === 'active').length,
@@ -95,9 +120,13 @@ export default function Home() {
               </div>
             </div>
             <div className="space-y-3 p-4">
-              <PreviewRow icon={Search} title="13U AA needs a Sunday scrimmage" meta="Lincoln/Southeast · Densmore Park" />
-              <PreviewRow icon={MapPin} title="12U AAA tournament needs 2 teams" meta="Omaha Metro · closes Friday" />
-              <PreviewRow icon={ClipboardList} title="10U tryout posted for next week" meta="Central · coach verified" />
+              {previewItems.length ? (
+                previewItems.map((item) => (
+                  <PreviewRow key={item.id} title={item.title} meta={item.meta} />
+                ))
+              ) : (
+                <EmptyPreview />
+              )}
             </div>
           </div>
         </div>
@@ -149,18 +178,29 @@ function Stat({ value, label }) {
   )
 }
 
-function PreviewRow({ icon: Icon, title, meta }) {
+function PreviewRow({ title, meta }) {
   return (
     <div className="rounded-md border border-[var(--color-border)] bg-white p-4">
       <div className="flex gap-3">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-[var(--color-muted)] text-[var(--color-primary)]">
-          <Icon size={18} />
+          <Newspaper size={18} />
         </span>
         <div>
           <p className="font-bold leading-snug text-[var(--color-fg)]">{title}</p>
           <p className="mt-1 text-sm text-gray-500">{meta}</p>
         </div>
       </div>
+    </div>
+  )
+}
+
+function EmptyPreview() {
+  return (
+    <div className="rounded-md border border-dashed border-[var(--color-border)] bg-white/80 p-5">
+      <p className="text-sm font-bold uppercase tracking-[0.14em] text-[var(--color-fg)]">No live posts yet</p>
+      <p className="mt-2 text-sm leading-6 text-gray-600">
+        Once approved coaches and directors begin posting, open opportunities will appear here automatically.
+      </p>
     </div>
   )
 }

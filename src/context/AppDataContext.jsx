@@ -122,7 +122,7 @@ function buildMockState() {
   const approvedProfiles = initialApprovedProfiles
   const pendingProfiles = initialPendingProfiles
   const bannedProfiles = []
-  const currentProfileId = initialApprovedProfiles[0]?.id ?? null
+  const currentProfileId = null
 
   const profileLookup = new Map(
     [...approvedProfiles, ...pendingProfiles, ...bannedProfiles].map((profile) => [profile.id, profile])
@@ -131,7 +131,7 @@ function buildMockState() {
   return {
     session: null,
     user: null,
-    myProfile: approvedProfiles[0] || null,
+    myProfile: null,
     approvedProfiles,
     pendingProfiles,
     bannedProfiles,
@@ -140,7 +140,7 @@ function buildMockState() {
     tryoutPosts: initialTryoutPosts,
     tournamentPosts: initialTournamentPosts,
     fallBallPosts: initialFallBallPosts,
-    isApprovedMember: true,
+    isApprovedMember: false,
     isAdmin: false,
     isPending: false,
     authLoading: false,
