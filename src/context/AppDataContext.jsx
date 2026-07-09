@@ -359,8 +359,17 @@ export function AppDataProvider({ children }) {
 
     if (error) throw error
 
+    const nextSession = data.session || null
+    const nextUser = data.user || nextSession?.user || null
+
+    setSession(nextSession)
+    setUser(nextUser)
+    setAuthLoading(false)
+
+    await refreshAllData(nextUser)
+
     return data
-  }, [])
+  }, [refreshAllData])
 
   const signUpWithPassword = useCallback(async ({ email, password }) => {
     if (!supabase) return null
@@ -451,6 +460,13 @@ export function AppDataProvider({ children }) {
     if (!supabase) return
     const { error } = await supabase.auth.signOut()
     if (error) throw error
+    setSession(null)
+    setUser(null)
+    setMyProfile(null)
+    setPendingProfiles([])
+    setBannedProfiles([])
+    setAuthLoading(false)
+    setDataLoading(false)
   }, [])
 
   const mockValue = useMemo(() => {

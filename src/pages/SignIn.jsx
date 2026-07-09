@@ -23,7 +23,13 @@ export default function SignIn() {
     setErrorMessage('')
 
     try {
-      await signInWithPassword({ email, password })
+      const result = await signInWithPassword({ email, password })
+      const nextUser = result?.user || result?.session?.user || null
+
+      if (!nextUser) {
+        throw new Error('Sign-in did not complete. Check your email/password and try again.')
+      }
+
       const normalizedEmail = email.trim().toLowerCase()
       navigate(ADMIN_EMAILS.includes(normalizedEmail) ? '/admin' : '/profile', { replace: true })
     } catch (error) {
@@ -83,7 +89,7 @@ export default function SignIn() {
         Sign in with your email and password.
       </p>
 
-      <form onSubmit={handleSubmit} className="panel mt-8 space-y-5 rounded-xl p-6 sm:p-8">
+      <form onSubmit={handleSubmit} className="panel mt-8 space-y-5 rounded-xl p-6 sm:p-8" noValidate>
         <div>
           <Label htmlFor="signinEmail" required>Email address</Label>
           <TextInput

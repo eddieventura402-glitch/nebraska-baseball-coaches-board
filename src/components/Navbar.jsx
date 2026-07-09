@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { NavLink } from 'react-router-dom'
+import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { Menu, X, ShieldCheck, LogOut, Home } from 'lucide-react'
 import { useAppData } from '../context/AppDataContext'
 import ProfileColorTag from './ProfileColorTag'
@@ -15,8 +15,11 @@ const LINKS = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
+  const navigate = useNavigate()
+  const location = useLocation()
   const { user, myProfile, pendingProfiles, logout, isApprovedMember, isAdmin } = useAppData()
   const signedIn = !!user
+  const onAuthPage = location.pathname === '/signin' || location.pathname === '/signup'
   const me = myProfile || (isAdmin && user ? {
     name: 'Admin',
     profileColor: '#1E3A8A',
@@ -86,19 +89,24 @@ export default function Navbar() {
                 <span>Log Out</span>
               </button>
             </>
-          ) : (
+          ) : !onAuthPage ? (
             <div className="flex items-center gap-2">
-              <NavLink
-                to="/signin"
+              <button
+                type="button"
+                onClick={() => navigate('/signin')}
                 className="inline-flex min-h-10 items-center rounded-md border border-white/16 px-4 py-2 text-sm font-bold uppercase tracking-[0.08em] text-white/82 transition duration-200 hover:bg-white/10 hover:text-white"
               >
                 Sign In
-              </NavLink>
-              <NavLink to="/signup" className="btn-primary">
+              </button>
+              <button
+                type="button"
+                onClick={() => navigate('/signup')}
+                className="btn-primary"
+              >
                 Sign Up
-              </NavLink>
+              </button>
             </div>
-          )}
+          ) : null}
         </div>
 
         <button
@@ -129,16 +137,30 @@ export default function Navbar() {
               <NavLink to="/profile" className={linkClass} onClick={() => setOpen(false)}>
                 {isAdmin ? 'Admin Account' : 'My Profile'}
               </NavLink>
-            ) : (
+            ) : !onAuthPage ? (
               <>
-                <NavLink to="/signin" className={linkClass} onClick={() => setOpen(false)}>
+                <button
+                  type="button"
+                  className={`${linkClass({ isActive: false })} text-left`}
+                  onClick={() => {
+                    setOpen(false)
+                    navigate('/signin')
+                  }}
+                >
                   Sign In
-                </NavLink>
-                <NavLink to="/signup" className={linkClass} onClick={() => setOpen(false)}>
+                </button>
+                <button
+                  type="button"
+                  className={`${linkClass({ isActive: false })} text-left`}
+                  onClick={() => {
+                    setOpen(false)
+                    navigate('/signup')
+                  }}
+                >
                   Sign Up
-                </NavLink>
+                </button>
               </>
-            )}
+            ) : null}
             {signedIn && (
               <button
                 type="button"
