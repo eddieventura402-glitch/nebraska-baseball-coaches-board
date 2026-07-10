@@ -1,16 +1,22 @@
 import { useId, useMemo, useState } from 'react'
 import { TextInput } from './FormField'
-import { EXISTING_TEAMS } from '../data/mockData'
+import { useAppData } from '../context/AppDataContext'
 
 export default function TeamAutocomplete({ value, onChange, placeholder = 'Start typing your team name...' }) {
+  const { approvedProfiles } = useAppData()
   const [open, setOpen] = useState(false)
   const listboxId = useId()
+
+  const existingTeams = useMemo(
+    () => Array.from(new Set(approvedProfiles.map((p) => p.teamName).filter(Boolean))),
+    [approvedProfiles]
+  )
 
   const suggestions = useMemo(() => {
     if (!value || value.trim().length < 2) return []
     const q = value.trim().toLowerCase()
-    return EXISTING_TEAMS.filter((t) => t.toLowerCase().includes(q)).slice(0, 6)
-  }, [value])
+    return existingTeams.filter((t) => t.toLowerCase().includes(q)).slice(0, 6)
+  }, [value, existingTeams])
 
   return (
     <div className="relative">

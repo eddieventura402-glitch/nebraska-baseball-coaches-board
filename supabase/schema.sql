@@ -289,14 +289,17 @@ on public.posts
 for insert
 to authenticated
 with check (
-  exists (
-    select 1
-    from public.profiles
-    where id = auth.uid()
-      and status = 'approved'
-      and role in ('coach', 'director', 'admin')
+  profile_id = auth.uid()
+  and (
+    public.is_admin(auth.uid())
+    or exists (
+      select 1
+      from public.profiles
+      where id = auth.uid()
+        and status = 'approved'
+        and role in ('coach', 'director', 'admin')
+    )
   )
-  and profile_id = auth.uid()
 );
 
 drop policy if exists "posts_update_owner_or_admin" on public.posts;

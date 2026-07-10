@@ -1,19 +1,26 @@
 import { useId, useMemo, useState } from 'react'
 import { Search, X } from 'lucide-react'
-import { AGE_GROUPS, DIVISIONS, REGIONS, EXISTING_TEAMS } from '../data/mockData'
+import { AGE_GROUPS, DIVISIONS, REGIONS } from '../data/mockData'
+import { useAppData } from '../context/AppDataContext'
 import { Select } from './FormField'
 
 const emptyFilters = { ageGroup: '', division: '', region: '', city: '' }
 
 export default function SearchFilterBar({ query, onQueryChange, filters, onFiltersChange }) {
+  const { approvedProfiles } = useAppData()
   const [open, setOpen] = useState(false)
   const listboxId = useId()
+
+  const existingTeams = useMemo(
+    () => Array.from(new Set(approvedProfiles.map((p) => p.teamName).filter(Boolean))),
+    [approvedProfiles]
+  )
 
   const suggestions = useMemo(() => {
     if (!query || query.trim().length < 2) return []
     const q = query.trim().toLowerCase()
-    return EXISTING_TEAMS.filter((t) => t.toLowerCase().includes(q)).slice(0, 6)
-  }, [query])
+    return existingTeams.filter((t) => t.toLowerCase().includes(q)).slice(0, 6)
+  }, [query, existingTeams])
 
   const activeCount = Object.values(filters).filter(Boolean).length
 

@@ -2,13 +2,19 @@ export function filterPosts(posts, { query, filters, profileById }) {
   const q = query?.trim().toLowerCase()
 
   return posts.filter((post) => {
+    const profile = profileById(post.profileId)
+    // Tryout/tournament posts don't collect their own division/region/city — fall back to the poster's
+    // profile so those filters aren't silent no-ops on feeds where the post itself lacks the field.
+    const division = post.division ?? profile?.division
+    const region = post.region ?? profile?.region
+    const city = post.city ?? profile?.city
+
     if (filters.ageGroup && post.ageGroup !== filters.ageGroup) return false
-    if (filters.division && post.division && post.division !== filters.division) return false
-    if (filters.region && post.region && post.region !== filters.region) return false
-    if (filters.city && post.city && !post.city.toLowerCase().includes(filters.city.toLowerCase())) return false
+    if (filters.division && division !== filters.division) return false
+    if (filters.region && region !== filters.region) return false
+    if (filters.city && !(city ?? '').toLowerCase().includes(filters.city.toLowerCase())) return false
 
     if (q) {
-      const profile = profileById(post.profileId)
       const haystack = `${profile?.teamName ?? ''} ${profile?.name ?? ''}`.toLowerCase()
       if (!haystack.includes(q)) return false
     }
