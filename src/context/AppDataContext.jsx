@@ -246,7 +246,7 @@ export function AppDataProvider({ children }) {
     setBannedProfiles(visibleProfiles.filter((entry) => entry.status === 'banned'))
   }, [])
 
-  const refreshAllData = useCallback(async (activeUser = user) => {
+  const refreshAllData = useCallback(async (activeUser = null) => {
     if (!supabaseConfigured) return
 
     const requestId = ++refreshRequestRef.current
@@ -308,7 +308,7 @@ export function AppDataProvider({ children }) {
         setDataLoading(false)
       }
     }
-  }, [loadAdminProfiles, loadDirectoryProfiles, loadPosts, loadSelfProfile, user])
+  }, [loadAdminProfiles, loadDirectoryProfiles, loadPosts, loadSelfProfile])
 
   useEffect(() => {
     if (!supabaseConfigured || !supabase) return undefined
