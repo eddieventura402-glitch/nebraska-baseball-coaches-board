@@ -167,6 +167,8 @@ create or replace function public.is_admin(user_id uuid)
 returns boolean
 language sql
 stable
+security definer
+set search_path = public
 as $$
   select exists (
     select 1
@@ -179,6 +181,26 @@ as $$
       and lower(email) = 'eddie.ventura402@gmail.com'
   );
 $$;
+
+grant execute on function public.is_admin(uuid) to authenticated, anon;
+
+create or replace function public.is_approved_member(user_id uuid)
+returns boolean
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select exists (
+    select 1
+    from public.profiles
+    where id = user_id
+      and status = 'approved'
+      and role in ('coach', 'director', 'admin')
+  );
+$$;
+
+grant execute on function public.is_approved_member(uuid) to authenticated, anon;
 
 create or replace function public.review_profile(profile_id uuid, next_status public.profile_status)
 returns public.profiles
@@ -225,13 +247,7 @@ for select
 to authenticated
 using (
   status = 'approved'
-  and exists (
-    select 1
-    from public.profiles viewer
-    where viewer.id = auth.uid()
-      and viewer.status = 'approved'
-      and viewer.role in ('coach', 'director', 'admin')
-  )
+  and public.is_approved_member(auth.uid())
 );
 
 drop policy if exists "profiles_insert_self" on public.profiles;
@@ -290,16 +306,7 @@ for insert
 to authenticated
 with check (
   profile_id = auth.uid()
-  and (
-    public.is_admin(auth.uid())
-    or exists (
-      select 1
-      from public.profiles
-      where id = auth.uid()
-        and status = 'approved'
-        and role in ('coach', 'director', 'admin')
-    )
-  )
+  and (public.is_admin(auth.uid()) or public.is_approved_member(auth.uid()))
 );
 
 drop policy if exists "posts_update_owner_or_admin" on public.posts;
