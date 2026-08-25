@@ -133,9 +133,28 @@
     );
     btn.type = "button";
     btn.addEventListener("click", function () {
+      selectAppPanel("drills");
       openGlossaryItem(key);
     });
     return btn;
+  }
+
+  function selectAppPanel(name) {
+    document.querySelectorAll(".app-tab").forEach(function (tab) {
+      tab.setAttribute("aria-selected", tab.dataset.panel === name ? "true" : "false");
+    });
+    document.querySelectorAll(".app-panel").forEach(function (panel) {
+      panel.classList.toggle("is-active", panel.dataset.panel === name);
+    });
+    window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  function buildAppTabs() {
+    document.querySelectorAll(".app-tab").forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        selectAppPanel(tab.dataset.panel);
+      });
+    });
   }
 
   function buildDayTabs() {
@@ -261,6 +280,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    buildAppTabs();
     buildDayTabs();
     buildWeekTable();
     buildGlossary();

@@ -12,136 +12,148 @@
 </head>
 <body>
 
+<div class="bg-decor" aria-hidden="true">
+  <span class="blob blob-a"></span>
+  <span class="blob blob-b"></span>
+  <span class="blob blob-c"></span>
+  <span class="blob blob-d"></span>
+</div>
+
 <header class="site-header">
   <div class="wrap header-inner">
     <div class="brand">
       <span class="brand-badge">⚽</span>
       <div>
-        <p class="brand-title">Midfielder &amp; Winger Training Guide</p>
-        <p class="brand-subtitle">A weekly plan players, coaches, and parents can follow together</p>
+        <p class="brand-title">Midfielder &amp; Winger Guide</p>
+        <p class="brand-subtitle">For players, coaches &amp; parents</p>
       </div>
     </div>
-    <nav class="site-nav" aria-label="Section navigation">
-      <a href="#audience">Who this is for</a>
-      <a href="#daily">Daily habits</a>
-      <a href="#warmup">Warm-up</a>
-      <a href="#schedule">Weekly schedule</a>
-      <a href="#glossary">Drill guide</a>
+  </div>
+  <div class="wrap">
+    <nav class="app-tabs" role="tablist" aria-label="Guide sections">
+      <button class="app-tab" type="button" role="tab" data-panel="overview" aria-selected="true">Overview</button>
+      <button class="app-tab" type="button" role="tab" data-panel="daily" aria-selected="false">Daily</button>
+      <button class="app-tab" type="button" role="tab" data-panel="warmup" aria-selected="false">Warm-Up</button>
+      <button class="app-tab" type="button" role="tab" data-panel="schedule" aria-selected="false">Schedule</button>
+      <button class="app-tab" type="button" role="tab" data-panel="drills" aria-selected="false">Drills</button>
     </nav>
   </div>
 </header>
 
-<main>
+<main class="wrap app-main">
 
-  <section class="hero">
-    <div class="wrap">
+  <!-- OVERVIEW -->
+  <section class="app-panel is-active" id="panel-overview" data-panel="overview">
+    <div class="hero-glass">
       <p class="eyebrow">Position focus: Midfielder / Winger</p>
-      <h1>One schedule. Three people to keep on the same page.</h1>
+      <h1>One schedule. Three people, same page.</h1>
       <p class="hero-lede">
-        This guide turns a week of midfielder &amp; winger training into something everyone can actually use —
-        the player knows what to do, the coach can check the work, and parents can help without guessing.
+        The player knows what's next, the coach can check the work, and parents can help without guessing.
       </p>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>7</strong><span>days/week</span></div>
+        <div class="hero-stat"><strong>6</strong><span>warm-up drills</span></div>
+        <div class="hero-stat"><strong>12</strong><span>drills explained</span></div>
+      </div>
     </div>
-  </section>
 
-  <section id="audience" class="audience">
-    <div class="wrap">
-      <div class="audience-grid">
-        <div class="audience-card">
-          <span class="audience-icon" aria-hidden="true">🧑‍💻</span>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <span class="audience-icon" aria-hidden="true">🧑‍💻</span>
+        <div>
           <h3>Players</h3>
-          <p>Follow the daily habits, warm up the same way every time, and know exactly which drill comes next — no guesswork before you get on the ball.</p>
+          <p>Follow the daily habits and warm-up the same way every time — no guesswork before you get on the ball.</p>
         </div>
-        <div class="audience-card">
-          <span class="audience-icon" aria-hidden="true">📋</span>
+      </div>
+      <div class="audience-card">
+        <span class="audience-icon" aria-hidden="true">📋</span>
+        <div>
           <h3>Coaches</h3>
-          <p>Use the drill guide to explain the "why" behind each session, and the weekly grid to see at a glance what a player should have covered.</p>
+          <p>Use the drill guide to explain the "why," and the weekly grid to check what's been covered.</p>
         </div>
-        <div class="audience-card">
-          <span class="audience-icon" aria-hidden="true">🚗</span>
+      </div>
+      <div class="audience-card">
+        <span class="audience-icon" aria-hidden="true">🚗</span>
+        <div>
           <h3>Parents</h3>
-          <p>You don't need to know soccer to help. Each drill is explained in plain language so you can set up cones, hold a phone timer, or just ask how it went.</p>
+          <p>No soccer knowledge needed — every drill is explained in plain language so you can help set it up.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="daily" class="section">
-    <div class="wrap">
-      <h2>Daily habits</h2>
-      <p class="section-lede">These are the core habits behind the program — the foundation the weekly schedule builds on top of.</p>
+  <!-- DAILY -->
+  <section class="app-panel" id="panel-daily" data-panel="daily">
+    <h2>Daily habits</h2>
+    <p class="section-lede">The foundation the weekly schedule builds on top of.</p>
 
-      <div class="two-col">
-        <div class="panel">
-          <h3>Daily duties</h3>
-          <ul class="check-list">
-            <li>Midfielder drills</li>
-            <li>Pushing through, with and without the ball</li>
-            <li>1 mile per day</li>
-            <li>Target practice</li>
-          </ul>
-        </div>
-        <div class="panel">
-          <h3>Daily reminders <span class="panel-tag">10 minutes</span></h3>
-          <ul class="check-list">
-            <li>Meditation</li>
-            <li>Imagery</li>
-            <li>Self-talk</li>
-          </ul>
-          <p class="panel-note">Mental reps count as much as physical ones. This short routine builds focus and confidence for game situations.</p>
-        </div>
+    <div class="two-col">
+      <div class="panel">
+        <h3>Daily duties</h3>
+        <ul class="check-list">
+          <li>Midfielder drills</li>
+          <li>Pushing through, with and without the ball</li>
+          <li>1 mile per day</li>
+          <li>Target practice</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Daily reminders <span class="panel-tag">10 min</span></h3>
+        <ul class="check-list">
+          <li>Meditation</li>
+          <li>Imagery</li>
+          <li>Self-talk</li>
+        </ul>
+        <p class="panel-note">Mental reps count as much as physical ones — this builds focus and game-day confidence.</p>
       </div>
     </div>
+    <p class="tip-note">💡 Tip for parents: use the smallest ball you can find for juggling, wall passes, and dribbling — it forces a cleaner touch.</p>
   </section>
 
-  <section id="warmup" class="section alt">
-    <div class="wrap">
-      <h2>Beginning of session: warm-up</h2>
-      <p class="section-lede">Run through this same routine at the start of every session, in order.</p>
+  <!-- WARM-UP -->
+  <section class="app-panel" id="panel-warmup" data-panel="warmup">
+    <h2>Beginning of session: warm-up</h2>
+    <p class="section-lede">Run through this same routine, in order, at the start of every session.</p>
 
-      <ol class="timeline">
-        <li><span class="timeline-time">20 min</span><span class="timeline-label">Juggling</span></li>
-        <li><span class="timeline-time">10 min</span><span class="timeline-label">Wall passes</span></li>
-        <li><span class="timeline-time">5 min</span><span class="timeline-label">Figure 8</span></li>
-        <li><span class="timeline-time">5 min</span><span class="timeline-label">Free style</span></li>
-        <li><span class="timeline-time">20 min</span><span class="timeline-label">Step in fronts (10 yards)</span></li>
-        <li><span class="timeline-time">5 min</span><span class="timeline-label">Interval running — zig zags</span></li>
-      </ol>
-      <p class="panel-note">Tip for parents: use the smallest ball you can find for juggling, wall passes, and dribbling — it forces a cleaner first touch.</p>
-    </div>
+    <ol class="timeline">
+      <li><span class="timeline-time">20 min</span><span class="timeline-label">Juggling</span></li>
+      <li><span class="timeline-time">10 min</span><span class="timeline-label">Wall passes</span></li>
+      <li><span class="timeline-time">5 min</span><span class="timeline-label">Figure 8</span></li>
+      <li><span class="timeline-time">5 min</span><span class="timeline-label">Free style</span></li>
+      <li><span class="timeline-time">20 min</span><span class="timeline-label">Step in fronts (10 yards)</span></li>
+      <li><span class="timeline-time">5 min</span><span class="timeline-label">Interval running — zig zags</span></li>
+    </ol>
   </section>
 
-  <section id="schedule" class="section">
-    <div class="wrap">
-      <h2>Weekly schedule</h2>
-      <p class="section-lede">Every day starts with midfielder drills, then adds one focus session. Tap a drill to see what it means in the drill guide below.</p>
+  <!-- SCHEDULE -->
+  <section class="app-panel" id="panel-schedule" data-panel="schedule">
+    <h2>Weekly schedule</h2>
+    <p class="section-lede">Every day starts with midfielder drills, then adds one focus session. Tap a drill for details in the Drills tab.</p>
 
-      <div class="day-tabs" role="tablist" aria-label="Day of the week"></div>
-      <div class="day-panels"></div>
+    <div class="day-tabs" role="tablist" aria-label="Day of the week"></div>
+    <div class="day-panels"></div>
 
+    <details class="week-table-details">
+      <summary>Show full week table</summary>
       <div class="week-table-wrap">
         <table class="week-table">
-          <caption>Full week at a glance</caption>
           <thead>
             <tr><th scope="col">Day</th><th scope="col">Every day</th><th scope="col">Focus session</th><th scope="col">Also today</th></tr>
           </thead>
           <tbody id="weekTableBody"></tbody>
         </table>
       </div>
-    </div>
+    </details>
   </section>
 
-  <section id="glossary" class="section alt">
-    <div class="wrap">
-      <h2>Drill guide</h2>
-      <p class="section-lede">Plain-language explanations for every drill in the schedule — written so a parent can run it, a coach can teach it, and a player can picture it.</p>
-      <div class="accordion" id="glossaryAccordion"></div>
-    </div>
-  </section>
+  <!-- DRILLS -->
+  <section class="app-panel" id="panel-drills" data-panel="drills">
+    <h2>Drill guide</h2>
+    <p class="section-lede">Plain-language explanations — written so a parent can run it, a coach can teach it, a player can picture it.</p>
+    <div class="accordion" id="glossaryAccordion"></div>
 
-  <section class="section notes">
-    <div class="wrap">
-      <h2>Notes from the original plan</h2>
+    <details class="notes-details">
+      <summary>Notes from the original plan</summary>
       <ul class="notes-list">
         <li>Use the smallest ball you can acquire for juggling, wall passes, and dribbling.</li>
         <li>Midfielder drills: dribble turns after a wall pass, then transition into running after receiving the ball, using a cone 10–15 yards away, for 20 minutes.</li>
@@ -150,14 +162,14 @@
         <li>Speed ladder work: lateral high knees, hop scotch, single-foot hops, lateral shuffle, lateral in-and-out, linear run-through, in-in-out-out, and side step.</li>
         <li>Workouts: 3 sets of 10 reps each of standing squats, squat to jump, tip-toe stretch, tip-toe jump, lunges with weights, jumping lunge, and side lunges (each leg) — 15–20 minutes.</li>
       </ul>
-    </div>
+    </details>
   </section>
 
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Built from a coach's weekly midfielder &amp; winger training plan — for players, coaches, and parents to use together.</p>
+    <p>Built from a coach's weekly midfielder &amp; winger training plan.</p>
   </div>
 </footer>
 
