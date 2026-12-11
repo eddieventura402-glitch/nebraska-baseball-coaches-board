@@ -258,7 +258,7 @@ function applySchools() {
   homeColors = { primary: homeSchool.primaryColor, secondary: homeSchool.secondaryColor };
   awayColors = { primary: awaySchool.primaryColor, secondary: awaySchool.secondaryColor };
   // color clash: if the two jerseys look alike, the opponent wears its secondary color
-  const near = (a: string, b: string) => new THREE.Color(a).sub(new THREE.Color(b)).length() < 0.45;
+  const near = (a: string, b: string) => (() => { const x = new THREE.Color(a), y = new THREE.Color(b); return Math.hypot(x.r - y.r, x.g - y.g, x.b - y.b); })() < 0.45;
   if (near(homeColors.primary, awayColors.primary)) awayColors = { primary: awayColors.secondary, secondary: awayColors.primary };
   scene.remove(field); field = buildField(); scene.add(field);
 }
