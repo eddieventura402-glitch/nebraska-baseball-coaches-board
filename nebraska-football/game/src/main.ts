@@ -376,18 +376,23 @@ function startGame(list: School[], uIdx: number, cIdx: number) {
   score.user = score.cpu = 0; quarter = 1; clock = QLEN; possUser = true; drive = newDrive(25);
   $('pick').style.display = 'none'; showChoose();
 }
+interface FTeam { team: string; footballClass: string; players: number; coop: boolean; schoolSlug: string; mascot: string; primaryColor: string; secondaryColor: string; logo: string | null; logoOk: boolean }
 async function boot() {
   requestAnimationFrame(loop);
-  let list: School[] = [];
-  try { list = (await (await fetch('/data/schools.json')).json()).schools; } catch { /* none */ }
-  list.sort((a, b) => a.name.localeCompare(b.name));
-  const hs = $('homeSel') as HTMLSelectElement, as = $('awaySel') as HTMLSelectElement;
-  hs.innerHTML = as.innerHTML = list.map((x, i) => `<option value="${i}">${x.name} ${x.mascot} (${x.city})</option>`).join('');
-  as.value = String(Math.min(1, list.length - 1));
+  let teams: FTeam[] = [];
+  try { teams = (await (await fetch('/data/schools.json')).json()).footballTeams; } catch { /* none */ }
+  const order = ['A', 'B', 'C1', 'C2', 'D1', 'D2', 'D3', 'D6'];
+  const asSchool = (t: FTeam): School => ({ slug: t.schoolSlug, name: t.team, city: '', mascot: t.mascot, primaryColor: t.primaryColor, secondaryColor: t.secondaryColor, logo: t.logo, logoOk: t.logoOk, bbClass: t.footballClass });
+  const cs = $('classSel') as HTMLSelectElement, hs = $('homeSel') as HTMLSelectElement, as = $('awaySel') as HTMLSelectElement;
+  cs.innerHTML = '<option value="">All classes</option>' + order.map(c => `<option>${c}</option>`).join('');
+  let list: FTeam[] = [];
   const prev = (sel: HTMLSelectElement, id: string) => { const x = list[+sel.value]; if (!x) return;
-    $(id).innerHTML = `<span class="sw" style="background:${x.primaryColor}"></span><span class="sw" style="background:${x.secondaryColor}"></span>` + (x.logo ? `<img src="/${x.logo}" alt="">` : '') + `<b>${x.mascot}</b>`; };
-  const upd = () => { prev(hs, 'homePrev'); prev(as, 'awayPrev'); }; hs.onchange = as.onchange = upd; upd();
-  $('start').onclick = () => startGame(list, +hs.value, +as.value);
+    $(id).innerHTML = `<span class="sw" style="background:${x.primaryColor}"></span><span class="sw" style="background:${x.secondaryColor}"></span>` + (x.logo ? `<img src="/${x.logo}" alt="">` : '') + `<b>${x.mascot}</b> <small>${x.footballClass} · ${x.players}-man${x.players !== 11 ? ' (plays as 11-man for now)' : ''}</small>`; };
+  const fill = () => { list = teams.filter(t => !cs.value || t.footballClass === cs.value).sort((a, b) => order.indexOf(a.footballClass) - order.indexOf(b.footballClass) || a.team.localeCompare(b.team));
+    hs.innerHTML = as.innerHTML = list.map((x, i) => `<option value="${i}">${x.team} ${x.mascot} (${x.footballClass})</option>`).join(''); as.value = String(Math.min(1, list.length - 1)); upd(); };
+  const upd = () => { prev(hs, 'homePrev'); prev(as, 'awayPrev'); };
+  cs.onchange = fill; hs.onchange = as.onchange = upd; cs.value = 'A'; fill();
+  $('start').onclick = () => { const sch = list.map(asSchool); startGame(sch, +hs.value, +as.value); };
 }
 boot();
 (window as any).__game = { get phase() { return phase; }, get drive() { return drive; }, score, get possUser() { return possUser; }, get quarter() { return quarter; } };

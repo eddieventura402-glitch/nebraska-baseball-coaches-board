@@ -10,7 +10,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#0033A0",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/adams-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -24,7 +24,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/ainsworth.png",
    "logoOk": true,
    "logoFlags": null
@@ -38,7 +38,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/allen.png",
    "logoOk": true,
    "logoFlags": null
@@ -66,7 +66,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/alma.png",
    "logoOk": true,
    "logoFlags": null
@@ -80,7 +80,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/amherst.png",
    "logoOk": true,
    "logoFlags": null
@@ -94,7 +94,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/anselmo-merna.png",
    "logoOk": true,
    "logoFlags": null
@@ -108,7 +108,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -122,7 +122,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/aquinas-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -136,7 +136,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/arapahoe.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -150,7 +150,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/arcadia.png",
    "logoOk": true,
    "logoFlags": null
@@ -164,7 +164,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/archangels-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -178,7 +178,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/arlington.png",
    "logoOk": true,
    "logoFlags": null
@@ -192,7 +192,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/arnold.png",
    "logoOk": true,
    "logoFlags": null
@@ -206,7 +206,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#C8102E",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/arthur-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -220,7 +220,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/ashland-greenwood.png",
    "logoOk": true,
    "logoFlags": null
@@ -234,7 +234,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/auburn.png",
    "logoOk": true,
    "logoFlags": null
@@ -248,7 +248,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/aurora.png",
    "logoOk": true,
    "logoFlags": null
@@ -262,7 +262,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/axtell.png",
    "logoOk": true,
    "logoFlags": null
@@ -276,7 +276,7 @@
    "secondaryColor": "#002147",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/bancroft-rosalie.png",
    "logoOk": true,
    "logoFlags": null
@@ -290,7 +290,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/banner-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -304,7 +304,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/battle-creek.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Wakefield)"
@@ -318,7 +318,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/bayard.png",
    "logoOk": true,
    "logoFlags": null
@@ -332,7 +332,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/beatrice.png",
    "logoOk": true,
    "logoFlags": null
@@ -346,7 +346,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/bellevue-east.png",
    "logoOk": true,
    "logoFlags": null
@@ -360,7 +360,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/bellevue-west.png",
    "logoOk": true,
    "logoFlags": null
@@ -374,7 +374,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/bennington.png",
    "logoOk": true,
    "logoFlags": null
@@ -388,7 +388,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/bergan-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -402,7 +402,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/bertrand.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Pleasanton)"
@@ -416,7 +416,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#808080",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/bishop-neumann.png",
    "logoOk": true,
    "logoFlags": null
@@ -430,7 +430,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/blair.png",
    "logoOk": true,
    "logoFlags": null
@@ -444,7 +444,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/bloomfield.png",
    "logoOk": true,
    "logoFlags": null
@@ -472,7 +472,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/boone-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -486,7 +486,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/boyd-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -500,7 +500,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/boys-town.png",
    "logoOk": true,
    "logoFlags": null
@@ -514,7 +514,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/brady.png",
    "logoOk": true,
    "logoFlags": null
@@ -528,7 +528,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/bridgeport.png",
    "logoOk": true,
    "logoFlags": null
@@ -542,7 +542,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/broken-bow.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Minden)"
@@ -570,7 +570,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/burwell.png",
    "logoOk": true,
    "logoFlags": null
@@ -584,7 +584,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/callaway.png",
    "logoOk": true,
    "logoFlags": null
@@ -598,7 +598,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/cambridge.png",
    "logoOk": true,
    "logoFlags": null
@@ -612,7 +612,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/cedar-bluffs.png",
    "logoOk": true,
    "logoFlags": null
@@ -626,7 +626,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/cedar-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -654,7 +654,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/central-city.png",
    "logoOk": true,
    "logoFlags": null
@@ -668,7 +668,7 @@
    "secondaryColor": "#36454F",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/central-valley.png",
    "logoOk": true,
    "logoFlags": null
@@ -682,7 +682,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/centura.png",
    "logoOk": true,
    "logoFlags": null
@@ -696,7 +696,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/chadron.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -710,7 +710,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -738,7 +738,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/clarkson.png",
    "logoOk": true,
    "logoFlags": null
@@ -752,7 +752,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/cody-kilgore.png",
    "logoOk": true,
    "logoFlags": null
@@ -780,7 +780,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/columbus.png",
    "logoOk": true,
    "logoFlags": null
@@ -794,7 +794,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/columbus-lakeview.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -808,7 +808,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/concordia-omaha.png",
    "logoOk": true,
    "logoFlags": null
@@ -850,7 +850,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/cozad.png",
    "logoOk": true,
    "logoFlags": null
@@ -864,7 +864,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/crawford.png",
    "logoOk": true,
    "logoFlags": null
@@ -878,7 +878,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/creek-valley.png",
    "logoOk": true,
    "logoFlags": null
@@ -892,7 +892,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/creighton.png",
    "logoOk": true,
    "logoFlags": null
@@ -906,7 +906,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/creighton-preparatory-school.png",
    "logoOk": true,
    "logoFlags": null
@@ -920,7 +920,7 @@
    "secondaryColor": "#0033A0",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/crete.png",
    "logoOk": true,
    "logoFlags": null
@@ -934,7 +934,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/crofton.png",
    "logoOk": true,
    "logoFlags": null
@@ -948,7 +948,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/cross-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -976,7 +976,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/deshler.png",
    "logoOk": true,
    "logoFlags": null
@@ -1004,7 +1004,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/doniphan-trumbull.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1018,7 +1018,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/dorchester.png",
    "logoOk": true,
    "logoFlags": null
@@ -1032,7 +1032,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/douglas-county-west.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1046,7 +1046,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#0033A0",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/dundy-county-stratton.png",
    "logoOk": true,
    "logoFlags": null
@@ -1060,7 +1060,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/east-butler.png",
    "logoOk": true,
    "logoFlags": null
@@ -1074,7 +1074,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/elba.png",
    "logoOk": true,
    "logoFlags": null
@@ -1088,7 +1088,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/elgin.png",
    "logoOk": true,
    "logoFlags": null
@@ -1102,7 +1102,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/elkhorn.png",
    "logoOk": true,
    "logoFlags": null
@@ -1116,7 +1116,7 @@
    "secondaryColor": "#808080",
    "tertiaryColor": "#0033A0",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/elkhorn-north.png",
    "logoOk": true,
    "logoFlags": null
@@ -1130,7 +1130,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/elkhorn-south.png",
    "logoOk": true,
    "logoFlags": null
@@ -1144,7 +1144,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/elkhorn-valley.png",
    "logoOk": true,
    "logoFlags": null
@@ -1158,7 +1158,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/elm-creek.png",
    "logoOk": true,
    "logoFlags": null
@@ -1172,7 +1172,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/elmwood-murdock.png",
    "logoOk": true,
    "logoFlags": null
@@ -1186,7 +1186,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/elwood.png",
    "logoOk": true,
    "logoFlags": null
@@ -1200,7 +1200,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/emerson-hubbard.png",
    "logoOk": true,
    "logoFlags": null
@@ -1214,7 +1214,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/eustis-farnam.png",
    "logoOk": true,
    "logoFlags": null
@@ -1270,7 +1270,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/falls-city-sacred-heart.png",
    "logoOk": true,
    "logoFlags": null
@@ -1284,7 +1284,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/fillmore-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -1298,7 +1298,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/fort-calhoun.png",
    "logoOk": true,
    "logoFlags": null
@@ -1312,7 +1312,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/franklin.png",
    "logoOk": true,
    "logoFlags": null
@@ -1340,7 +1340,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/fremont.png",
    "logoOk": true,
    "logoFlags": null
@@ -1368,7 +1368,7 @@
    "secondaryColor": "#808080",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/garden-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -1382,7 +1382,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/gering.png",
    "logoOk": true,
    "logoFlags": null
@@ -1396,7 +1396,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/gibbon.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1410,7 +1410,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/giltner.png",
    "logoOk": true,
    "logoFlags": null
@@ -1424,7 +1424,7 @@
    "secondaryColor": "#FF6A13",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/gordon-rushville.png",
    "logoOk": true,
    "logoFlags": null
@@ -1438,7 +1438,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/gothenburg.png",
    "logoOk": true,
    "logoFlags": null
@@ -1452,7 +1452,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/grand-island.png",
    "logoOk": true,
    "logoFlags": null
@@ -1466,7 +1466,7 @@
    "secondaryColor": "#002147",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/grand-island-central-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -1480,7 +1480,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/grand-island-lutheran.png",
    "logoOk": true,
    "logoFlags": null
@@ -1494,7 +1494,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/gretna.png",
    "logoOk": true,
    "logoFlags": null
@@ -1508,7 +1508,7 @@
    "secondaryColor": "#FFD100",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/gretna-east.png",
    "logoOk": true,
    "logoFlags": null
@@ -1522,7 +1522,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/guardian-angels-central-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -1536,7 +1536,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/hampton.png",
    "logoOk": true,
    "logoFlags": null
@@ -1550,7 +1550,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/hartington-newcastle.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1578,7 +1578,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/hastings.png",
    "logoOk": true,
    "logoFlags": null
@@ -1592,7 +1592,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/hastings-st-cecilia.png",
    "logoOk": true,
    "logoFlags": null
@@ -1620,7 +1620,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/hayes-center.png",
    "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
@@ -1634,7 +1634,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#9E1B32",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/heartland.png",
    "logoOk": true,
    "logoFlags": null
@@ -1648,7 +1648,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/hemingford.png",
    "logoOk": true,
    "logoFlags": null
@@ -1662,7 +1662,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/hershey.png",
    "logoOk": true,
    "logoFlags": null
@@ -1676,7 +1676,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#C8102E",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/high-plains-community.png",
    "logoOk": true,
    "logoFlags": null
@@ -1690,7 +1690,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/hitchcock-county.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1704,7 +1704,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/holdrege.png",
    "logoOk": true,
    "logoFlags": null
@@ -1718,7 +1718,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/homer.png",
    "logoOk": true,
    "logoFlags": null
@@ -1732,7 +1732,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/howells-dodge.png",
    "logoOk": true,
    "logoFlags": null
@@ -1760,7 +1760,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/humphrey.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Pender)"
@@ -1774,7 +1774,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/hyannis.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image belongs to another school; not used"
@@ -1802,7 +1802,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/johnson-brock.png",
    "logoOk": true,
    "logoFlags": null
@@ -1816,7 +1816,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/kearney.png",
    "logoOk": true,
    "logoFlags": null
@@ -1844,7 +1844,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/kenesaw.png",
    "logoOk": true,
    "logoFlags": null
@@ -1858,7 +1858,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -1872,7 +1872,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/kimball.png",
    "logoOk": true,
    "logoFlags": null
@@ -1886,7 +1886,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/laurel-concord-coleridge.png",
    "logoOk": true,
    "logoFlags": null
@@ -1900,7 +1900,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/lawrence-nelson.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -1914,7 +1914,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/leigh.png",
    "logoOk": true,
    "logoFlags": null
@@ -1928,7 +1928,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/lewiston.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Red Cloud)"
@@ -1942,7 +1942,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/lexington.png",
    "logoOk": true,
    "logoFlags": null
@@ -1956,7 +1956,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/leyton.png",
    "logoOk": true,
    "logoFlags": null
@@ -1970,7 +1970,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#C8102E",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/lincoln-christian.png",
    "logoOk": true,
    "logoFlags": null
@@ -1984,7 +1984,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-east.png",
    "logoOk": true,
    "logoFlags": null
@@ -1998,7 +1998,7 @@
    "secondaryColor": "#C8102E",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-high.png",
    "logoOk": true,
    "logoFlags": null
@@ -2012,7 +2012,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/lincoln-lutheran.png",
    "logoOk": true,
    "logoFlags": null
@@ -2026,7 +2026,7 @@
    "secondaryColor": "#C41E3A",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-north-star.png",
    "logoOk": true,
    "logoFlags": null
@@ -2040,7 +2040,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-northeast.png",
    "logoOk": true,
    "logoFlags": null
@@ -2054,7 +2054,7 @@
    "secondaryColor": "#808080",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-northwest.png",
    "logoOk": true,
    "logoFlags": null
@@ -2068,7 +2068,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/lincoln-pius-x.png",
    "logoOk": true,
    "logoFlags": null
@@ -2082,7 +2082,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-southeast.png",
    "logoOk": true,
    "logoFlags": null
@@ -2096,7 +2096,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-southwest.png",
    "logoOk": true,
    "logoFlags": null
@@ -2110,7 +2110,7 @@
    "secondaryColor": "#7BAFD4",
    "tertiaryColor": "#002147",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/lincoln-standing-bear.png",
    "logoOk": true,
    "logoFlags": null
@@ -2124,7 +2124,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2138,7 +2138,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2152,7 +2152,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/logan-view.png",
    "logoOk": true,
    "logoFlags": null
@@ -2166,7 +2166,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/loomis.png",
    "logoOk": true,
    "logoFlags": null
@@ -2180,7 +2180,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/louisville.png",
    "logoOk": true,
    "logoFlags": null
@@ -2194,7 +2194,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2208,7 +2208,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/loup-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -2222,7 +2222,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/lourdes-central-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -2236,7 +2236,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/lutheran-high-northeast.png",
    "logoOk": true,
    "logoFlags": null
@@ -2250,7 +2250,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/lyons-decatur-northeast.png",
    "logoOk": true,
    "logoFlags": null
@@ -2278,7 +2278,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/malcolm.png",
    "logoOk": true,
    "logoFlags": null
@@ -2292,7 +2292,7 @@
    "secondaryColor": "#FF6A13",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/maxwell.png",
    "logoOk": true,
    "logoFlags": null
@@ -2306,7 +2306,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/maywood.png",
    "logoOk": true,
    "logoFlags": null
@@ -2320,7 +2320,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/mccook.png",
    "logoOk": true,
    "logoFlags": null
@@ -2348,7 +2348,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2376,7 +2376,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#0033A0",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/medicine-valley.png",
    "logoOk": true,
    "logoFlags": null
@@ -2390,7 +2390,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/meridian.png",
    "logoOk": true,
    "logoFlags": null
@@ -2404,7 +2404,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/milford.png",
    "logoOk": true,
    "logoFlags": null
@@ -2418,7 +2418,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#007A33",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/millard-north.png",
    "logoOk": true,
    "logoFlags": null
@@ -2432,7 +2432,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/millard-south.png",
    "logoOk": true,
    "logoFlags": null
@@ -2446,7 +2446,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/millard-west.png",
    "logoOk": true,
    "logoFlags": null
@@ -2460,7 +2460,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/minatare.png",
    "logoOk": true,
    "logoFlags": null
@@ -2474,7 +2474,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/minden.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Broken Bow)"
@@ -2488,7 +2488,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/mitchell.png",
    "logoOk": true,
    "logoFlags": null
@@ -2516,7 +2516,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/mount-michael-benedictine.png",
    "logoOk": true,
    "logoFlags": null
@@ -2530,7 +2530,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/mullen.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Hyannis)"
@@ -2544,7 +2544,7 @@
    "secondaryColor": "#9BDDFF",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/nebraska-christian.png",
    "logoOk": true,
    "logoFlags": null
@@ -2572,7 +2572,7 @@
    "secondaryColor": "#FFC72C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/nebraska-lutheran.png",
    "logoOk": true,
    "logoFlags": null
@@ -2586,7 +2586,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/neligh-oakdale.png",
    "logoOk": true,
    "logoFlags": null
@@ -2600,7 +2600,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2614,7 +2614,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -2628,7 +2628,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/norfolk.png",
    "logoOk": true,
    "logoFlags": null
@@ -2642,7 +2642,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/norfolk-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -2656,7 +2656,7 @@
    "secondaryColor": "#002147",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/norris.png",
    "logoOk": true,
    "logoFlags": null
@@ -2670,7 +2670,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/north-bend-central.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -2684,7 +2684,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/north-platte.png",
    "logoOk": true,
    "logoFlags": null
@@ -2698,7 +2698,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/north-platte-st-patricks.png",
    "logoOk": true,
    "logoFlags": null
@@ -2712,7 +2712,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/northwest.png",
    "logoOk": true,
    "logoFlags": null
@@ -2726,7 +2726,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/oneill.png",
    "logoOk": true,
    "logoFlags": null
@@ -2740,7 +2740,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/oakland-craig.png",
    "logoOk": true,
    "logoFlags": null
@@ -2754,7 +2754,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/ogallala.png",
    "logoOk": true,
    "logoFlags": null
@@ -2768,7 +2768,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-benson.png",
    "logoOk": true,
    "logoFlags": null
@@ -2796,7 +2796,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-bryan.png",
    "logoOk": true,
    "logoFlags": null
@@ -2810,7 +2810,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#800020",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-buena-vista.png",
    "logoOk": true,
    "logoFlags": null
@@ -2824,7 +2824,7 @@
    "secondaryColor": "#CFB53B",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-burke.png",
    "logoOk": true,
    "logoFlags": null
@@ -2838,7 +2838,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -2852,7 +2852,7 @@
    "secondaryColor": "#0033A0",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/omaha-christian.png",
    "logoOk": true,
    "logoFlags": null
@@ -2880,7 +2880,7 @@
    "secondaryColor": "#CC5500",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/omaha-gross-catholic.svg",
    "logoOk": true,
    "logoFlags": "site SVG logo not visually checked"
@@ -2936,7 +2936,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-north.png",
    "logoOk": true,
    "logoFlags": null
@@ -2950,7 +2950,7 @@
    "secondaryColor": "#BB0000",
    "tertiaryColor": "#CFB53B",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-northwest.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -2964,7 +2964,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/omaha-roncalli-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -2978,7 +2978,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/omaha-skutt-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -2992,7 +2992,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-south.png",
    "logoOk": true,
    "logoFlags": null
@@ -3020,7 +3020,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/omaha-westside.png",
    "logoOk": true,
    "logoFlags": null
@@ -3034,7 +3034,7 @@
    "secondaryColor": "#0033A0",
    "tertiaryColor": "#000000",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -3048,7 +3048,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/ord.png",
    "logoOk": true,
    "logoFlags": null
@@ -3062,7 +3062,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#000000",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/osceola.png",
    "logoOk": true,
    "logoFlags": null
@@ -3076,7 +3076,7 @@
    "secondaryColor": "#FF6A13",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/osmond.png",
    "logoOk": true,
    "logoFlags": null
@@ -3090,7 +3090,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/overton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3104,7 +3104,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/palmer.png",
    "logoOk": true,
    "logoFlags": null
@@ -3118,7 +3118,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#0033A0",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/palmyra.png",
    "logoOk": true,
    "logoFlags": null
@@ -3132,7 +3132,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/papillion-la-vista.png",
    "logoOk": true,
    "logoFlags": null
@@ -3146,7 +3146,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#000000",
    "bbClass": "A",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/papillion-la-vista-south.png",
    "logoOk": true,
    "logoFlags": null
@@ -3160,7 +3160,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#0047BB",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/parkview-christian.png",
    "logoOk": true,
    "logoFlags": null
@@ -3174,7 +3174,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/pawnee-city.png",
    "logoOk": true,
    "logoFlags": null
@@ -3188,7 +3188,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/paxton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3202,7 +3202,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/pender.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Humphrey)"
@@ -3216,7 +3216,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/perkins-county.png",
    "logoOk": true,
    "logoFlags": null
@@ -3230,7 +3230,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/pierce.png",
    "logoOk": true,
    "logoFlags": null
@@ -3244,7 +3244,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/plainview.png",
    "logoOk": true,
    "logoFlags": null
@@ -3258,7 +3258,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/platteview.png",
    "logoOk": true,
    "logoFlags": null
@@ -3272,7 +3272,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/plattsmouth.png",
    "logoOk": true,
    "logoFlags": null
@@ -3286,7 +3286,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/pleasanton.png",
    "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Bertrand)"
@@ -3300,7 +3300,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/ponca.png",
    "logoOk": true,
    "logoFlags": null
@@ -3314,7 +3314,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/pope-john.png",
    "logoOk": true,
    "logoFlags": null
@@ -3328,7 +3328,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/potter-dix.png",
    "logoOk": true,
    "logoFlags": null
@@ -3356,7 +3356,7 @@
    "secondaryColor": "#9BDDFF",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/ralston.png",
    "logoOk": true,
    "logoFlags": null
@@ -3370,7 +3370,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/randolph.png",
    "logoOk": true,
    "logoFlags": null
@@ -3384,7 +3384,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/ravenna.png",
    "logoOk": true,
    "logoFlags": null
@@ -3398,7 +3398,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/raymond-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -3412,7 +3412,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/red-cloud.png",
    "logoOk": true,
    "logoFlags": null
@@ -3426,7 +3426,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/riverside.png",
    "logoOk": true,
    "logoFlags": null
@@ -3440,7 +3440,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -3454,7 +3454,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -3468,7 +3468,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/sandy-creek.png",
    "logoOk": true,
    "logoFlags": null
@@ -3482,7 +3482,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/santee.png",
    "logoOk": true,
    "logoFlags": null
@@ -3496,7 +3496,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/sargent.png",
    "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
@@ -3524,7 +3524,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/scottsbluff.png",
    "logoOk": true,
    "logoFlags": null
@@ -3538,7 +3538,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/scotus-central-catholic.png",
    "logoOk": true,
    "logoFlags": null
@@ -3552,7 +3552,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/scribner-snyder.png",
    "logoOk": true,
    "logoFlags": null
@@ -3566,7 +3566,7 @@
    "secondaryColor": "#FFD100",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/seward.png",
    "logoOk": true,
    "logoFlags": null
@@ -3580,7 +3580,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/shelby-rising-city.png",
    "logoOk": true,
    "logoFlags": null
@@ -3594,7 +3594,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/shelton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3622,7 +3622,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/sidney.png",
    "logoOk": true,
    "logoFlags": null
@@ -3636,7 +3636,7 @@
    "secondaryColor": "#A2AAAD",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/silver-lake.png",
    "logoOk": true,
    "logoFlags": null
@@ -3650,7 +3650,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -3664,7 +3664,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/south-platte.png",
    "logoOk": true,
    "logoFlags": null
@@ -3678,7 +3678,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "A",
    "logo": "logos/south-sioux-city.png",
    "logoOk": true,
    "logoFlags": null
@@ -3734,7 +3734,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/spalding-academy.png",
    "logoOk": true,
    "logoFlags": null
@@ -3748,7 +3748,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/st-edward.png",
    "logoOk": true,
    "logoFlags": null
@@ -3762,7 +3762,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/st-marys.png",
    "logoOk": true,
    "logoFlags": null
@@ -3776,7 +3776,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/st-paul.png",
    "logoOk": true,
    "logoFlags": null
@@ -3790,7 +3790,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/stanton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3804,7 +3804,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/stapleton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3818,7 +3818,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#FFB81C",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/sterling.png",
    "logoOk": true,
    "logoFlags": null
@@ -3832,7 +3832,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/stuart.png",
    "logoOk": true,
    "logoFlags": null
@@ -3846,7 +3846,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -3860,7 +3860,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/sumner-eddyville-miller.png",
    "logoOk": true,
    "logoFlags": null
@@ -3874,7 +3874,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/superior.png",
    "logoOk": true,
    "logoFlags": null
@@ -3888,7 +3888,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/sutherland.png",
    "logoOk": true,
    "logoFlags": null
@@ -3902,7 +3902,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/sutton.png",
    "logoOk": true,
    "logoFlags": null
@@ -3916,7 +3916,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/syracuse.png",
    "logoOk": true,
    "logoFlags": null
@@ -3944,7 +3944,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/thayer-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -3958,7 +3958,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/thedford.png",
    "logoOk": true,
    "logoFlags": null
@@ -3986,7 +3986,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/twin-river.png",
    "logoOk": true,
    "logoFlags": null
@@ -4000,7 +4000,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/valentine.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -4014,7 +4014,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found"
@@ -4028,7 +4028,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/wahoo.png",
    "logoOk": true,
    "logoFlags": null
@@ -4056,7 +4056,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D6",
    "logo": "logos/wallace.png",
    "logoOk": true,
    "logoFlags": null
@@ -4084,7 +4084,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#002147",
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/wauneta-palisade.png",
    "logoOk": true,
    "logoFlags": null
@@ -4098,7 +4098,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/wausa.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -4112,7 +4112,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/waverly.png",
    "logoOk": true,
    "logoFlags": null
@@ -4126,7 +4126,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "C1",
    "logo": "logos/wayne.png",
    "logoOk": true,
    "logoFlags": null
@@ -4140,7 +4140,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/weeping-water.png",
    "logoOk": true,
    "logoFlags": null
@@ -4154,7 +4154,7 @@
    "secondaryColor": "#FFB81C",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/west-holt.png",
    "logoOk": true,
    "logoFlags": null
@@ -4182,7 +4182,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/wheeler-central.png",
    "logoOk": true,
    "logoFlags": null
@@ -4196,7 +4196,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": "#000000",
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/wilber-clatonia.png",
    "logoOk": true,
    "logoFlags": null
@@ -4210,7 +4210,7 @@
    "secondaryColor": "#000000",
    "tertiaryColor": "#9BDDFF",
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D2",
    "logo": "logos/wilcox-hildreth.png",
    "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
@@ -4238,7 +4238,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D1",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": null,
    "logoOk": false,
    "logoFlags": "no logo found; MaxPreps image belongs to another school; not used"
@@ -4252,7 +4252,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "D1",
    "logo": "logos/wisner-pilger.png",
    "logoOk": true,
    "logoFlags": null
@@ -4266,7 +4266,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C2",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/wood-river.png",
    "logoOk": true,
    "logoFlags": null
@@ -4280,7 +4280,7 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "D2",
-   "footballClass": null,
+   "footballClass": "D3",
    "logo": "logos/wynot.png",
    "logoOk": true,
    "logoFlags": null
@@ -4294,7 +4294,7 @@
    "secondaryColor": "#C5B358",
    "tertiaryColor": null,
    "bbClass": "B",
-   "footballClass": null,
+   "footballClass": "B",
    "logo": "logos/york.png",
    "logoOk": true,
    "logoFlags": null
@@ -4308,10 +4308,3982 @@
    "secondaryColor": "#FFFFFF",
    "tertiaryColor": null,
    "bbClass": "C1",
-   "footballClass": null,
+   "footballClass": "C2",
    "logo": "logos/yutan.png",
    "logoOk": true,
    "logoFlags": null
+  }
+ ],
+ "footballTeams": [
+  {
+   "team": "Grand Island",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 1023,
+   "coop": false,
+   "schoolSlug": "grand-island",
+   "members": [
+    "grand-island"
+   ],
+   "mascot": "Islanders",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/grand-island.png",
+   "logoOk": true
+  },
+  {
+   "team": "Millard South",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 1019,
+   "coop": false,
+   "schoolSlug": "millard-south",
+   "members": [
+    "millard-south"
+   ],
+   "mascot": "Patriots",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/millard-south.png",
+   "logoOk": true
+  },
+  {
+   "team": "Millard North",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 976,
+   "coop": false,
+   "schoolSlug": "millard-north",
+   "members": [
+    "millard-north"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/millard-north.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Central",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 865,
+   "coop": false,
+   "schoolSlug": "omaha-central",
+   "members": [
+    "omaha-central"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/omaha-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Millard West",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 859,
+   "coop": false,
+   "schoolSlug": "millard-west",
+   "members": [
+    "millard-west"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#228B22",
+   "secondaryColor": "#000000",
+   "logo": "logos/millard-west.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha South",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 830,
+   "coop": false,
+   "schoolSlug": "omaha-south",
+   "members": [
+    "omaha-south"
+   ],
+   "mascot": "Packers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/omaha-south.png",
+   "logoOk": true
+  },
+  {
+   "team": "Papillion-La Vista South",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 811,
+   "coop": false,
+   "schoolSlug": "papillion-la-vista-south",
+   "members": [
+    "papillion-la-vista-south"
+   ],
+   "mascot": "Titans",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/papillion-la-vista-south.png",
+   "logoOk": true
+  },
+  {
+   "team": "Creighton Prep",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 769,
+   "coop": false,
+   "schoolSlug": "creighton-preparatory-school",
+   "members": [
+    "creighton-preparatory-school"
+   ],
+   "mascot": "Jr. Jays",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/creighton-preparatory-school.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Westside",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 764,
+   "coop": false,
+   "schoolSlug": "omaha-westside",
+   "members": [
+    "omaha-westside"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/omaha-westside.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Southeast",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 749,
+   "coop": false,
+   "schoolSlug": "lincoln-southeast",
+   "members": [
+    "lincoln-southeast"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/lincoln-southeast.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln North Star",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 734,
+   "coop": false,
+   "schoolSlug": "lincoln-north-star",
+   "members": [
+    "lincoln-north-star"
+   ],
+   "mascot": "Navigators",
+   "primaryColor": "#002147",
+   "secondaryColor": "#C41E3A",
+   "logo": "logos/lincoln-north-star.png",
+   "logoOk": true
+  },
+  {
+   "team": "Papillion-La Vista",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 697,
+   "coop": false,
+   "schoolSlug": "papillion-la-vista",
+   "members": [
+    "papillion-la-vista"
+   ],
+   "mascot": "Monarchs",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/papillion-la-vista.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln High",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 689,
+   "coop": false,
+   "schoolSlug": "lincoln-high",
+   "members": [
+    "lincoln-high"
+   ],
+   "mascot": "Links",
+   "primaryColor": "#000000",
+   "secondaryColor": "#C8102E",
+   "logo": "logos/lincoln-high.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Northeast",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 688,
+   "coop": false,
+   "schoolSlug": "lincoln-northeast",
+   "members": [
+    "lincoln-northeast"
+   ],
+   "mascot": "Rockets",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lincoln-northeast.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln East",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 680,
+   "coop": false,
+   "schoolSlug": "lincoln-east",
+   "members": [
+    "lincoln-east"
+   ],
+   "mascot": "Spartans",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lincoln-east.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Southwest",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 678,
+   "coop": false,
+   "schoolSlug": "lincoln-southwest",
+   "members": [
+    "lincoln-southwest"
+   ],
+   "mascot": "Silver Hawks",
+   "primaryColor": "#228B22",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/lincoln-southwest.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Westview",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 658,
+   "coop": false,
+   "schoolSlug": "omaha-westview",
+   "members": [
+    "omaha-westview"
+   ],
+   "mascot": "Wolverines",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#0033A0",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Kearney",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 649,
+   "coop": false,
+   "schoolSlug": "kearney",
+   "members": [
+    "kearney"
+   ],
+   "mascot": "Bearcats",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/kearney.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha North",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 649,
+   "coop": false,
+   "schoolSlug": "omaha-north",
+   "members": [
+    "omaha-north"
+   ],
+   "mascot": "Vikings",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/omaha-north.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Burke",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 648,
+   "coop": false,
+   "schoolSlug": "omaha-burke",
+   "members": [
+    "omaha-burke"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#000000",
+   "secondaryColor": "#CFB53B",
+   "logo": "logos/omaha-burke.png",
+   "logoOk": true
+  },
+  {
+   "team": "Fremont",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 618,
+   "coop": false,
+   "schoolSlug": "fremont",
+   "members": [
+    "fremont"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/fremont.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bellevue West",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 596,
+   "coop": false,
+   "schoolSlug": "bellevue-west",
+   "members": [
+    "bellevue-west"
+   ],
+   "mascot": "Thunderbirds",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/bellevue-west.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Buena Vista",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 576,
+   "coop": false,
+   "schoolSlug": "omaha-buena-vista",
+   "members": [
+    "omaha-buena-vista"
+   ],
+   "mascot": "Bison",
+   "primaryColor": "#000000",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/omaha-buena-vista.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Bryan",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 563,
+   "coop": false,
+   "schoolSlug": "omaha-bryan",
+   "members": [
+    "omaha-bryan"
+   ],
+   "mascot": "Bears",
+   "primaryColor": "#228B22",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/omaha-bryan.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Northwest",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 560,
+   "coop": false,
+   "schoolSlug": "omaha-northwest",
+   "members": [
+    "omaha-northwest"
+   ],
+   "mascot": "Huskies",
+   "primaryColor": "#002147",
+   "secondaryColor": "#BB0000",
+   "logo": "logos/omaha-northwest.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elkhorn South",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 552,
+   "coop": false,
+   "schoolSlug": "elkhorn-south",
+   "members": [
+    "elkhorn-south"
+   ],
+   "mascot": "Storm",
+   "primaryColor": "#002147",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/elkhorn-south.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Benson",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 510,
+   "coop": false,
+   "schoolSlug": "omaha-benson",
+   "members": [
+    "omaha-benson"
+   ],
+   "mascot": "Bunnies",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/omaha-benson.png",
+   "logoOk": true
+  },
+  {
+   "team": "Columbus",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 500,
+   "coop": false,
+   "schoolSlug": "columbus",
+   "members": [
+    "columbus"
+   ],
+   "mascot": "Discoverers",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/columbus.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bellevue East",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 499,
+   "coop": false,
+   "schoolSlug": "bellevue-east",
+   "members": [
+    "bellevue-east"
+   ],
+   "mascot": "Chieftains",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/bellevue-east.png",
+   "logoOk": true
+  },
+  {
+   "team": "Norfolk",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 470,
+   "coop": false,
+   "schoolSlug": "norfolk",
+   "members": [
+    "norfolk"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/norfolk.png",
+   "logoOk": true
+  },
+  {
+   "team": "North Platte",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 460,
+   "coop": false,
+   "schoolSlug": "north-platte",
+   "members": [
+    "north-platte"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/north-platte.png",
+   "logoOk": true
+  },
+  {
+   "team": "South Sioux City",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 454,
+   "coop": false,
+   "schoolSlug": "south-sioux-city",
+   "members": [
+    "south-sioux-city"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/south-sioux-city.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bennington",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 451,
+   "coop": false,
+   "schoolSlug": "bennington",
+   "members": [
+    "bennington"
+   ],
+   "mascot": "Badgers",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/bennington.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Standing Bear",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 447,
+   "coop": false,
+   "schoolSlug": "lincoln-standing-bear",
+   "members": [
+    "lincoln-standing-bear"
+   ],
+   "mascot": "Grizzlies",
+   "primaryColor": "#36454F",
+   "secondaryColor": "#7BAFD4",
+   "logo": "logos/lincoln-standing-bear.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Northwest",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 441,
+   "coop": false,
+   "schoolSlug": "lincoln-northwest",
+   "members": [
+    "lincoln-northwest"
+   ],
+   "mascot": "Falcons",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#808080",
+   "logo": "logos/lincoln-northwest.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elkhorn North",
+   "footballClass": "A",
+   "players": 11,
+   "boysEnrollment": 437,
+   "coop": false,
+   "schoolSlug": "elkhorn-north",
+   "members": [
+    "elkhorn-north"
+   ],
+   "mascot": "Wolves",
+   "primaryColor": "#000000",
+   "secondaryColor": "#808080",
+   "logo": "logos/elkhorn-north.png",
+   "logoOk": true
+  },
+  {
+   "team": "Scottsbluff",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 418,
+   "coop": false,
+   "schoolSlug": "scottsbluff",
+   "members": [
+    "scottsbluff"
+   ],
+   "mascot": "Bearcats",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/scottsbluff.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gretna East",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 411,
+   "coop": false,
+   "schoolSlug": "gretna-east",
+   "members": [
+    "gretna-east"
+   ],
+   "mascot": "Griffins",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFD100",
+   "logo": "logos/gretna-east.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ralston",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 397,
+   "coop": false,
+   "schoolSlug": "ralston",
+   "members": [
+    "ralston"
+   ],
+   "mascot": "Rams",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#9BDDFF",
+   "logo": "logos/ralston.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Pius X",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 387,
+   "coop": false,
+   "schoolSlug": "lincoln-pius-x",
+   "members": [
+    "lincoln-pius-x"
+   ],
+   "mascot": "Thunderbolts",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/lincoln-pius-x.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hastings",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 385,
+   "coop": false,
+   "schoolSlug": "hastings",
+   "members": [
+    "hastings"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/hastings.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lexington",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 384,
+   "coop": false,
+   "schoolSlug": "lexington",
+   "members": [
+    "lexington"
+   ],
+   "mascot": "Minutemen/Minutemaids",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/lexington.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gretna",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 379,
+   "coop": false,
+   "schoolSlug": "gretna",
+   "members": [
+    "gretna"
+   ],
+   "mascot": "Dragons",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/gretna.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elkhorn",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 303,
+   "coop": false,
+   "schoolSlug": "elkhorn",
+   "members": [
+    "elkhorn"
+   ],
+   "mascot": "Antlers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/elkhorn.png",
+   "logoOk": true
+  },
+  {
+   "team": "Norris",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 283,
+   "coop": false,
+   "schoolSlug": "norris",
+   "members": [
+    "norris"
+   ],
+   "mascot": "Titans",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#002147",
+   "logo": "logos/norris.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Skutt Catholic",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 279,
+   "coop": false,
+   "schoolSlug": "omaha-skutt-catholic",
+   "members": [
+    "omaha-skutt-catholic"
+   ],
+   "mascot": "SkyHawks",
+   "primaryColor": "#4C9A2A",
+   "secondaryColor": "#000000",
+   "logo": "logos/omaha-skutt-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Crete",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 274,
+   "coop": false,
+   "schoolSlug": "crete",
+   "members": [
+    "crete"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#0033A0",
+   "logo": "logos/crete.png",
+   "logoOk": true
+  },
+  {
+   "team": "Waverly",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 271,
+   "coop": false,
+   "schoolSlug": "waverly",
+   "members": [
+    "waverly"
+   ],
+   "mascot": "Vikings",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/waverly.png",
+   "logoOk": true
+  },
+  {
+   "team": "Grand Island Northwest",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 268,
+   "coop": false,
+   "schoolSlug": "northwest",
+   "members": [
+    "northwest"
+   ],
+   "mascot": "Vikings",
+   "primaryColor": "#000000",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/northwest.png",
+   "logoOk": true
+  },
+  {
+   "team": "Beatrice",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 240,
+   "coop": false,
+   "schoolSlug": "beatrice",
+   "members": [
+    "beatrice"
+   ],
+   "mascot": "Orangemen/Lady Orange",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/beatrice.png",
+   "logoOk": true
+  },
+  {
+   "team": "Blair",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 225,
+   "coop": false,
+   "schoolSlug": "blair",
+   "members": [
+    "blair"
+   ],
+   "mascot": "Bears",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/blair.png",
+   "logoOk": true
+  },
+  {
+   "team": "Seward",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 208,
+   "coop": false,
+   "schoolSlug": "seward",
+   "members": [
+    "seward"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFD100",
+   "logo": "logos/seward.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gering",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 196,
+   "coop": false,
+   "schoolSlug": "gering",
+   "members": [
+    "gering"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/gering.png",
+   "logoOk": true
+  },
+  {
+   "team": "McCook",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 188,
+   "coop": false,
+   "schoolSlug": "mccook",
+   "members": [
+    "mccook"
+   ],
+   "mascot": "Bison",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/mccook.png",
+   "logoOk": true
+  },
+  {
+   "team": "York",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 184,
+   "coop": false,
+   "schoolSlug": "york",
+   "members": [
+    "york"
+   ],
+   "mascot": "Dukes",
+   "primaryColor": "#002147",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/york.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Gross Catholic",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 167,
+   "coop": false,
+   "schoolSlug": "omaha-gross-catholic",
+   "members": [
+    "omaha-gross-catholic"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#CC5500",
+   "logo": "logos/omaha-gross-catholic.svg",
+   "logoOk": true
+  },
+  {
+   "team": "Plattsmouth",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 166,
+   "coop": false,
+   "schoolSlug": "plattsmouth",
+   "members": [
+    "plattsmouth"
+   ],
+   "mascot": "Blue Devils",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/plattsmouth.png",
+   "logoOk": true
+  },
+  {
+   "team": "Aurora",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 161,
+   "coop": false,
+   "schoolSlug": "aurora",
+   "members": [
+    "aurora"
+   ],
+   "mascot": "Huskies",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/aurora.png",
+   "logoOk": true
+  },
+  {
+   "team": "Platteview",
+   "footballClass": "B",
+   "players": 11,
+   "boysEnrollment": 161,
+   "coop": false,
+   "schoolSlug": "platteview",
+   "members": [
+    "platteview"
+   ],
+   "mascot": "Trojans",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/platteview.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Roncalli Catholic",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 151,
+   "coop": false,
+   "schoolSlug": "omaha-roncalli-catholic",
+   "members": [
+    "omaha-roncalli-catholic"
+   ],
+   "mascot": "Crimson Pride",
+   "primaryColor": "#C41E3A",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/omaha-roncalli-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wayne",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 147,
+   "coop": false,
+   "schoolSlug": "wayne",
+   "members": [
+    "wayne"
+   ],
+   "mascot": "Blue Devils",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wayne.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ashland-Greenwood",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 129,
+   "coop": false,
+   "schoolSlug": "ashland-greenwood",
+   "members": [
+    "ashland-greenwood"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/ashland-greenwood.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sidney",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 127,
+   "coop": false,
+   "schoolSlug": "sidney",
+   "members": [
+    "sidney"
+   ],
+   "mascot": "Red Raiders/Lady Raiders",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/sidney.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wahoo",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 127,
+   "coop": false,
+   "schoolSlug": "wahoo",
+   "members": [
+    "wahoo"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/wahoo.png",
+   "logoOk": true
+  },
+  {
+   "team": "Holdrege",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 125,
+   "coop": false,
+   "schoolSlug": "holdrege",
+   "members": [
+    "holdrege"
+   ],
+   "mascot": "Dusters",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/holdrege.png",
+   "logoOk": true
+  },
+  {
+   "team": "Omaha Concordia",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 125,
+   "coop": false,
+   "schoolSlug": "concordia-omaha",
+   "members": [
+    "concordia-omaha"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#002147",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/concordia-omaha.png",
+   "logoOk": true
+  },
+  {
+   "team": "Mount Michael Benedictine",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 123,
+   "coop": false,
+   "schoolSlug": "mount-michael-benedictine",
+   "members": [
+    "mount-michael-benedictine"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/mount-michael-benedictine.png",
+   "logoOk": true
+  },
+  {
+   "team": "Columbus Lakeview",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 120,
+   "coop": false,
+   "schoolSlug": "columbus-lakeview",
+   "members": [
+    "columbus-lakeview"
+   ],
+   "mascot": "Vikings",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/columbus-lakeview.png",
+   "logoOk": true
+  },
+  {
+   "team": "Douglas County West",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 117,
+   "coop": false,
+   "schoolSlug": "douglas-county-west",
+   "members": [
+    "douglas-county-west"
+   ],
+   "mascot": "Falcons",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/douglas-county-west.png",
+   "logoOk": true
+  },
+  {
+   "team": "Fort Calhoun",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 111,
+   "coop": false,
+   "schoolSlug": "fort-calhoun",
+   "members": [
+    "fort-calhoun"
+   ],
+   "mascot": "Pioneers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/fort-calhoun.png",
+   "logoOk": true
+  },
+  {
+   "team": "Syracuse",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 101,
+   "coop": false,
+   "schoolSlug": "syracuse",
+   "members": [
+    "syracuse"
+   ],
+   "mascot": "Rockets",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/syracuse.png",
+   "logoOk": true
+  },
+  {
+   "team": "Boys Town",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 100,
+   "coop": false,
+   "schoolSlug": "boys-town",
+   "members": [
+    "boys-town"
+   ],
+   "mascot": "Cowboys",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/boys-town.png",
+   "logoOk": true
+  },
+  {
+   "team": "Milford",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 100,
+   "coop": false,
+   "schoolSlug": "milford",
+   "members": [
+    "milford"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/milford.png",
+   "logoOk": true
+  },
+  {
+   "team": "Chadron",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 98,
+   "coop": false,
+   "schoolSlug": "chadron",
+   "members": [
+    "chadron"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#BB0000",
+   "secondaryColor": "#000000",
+   "logo": "logos/chadron.png",
+   "logoOk": true
+  },
+  {
+   "team": "Arlington",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 97,
+   "coop": false,
+   "schoolSlug": "arlington",
+   "members": [
+    "arlington"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/arlington.png",
+   "logoOk": true
+  },
+  {
+   "team": "Broken Bow",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 94,
+   "coop": false,
+   "schoolSlug": "broken-bow",
+   "members": [
+    "broken-bow"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/broken-bow.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cozad",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 94,
+   "coop": false,
+   "schoolSlug": "cozad",
+   "members": [
+    "cozad"
+   ],
+   "mascot": "Haymakers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/cozad.png",
+   "logoOk": true
+  },
+  {
+   "team": "O'Neill",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 94,
+   "coop": false,
+   "schoolSlug": "oneill",
+   "members": [
+    "oneill"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/oneill.png",
+   "logoOk": true
+  },
+  {
+   "team": "Minden",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 93,
+   "coop": false,
+   "schoolSlug": "minden",
+   "members": [
+    "minden"
+   ],
+   "mascot": "Whippets",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/minden.png",
+   "logoOk": true
+  },
+  {
+   "team": "Auburn",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 91,
+   "coop": false,
+   "schoolSlug": "auburn",
+   "members": [
+    "auburn"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/auburn.png",
+   "logoOk": true
+  },
+  {
+   "team": "Central City",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 91,
+   "coop": false,
+   "schoolSlug": "central-city",
+   "members": [
+    "central-city"
+   ],
+   "mascot": "Bison",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/central-city.png",
+   "logoOk": true
+  },
+  {
+   "team": "Raymond Central",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 88,
+   "coop": false,
+   "schoolSlug": "raymond-central",
+   "members": [
+    "raymond-central"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#002147",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/raymond-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Adams Central",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 87,
+   "coop": false,
+   "schoolSlug": "adams-central",
+   "members": [
+    "adams-central"
+   ],
+   "mascot": "Patriots",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/adams-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ogallala",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 87,
+   "coop": false,
+   "schoolSlug": "ogallala",
+   "members": [
+    "ogallala"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/ogallala.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Christian",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 86,
+   "coop": false,
+   "schoolSlug": "lincoln-christian",
+   "members": [
+    "lincoln-christian"
+   ],
+   "mascot": "Crusaders",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lincoln-christian.png",
+   "logoOk": true
+  },
+  {
+   "team": "Pierce",
+   "footballClass": "C1",
+   "players": 11,
+   "boysEnrollment": 82,
+   "coop": false,
+   "schoolSlug": "pierce",
+   "members": [
+    "pierce"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/pierce.png",
+   "logoOk": true
+  },
+  {
+   "team": "Battle Creek",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 80,
+   "coop": false,
+   "schoolSlug": "battle-creek",
+   "members": [
+    "battle-creek"
+   ],
+   "mascot": "Braves/Bravettes",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/battle-creek.png",
+   "logoOk": true
+  },
+  {
+   "team": "Columbus Scotus",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 80,
+   "coop": false,
+   "schoolSlug": "scotus-central-catholic",
+   "members": [
+    "scotus-central-catholic"
+   ],
+   "mascot": "Shamrocks",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/scotus-central-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gothenburg",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 78,
+   "coop": false,
+   "schoolSlug": "gothenburg",
+   "members": [
+    "gothenburg"
+   ],
+   "mascot": "Swedes",
+   "primaryColor": "#C41E3A",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/gothenburg.png",
+   "logoOk": true
+  },
+  {
+   "team": "Grand Island Central Catholic",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 77,
+   "coop": false,
+   "schoolSlug": "grand-island-central-catholic",
+   "members": [
+    "grand-island-central-catholic"
+   ],
+   "mascot": "Crusaders",
+   "primaryColor": "#9BDDFF",
+   "secondaryColor": "#002147",
+   "logo": "logos/grand-island-central-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lincoln Lutheran",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 76,
+   "coop": false,
+   "schoolSlug": "lincoln-lutheran",
+   "members": [
+    "lincoln-lutheran"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#002147",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/lincoln-lutheran.png",
+   "logoOk": true
+  },
+  {
+   "team": "Logan View",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 76,
+   "coop": false,
+   "schoolSlug": "logan-view",
+   "members": [
+    "logan-view"
+   ],
+   "mascot": "Raiders",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/logan-view.png",
+   "logoOk": true
+  },
+  {
+   "team": "Boone Central",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 75,
+   "coop": false,
+   "schoolSlug": "boone-central",
+   "members": [
+    "boone-central"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/boone-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Louisville",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 73,
+   "coop": false,
+   "schoolSlug": "louisville",
+   "members": [
+    "louisville"
+   ],
+   "mascot": "Lions",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/louisville.png",
+   "logoOk": true
+  },
+  {
+   "team": "North Bend Central",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 73,
+   "coop": false,
+   "schoolSlug": "north-bend-central",
+   "members": [
+    "north-bend-central"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/north-bend-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bridgeport",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 72,
+   "coop": false,
+   "schoolSlug": "bridgeport",
+   "members": [
+    "bridgeport"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/bridgeport.png",
+   "logoOk": true
+  },
+  {
+   "team": "Palmyra",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 72,
+   "coop": false,
+   "schoolSlug": "palmyra",
+   "members": [
+    "palmyra"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/palmyra.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wilber-Clatonia",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 72,
+   "coop": false,
+   "schoolSlug": "wilber-clatonia",
+   "members": [
+    "wilber-clatonia"
+   ],
+   "mascot": "Wolverines",
+   "primaryColor": "#4CBB17",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wilber-clatonia.png",
+   "logoOk": true
+  },
+  {
+   "team": "Mitchell",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 70,
+   "coop": false,
+   "schoolSlug": "mitchell",
+   "members": [
+    "mitchell"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/mitchell.png",
+   "logoOk": true
+  },
+  {
+   "team": "St. Paul",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 70,
+   "coop": false,
+   "schoolSlug": "st-paul",
+   "members": [
+    "st-paul"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/st-paul.png",
+   "logoOk": true
+  },
+  {
+   "team": "Malcolm",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 69,
+   "coop": false,
+   "schoolSlug": "malcolm",
+   "members": [
+    "malcolm"
+   ],
+   "mascot": "Clippers",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/malcolm.png",
+   "logoOk": true
+  },
+  {
+   "team": "Doniphan-Trumbull",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 66,
+   "coop": false,
+   "schoolSlug": "doniphan-trumbull",
+   "members": [
+    "doniphan-trumbull"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/doniphan-trumbull.png",
+   "logoOk": true
+  },
+  {
+   "team": "Yutan",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 65,
+   "coop": false,
+   "schoolSlug": "yutan",
+   "members": [
+    "yutan"
+   ],
+   "mascot": "Chieftains",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/yutan.png",
+   "logoOk": true
+  },
+  {
+   "team": "Summerland",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 64,
+   "coop": false,
+   "schoolSlug": "summerland",
+   "members": [
+    "summerland"
+   ],
+   "mascot": "Bobcats",
+   "primaryColor": "#7BAFD4",
+   "secondaryColor": "#000000",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Norfolk Catholic",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 63,
+   "coop": false,
+   "schoolSlug": "norfolk-catholic",
+   "members": [
+    "norfolk-catholic"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/norfolk-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Valentine",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 60,
+   "coop": false,
+   "schoolSlug": "valentine",
+   "members": [
+    "valentine"
+   ],
+   "mascot": "Badgers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/valentine.png",
+   "logoOk": true
+  },
+  {
+   "team": "Heartland / Hampton (H&H)",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 59,
+   "coop": true,
+   "schoolSlug": "heartland",
+   "members": [
+    "heartland",
+    "hampton"
+   ],
+   "mascot": "Huskies",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/heartland.png",
+   "logoOk": true
+  },
+  {
+   "team": "Plainview / Osmond",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 59,
+   "coop": true,
+   "schoolSlug": "plainview",
+   "members": [
+    "plainview",
+    "osmond"
+   ],
+   "mascot": "Pirates",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/plainview.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wood River",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 59,
+   "coop": false,
+   "schoolSlug": "wood-river",
+   "members": [
+    "wood-river"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wood-river.png",
+   "logoOk": true
+  },
+  {
+   "team": "Fillmore Central",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 58,
+   "coop": false,
+   "schoolSlug": "fillmore-central",
+   "members": [
+    "fillmore-central"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#000000",
+   "logo": "logos/fillmore-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ord",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 57,
+   "coop": false,
+   "schoolSlug": "ord",
+   "members": [
+    "ord"
+   ],
+   "mascot": "Chanticleers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/ord.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bishop Neumann",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 53,
+   "coop": false,
+   "schoolSlug": "bishop-neumann",
+   "members": [
+    "bishop-neumann"
+   ],
+   "mascot": "Cavaliers",
+   "primaryColor": "#BB0000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/bishop-neumann.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hershey",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 53,
+   "coop": false,
+   "schoolSlug": "hershey",
+   "members": [
+    "hershey"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/hershey.png",
+   "logoOk": true
+  },
+  {
+   "team": "Archbishop Bergan",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 52,
+   "coop": false,
+   "schoolSlug": "bergan-catholic",
+   "members": [
+    "bergan-catholic"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#4CBB17",
+   "secondaryColor": "#000000",
+   "logo": "logos/bergan-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cedar Catholic",
+   "footballClass": "C2",
+   "players": 11,
+   "boysEnrollment": 51,
+   "coop": false,
+   "schoolSlug": "cedar-catholic",
+   "members": [
+    "cedar-catholic"
+   ],
+   "mascot": "Trojans",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/cedar-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gibbon",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 55,
+   "coop": false,
+   "schoolSlug": "gibbon",
+   "members": [
+    "gibbon"
+   ],
+   "mascot": "Buffaloes",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/gibbon.png",
+   "logoOk": true
+  },
+  {
+   "team": "Pender",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 55,
+   "coop": false,
+   "schoolSlug": "pender",
+   "members": [
+    "pender"
+   ],
+   "mascot": "Pendragons",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/pender.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ponca",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 55,
+   "coop": false,
+   "schoolSlug": "ponca",
+   "members": [
+    "ponca"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/ponca.png",
+   "logoOk": true
+  },
+  {
+   "team": "West Holt",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 54,
+   "coop": false,
+   "schoolSlug": "west-holt",
+   "members": [
+    "west-holt"
+   ],
+   "mascot": "Huskies",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/west-holt.png",
+   "logoOk": true
+  },
+  {
+   "team": "Alma",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 52,
+   "coop": false,
+   "schoolSlug": "alma",
+   "members": [
+    "alma"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/alma.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elkhorn Valley",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 52,
+   "coop": false,
+   "schoolSlug": "elkhorn-valley",
+   "members": [
+    "elkhorn-valley"
+   ],
+   "mascot": "Falcons",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/elkhorn-valley.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sutton",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 51,
+   "coop": false,
+   "schoolSlug": "sutton",
+   "members": [
+    "sutton"
+   ],
+   "mascot": "Mustangs/Fillies",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/sutton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Thayer Central",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 51,
+   "coop": false,
+   "schoolSlug": "thayer-central",
+   "members": [
+    "thayer-central"
+   ],
+   "mascot": "Titans",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/thayer-central.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cedar Bluffs",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 50,
+   "coop": false,
+   "schoolSlug": "cedar-bluffs",
+   "members": [
+    "cedar-bluffs"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#9BDDFF",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/cedar-bluffs.png",
+   "logoOk": true
+  },
+  {
+   "team": "Johnson-Brock",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 50,
+   "coop": false,
+   "schoolSlug": "johnson-brock",
+   "members": [
+    "johnson-brock"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/johnson-brock.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sandy Creek",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 50,
+   "coop": false,
+   "schoolSlug": "sandy-creek",
+   "members": [
+    "sandy-creek"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/sandy-creek.png",
+   "logoOk": true
+  },
+  {
+   "team": "Kimball",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 49,
+   "coop": false,
+   "schoolSlug": "kimball",
+   "members": [
+    "kimball"
+   ],
+   "mascot": "Longhorns",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/kimball.png",
+   "logoOk": true
+  },
+  {
+   "team": "Stanton",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 49,
+   "coop": false,
+   "schoolSlug": "stanton",
+   "members": [
+    "stanton"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/stanton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Arcadia / Loup City",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": true,
+   "schoolSlug": "arcadia",
+   "members": [
+    "arcadia",
+    "loup-city"
+   ],
+   "mascot": "Huskies/Rebels",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/arcadia.png",
+   "logoOk": true
+  },
+  {
+   "team": "Centura",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "centura",
+   "members": [
+    "centura"
+   ],
+   "mascot": "Centurions",
+   "primaryColor": "#800020",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/centura.png",
+   "logoOk": true
+  },
+  {
+   "team": "Crofton",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "crofton",
+   "members": [
+    "crofton"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/crofton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cross County",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "cross-county",
+   "members": [
+    "cross-county"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#002147",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/cross-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elm Creek",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "elm-creek",
+   "members": [
+    "elm-creek"
+   ],
+   "mascot": "Buffaloes",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/elm-creek.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elmwood-Murdock",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "elmwood-murdock",
+   "members": [
+    "elmwood-murdock"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#A2AAAD",
+   "secondaryColor": "#000000",
+   "logo": "logos/elmwood-murdock.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hartington-Newcastle",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "hartington-newcastle",
+   "members": [
+    "hartington-newcastle"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/hartington-newcastle.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ravenna",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "ravenna",
+   "members": [
+    "ravenna"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/ravenna.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wisner-Pilger",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 48,
+   "coop": false,
+   "schoolSlug": "wisner-pilger",
+   "members": [
+    "wisner-pilger"
+   ],
+   "mascot": "Gators",
+   "primaryColor": "#4CBB17",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wisner-pilger.png",
+   "logoOk": true
+  },
+  {
+   "team": "Gordon-Rushville",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 47,
+   "coop": false,
+   "schoolSlug": "gordon-rushville",
+   "members": [
+    "gordon-rushville"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FF6A13",
+   "logo": "logos/gordon-rushville.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lutheran High Northeast",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 46,
+   "coop": false,
+   "schoolSlug": "lutheran-high-northeast",
+   "members": [
+    "lutheran-high-northeast"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lutheran-high-northeast.png",
+   "logoOk": true
+  },
+  {
+   "team": "Twin River",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 46,
+   "coop": false,
+   "schoolSlug": "twin-river",
+   "members": [
+    "twin-river"
+   ],
+   "mascot": "Titans",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#000000",
+   "logo": "logos/twin-river.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hastings St. Cecilia",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 45,
+   "coop": false,
+   "schoolSlug": "hastings-st-cecilia",
+   "members": [
+    "hastings-st-cecilia"
+   ],
+   "mascot": "Bluehawks/Hawkettes",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/hastings-st-cecilia.png",
+   "logoOk": true
+  },
+  {
+   "team": "Amherst",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 45,
+   "coop": false,
+   "schoolSlug": "amherst",
+   "members": [
+    "amherst"
+   ],
+   "mascot": "Broncos",
+   "primaryColor": "#BB0000",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/amherst.png",
+   "logoOk": true
+  },
+  {
+   "team": "Homer",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 45,
+   "coop": false,
+   "schoolSlug": "homer",
+   "members": [
+    "homer"
+   ],
+   "mascot": "Knights/Lady Knights",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/homer.png",
+   "logoOk": true
+  },
+  {
+   "team": "Nebraska Christian",
+   "footballClass": "D1",
+   "players": 8,
+   "boysEnrollment": 45,
+   "coop": false,
+   "schoolSlug": "nebraska-christian",
+   "members": [
+    "nebraska-christian"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#002147",
+   "secondaryColor": "#9BDDFF",
+   "logo": "logos/nebraska-christian.png",
+   "logoOk": true
+  },
+  {
+   "team": "Laurel-Concord-Coleridge",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 43,
+   "coop": false,
+   "schoolSlug": "laurel-concord-coleridge",
+   "members": [
+    "laurel-concord-coleridge"
+   ],
+   "mascot": "Bears",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/laurel-concord-coleridge.png",
+   "logoOk": true
+  },
+  {
+   "team": "Superior",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 43,
+   "coop": false,
+   "schoolSlug": "superior",
+   "members": [
+    "superior"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/superior.png",
+   "logoOk": true
+  },
+  {
+   "team": "Aquinas Catholic",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 42,
+   "coop": false,
+   "schoolSlug": "aquinas-catholic",
+   "members": [
+    "aquinas-catholic"
+   ],
+   "mascot": "Monarchs",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/aquinas-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Arapahoe",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 42,
+   "coop": false,
+   "schoolSlug": "arapahoe",
+   "members": [
+    "arapahoe"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/arapahoe.png",
+   "logoOk": true
+  },
+  {
+   "team": "Humphrey / Lindsay Academy",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 42,
+   "coop": true,
+   "schoolSlug": "humphrey",
+   "members": [
+    "humphrey",
+    "lindsay-academy"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/humphrey.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bancroft-Rosalie",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 41,
+   "coop": false,
+   "schoolSlug": "bancroft-rosalie",
+   "members": [
+    "bancroft-rosalie"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#89CFF0",
+   "secondaryColor": "#002147",
+   "logo": "logos/bancroft-rosalie.png",
+   "logoOk": true
+  },
+  {
+   "team": "Creighton",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 41,
+   "coop": false,
+   "schoolSlug": "creighton",
+   "members": [
+    "creighton"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/creighton.png",
+   "logoOk": true
+  },
+  {
+   "team": "East Butler",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 41,
+   "coop": false,
+   "schoolSlug": "east-butler",
+   "members": [
+    "east-butler"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/east-butler.png",
+   "logoOk": true
+  },
+  {
+   "team": "Newman Grove / St. Edward",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 41,
+   "coop": true,
+   "schoolSlug": "newman-grove",
+   "members": [
+    "newman-grove",
+    "st-edward"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Hemingford",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 40,
+   "coop": false,
+   "schoolSlug": "hemingford",
+   "members": [
+    "hemingford"
+   ],
+   "mascot": "Bobcats",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/hemingford.png",
+   "logoOk": true
+  },
+  {
+   "team": "Maywood / Hayes Center",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 40,
+   "coop": true,
+   "schoolSlug": "maywood",
+   "members": [
+    "maywood",
+    "hayes-center"
+   ],
+   "mascot": "Wolves",
+   "primaryColor": "#39FF14",
+   "secondaryColor": "#000000",
+   "logo": "logos/maywood.png",
+   "logoOk": true
+  },
+  {
+   "team": "Neligh-Oakdale",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 40,
+   "coop": false,
+   "schoolSlug": "neligh-oakdale",
+   "members": [
+    "neligh-oakdale"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/neligh-oakdale.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lourdes Central Catholic",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": false,
+   "schoolSlug": "lourdes-central-catholic",
+   "members": [
+    "lourdes-central-catholic"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lourdes-central-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Oakland-Craig",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": false,
+   "schoolSlug": "oakland-craig",
+   "members": [
+    "oakland-craig"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/oakland-craig.png",
+   "logoOk": true
+  },
+  {
+   "team": "Perkins County",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": false,
+   "schoolSlug": "perkins-county",
+   "members": [
+    "perkins-county"
+   ],
+   "mascot": "Plainsmen",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/perkins-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Shelby-Rising City",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": false,
+   "schoolSlug": "shelby-rising-city",
+   "members": [
+    "shelby-rising-city"
+   ],
+   "mascot": "Huskies",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/shelby-rising-city.png",
+   "logoOk": true
+  },
+  {
+   "team": "South Loup (Arnold / Callaway)",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": true,
+   "schoolSlug": "arnold",
+   "members": [
+    "arnold",
+    "callaway"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/arnold.png",
+   "logoOk": true
+  },
+  {
+   "team": "Tri County Northeast (Allen / Emerson-Hubbard)",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 39,
+   "coop": true,
+   "schoolSlug": "allen",
+   "members": [
+    "allen",
+    "emerson-hubbard"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/allen.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hi-Line (Elwood / Eustis-Farnam)",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 37,
+   "coop": true,
+   "schoolSlug": "elwood",
+   "members": [
+    "elwood",
+    "eustis-farnam"
+   ],
+   "mascot": "Pirates",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/elwood.png",
+   "logoOk": true
+  },
+  {
+   "team": "Howells-Dodge",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 37,
+   "coop": false,
+   "schoolSlug": "howells-dodge",
+   "members": [
+    "howells-dodge"
+   ],
+   "mascot": "Jaguars",
+   "primaryColor": "#228B22",
+   "secondaryColor": "#000000",
+   "logo": "logos/howells-dodge.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lyons-Decatur Northeast",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 37,
+   "coop": false,
+   "schoolSlug": "lyons-decatur-northeast",
+   "members": [
+    "lyons-decatur-northeast"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/lyons-decatur-northeast.png",
+   "logoOk": true
+  },
+  {
+   "team": "North Platte St. Patrick's",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 37,
+   "coop": false,
+   "schoolSlug": "north-platte-st-patricks",
+   "members": [
+    "north-platte-st-patricks"
+   ],
+   "mascot": "Irish/Lady Irish",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/north-platte-st-patricks.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ainsworth",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": false,
+   "schoolSlug": "ainsworth",
+   "members": [
+    "ainsworth"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/ainsworth.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bertrand",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": false,
+   "schoolSlug": "bertrand",
+   "members": [
+    "bertrand"
+   ],
+   "mascot": "Vikings",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/bertrand.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bloomfield",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": false,
+   "schoolSlug": "bloomfield",
+   "members": [
+    "bloomfield"
+   ],
+   "mascot": "Bees",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/bloomfield.png",
+   "logoOk": true
+  },
+  {
+   "team": "Loomis",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": false,
+   "schoolSlug": "loomis",
+   "members": [
+    "loomis"
+   ],
+   "mascot": "Wolves",
+   "primaryColor": "#4CBB17",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/loomis.png",
+   "logoOk": true
+  },
+  {
+   "team": "Niobrara / Verdigre",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": true,
+   "schoolSlug": "niobrara",
+   "members": [
+    "niobrara",
+    "verdigre"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#000000",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Omaha Christian",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 36,
+   "coop": false,
+   "schoolSlug": "omaha-christian",
+   "members": [
+    "omaha-christian"
+   ],
+   "mascot": "Guardians",
+   "primaryColor": "#000000",
+   "secondaryColor": "#0033A0",
+   "logo": "logos/omaha-christian.png",
+   "logoOk": true
+  },
+  {
+   "team": "Franklin",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 35,
+   "coop": false,
+   "schoolSlug": "franklin",
+   "members": [
+    "franklin"
+   ],
+   "mascot": "Flyers",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/franklin.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hitchcock County",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 35,
+   "coop": false,
+   "schoolSlug": "hitchcock-county",
+   "members": [
+    "hitchcock-county"
+   ],
+   "mascot": "Falcons",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#000000",
+   "logo": "logos/hitchcock-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Kenesaw",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 35,
+   "coop": false,
+   "schoolSlug": "kenesaw",
+   "members": [
+    "kenesaw"
+   ],
+   "mascot": "Blue Devils",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/kenesaw.png",
+   "logoOk": true
+  },
+  {
+   "team": "Shelton",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 35,
+   "coop": false,
+   "schoolSlug": "shelton",
+   "members": [
+    "shelton"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/shelton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wilcox-Hildreth",
+   "footballClass": "D2",
+   "players": 8,
+   "boysEnrollment": 35,
+   "coop": false,
+   "schoolSlug": "wilcox-hildreth",
+   "members": [
+    "wilcox-hildreth"
+   ],
+   "mascot": "Falcons",
+   "primaryColor": "#A2AAAD",
+   "secondaryColor": "#000000",
+   "logo": "logos/wilcox-hildreth.png",
+   "logoOk": true
+  },
+  {
+   "team": "North Central (Keya Paha / Rock County)",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 33,
+   "coop": true,
+   "schoolSlug": "keya-paha-county",
+   "members": [
+    "keya-paha-county",
+    "rock-county"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#000000",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Osceola",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 33,
+   "coop": false,
+   "schoolSlug": "osceola",
+   "members": [
+    "osceola"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/osceola.png",
+   "logoOk": true
+  },
+  {
+   "team": "Weeping Water",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 33,
+   "coop": false,
+   "schoolSlug": "weeping-water",
+   "members": [
+    "weeping-water"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/weeping-water.png",
+   "logoOk": true
+  },
+  {
+   "team": "Winside",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 33,
+   "coop": false,
+   "schoolSlug": "winside",
+   "members": [
+    "winside"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Boyd County",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 32,
+   "coop": false,
+   "schoolSlug": "boyd-county",
+   "members": [
+    "boyd-county"
+   ],
+   "mascot": "Spartans",
+   "primaryColor": "#002147",
+   "secondaryColor": "#000000",
+   "logo": "logos/boyd-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Central Valley",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 32,
+   "coop": false,
+   "schoolSlug": "central-valley",
+   "members": [
+    "central-valley"
+   ],
+   "mascot": "Cougars",
+   "primaryColor": "#002147",
+   "secondaryColor": "#36454F",
+   "logo": "logos/central-valley.png",
+   "logoOk": true
+  },
+  {
+   "team": "Chambers / Wheeler Central",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 32,
+   "coop": true,
+   "schoolSlug": "chambers",
+   "members": [
+    "chambers",
+    "wheeler-central"
+   ],
+   "mascot": "Coyotes",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#FFFFFF",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Guardian Angels Central Catholic",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 32,
+   "coop": false,
+   "schoolSlug": "guardian-angels-central-catholic",
+   "members": [
+    "guardian-angels-central-catholic"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/guardian-angels-central-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sutherland",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 32,
+   "coop": false,
+   "schoolSlug": "sutherland",
+   "members": [
+    "sutherland"
+   ],
+   "mascot": "Sailors",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/sutherland.png",
+   "logoOk": true
+  },
+  {
+   "team": "Bayard",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "bayard",
+   "members": [
+    "bayard"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/bayard.png",
+   "logoOk": true
+  },
+  {
+   "team": "Burwell",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "burwell",
+   "members": [
+    "burwell"
+   ],
+   "mascot": "Longhorns",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/burwell.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cambridge",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "cambridge",
+   "members": [
+    "cambridge"
+   ],
+   "mascot": "Trojans",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/cambridge.png",
+   "logoOk": true
+  },
+  {
+   "team": "Dundy County-Stratton",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "dundy-county-stratton",
+   "members": [
+    "dundy-county-stratton"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/dundy-county-stratton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Maxwell",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "maxwell",
+   "members": [
+    "maxwell"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FF6A13",
+   "logo": "logos/maxwell.png",
+   "logoOk": true
+  },
+  {
+   "team": "Palmer",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 31,
+   "coop": false,
+   "schoolSlug": "palmer",
+   "members": [
+    "palmer"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/palmer.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lawrence-Nelson",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 30,
+   "coop": false,
+   "schoolSlug": "lawrence-nelson",
+   "members": [
+    "lawrence-nelson"
+   ],
+   "mascot": "Raiders",
+   "primaryColor": "#FFFFFF",
+   "secondaryColor": "#000000",
+   "logo": "logos/lawrence-nelson.png",
+   "logoOk": true
+  },
+  {
+   "team": "Twin Loup (Sargent / Loup County)",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 30,
+   "coop": true,
+   "schoolSlug": "sargent",
+   "members": [
+    "sargent",
+    "loup-county"
+   ],
+   "mascot": "Wolves",
+   "primaryColor": "#800020",
+   "secondaryColor": "#000000",
+   "logo": "logos/sargent.png",
+   "logoOk": true
+  },
+  {
+   "team": "Randolph",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 29,
+   "coop": false,
+   "schoolSlug": "randolph",
+   "members": [
+    "randolph"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/randolph.png",
+   "logoOk": true
+  },
+  {
+   "team": "St. Mary's",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 29,
+   "coop": false,
+   "schoolSlug": "st-marys",
+   "members": [
+    "st-marys"
+   ],
+   "mascot": "Cardinals",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/st-marys.png",
+   "logoOk": true
+  },
+  {
+   "team": "Anselmo-Merna",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 28,
+   "coop": false,
+   "schoolSlug": "anselmo-merna",
+   "members": [
+    "anselmo-merna"
+   ],
+   "mascot": "Coyotes",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/anselmo-merna.png",
+   "logoOk": true
+  },
+  {
+   "team": "Axtell",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 28,
+   "coop": false,
+   "schoolSlug": "axtell",
+   "members": [
+    "axtell"
+   ],
+   "mascot": "Wildcats/Lady Cats",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/axtell.png",
+   "logoOk": true
+  },
+  {
+   "team": "Pleasanton",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 28,
+   "coop": false,
+   "schoolSlug": "pleasanton",
+   "members": [
+    "pleasanton"
+   ],
+   "mascot": "Bulldogs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/pleasanton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wausa",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 28,
+   "coop": false,
+   "schoolSlug": "wausa",
+   "members": [
+    "wausa"
+   ],
+   "mascot": "Vikings/Lady Vikings",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/wausa.png",
+   "logoOk": true
+  },
+  {
+   "team": "Deshler",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 27,
+   "coop": false,
+   "schoolSlug": "deshler",
+   "members": [
+    "deshler"
+   ],
+   "mascot": "Dragons",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/deshler.png",
+   "logoOk": true
+  },
+  {
+   "team": "Overton",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 26,
+   "coop": false,
+   "schoolSlug": "overton",
+   "members": [
+    "overton"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/overton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Archangels Catholic",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 25,
+   "coop": false,
+   "schoolSlug": "archangels-catholic",
+   "members": [
+    "archangels-catholic"
+   ],
+   "mascot": "Defenders",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/archangels-catholic.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sandhills Valley (McPherson County / Stapleton)",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 24,
+   "coop": true,
+   "schoolSlug": "mcpherson-county",
+   "members": [
+    "mcpherson-county",
+    "stapleton"
+   ],
+   "mascot": "Longhorns/Mavericks",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Brady",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "brady",
+   "members": [
+    "brady"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/brady.png",
+   "logoOk": true
+  },
+  {
+   "team": "Clarkson",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "clarkson",
+   "members": [
+    "clarkson"
+   ],
+   "mascot": "Coyotes",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/clarkson.png",
+   "logoOk": true
+  },
+  {
+   "team": "Leigh",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "leigh",
+   "members": [
+    "leigh"
+   ],
+   "mascot": "Panthers",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/leigh.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sandhills / Thedford",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 22,
+   "coop": true,
+   "schoolSlug": "sandhills",
+   "members": [
+    "sandhills",
+    "thedford"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#228B22",
+   "secondaryColor": "#000000",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Wynot",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 21,
+   "coop": false,
+   "schoolSlug": "wynot",
+   "members": [
+    "wynot"
+   ],
+   "mascot": "Blue Devils",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wynot.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wauneta-Palisade",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "wauneta-palisade",
+   "members": [
+    "wauneta-palisade"
+   ],
+   "mascot": "Broncos",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wauneta-palisade.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elgin Public / Pope John",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 19,
+   "coop": true,
+   "schoolSlug": "elgin",
+   "members": [
+    "elgin",
+    "pope-john"
+   ],
+   "mascot": "Wolfpack",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/elgin.png",
+   "logoOk": true
+  },
+  {
+   "team": "Mullen",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 19,
+   "coop": false,
+   "schoolSlug": "mullen",
+   "members": [
+    "mullen"
+   ],
+   "mascot": "Broncos",
+   "primaryColor": "#000000",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/mullen.png",
+   "logoOk": true
+  },
+  {
+   "team": "Falls City Sacred Heart",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 18,
+   "coop": false,
+   "schoolSlug": "falls-city-sacred-heart",
+   "members": [
+    "falls-city-sacred-heart"
+   ],
+   "mascot": "Irish",
+   "primaryColor": "#007A33",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/falls-city-sacred-heart.png",
+   "logoOk": true
+  },
+  {
+   "team": "Hyannis",
+   "footballClass": "D3",
+   "players": 8,
+   "boysEnrollment": 15,
+   "coop": false,
+   "schoolSlug": "hyannis",
+   "members": [
+    "hyannis"
+   ],
+   "mascot": "Longhorns",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/hyannis.png",
+   "logoOk": true
+  },
+  {
+   "team": "Ansley / Litchfield",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 27,
+   "coop": true,
+   "schoolSlug": "ansley",
+   "members": [
+    "ansley",
+    "litchfield"
+   ],
+   "mascot": "Spartans",
+   "primaryColor": "#000000",
+   "secondaryColor": "#C5B358",
+   "logo": null,
+   "logoOk": false
+  },
+  {
+   "team": "Minatare",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 27,
+   "coop": false,
+   "schoolSlug": "minatare",
+   "members": [
+    "minatare"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/minatare.png",
+   "logoOk": true
+  },
+  {
+   "team": "Garden County",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 26,
+   "coop": false,
+   "schoolSlug": "garden-county",
+   "members": [
+    "garden-county"
+   ],
+   "mascot": "Eagles",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#808080",
+   "logo": "logos/garden-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Pawnee City",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 26,
+   "coop": false,
+   "schoolSlug": "pawnee-city",
+   "members": [
+    "pawnee-city"
+   ],
+   "mascot": "Indians",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#000000",
+   "logo": "logos/pawnee-city.png",
+   "logoOk": true
+  },
+  {
+   "team": "Red Cloud",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 26,
+   "coop": false,
+   "schoolSlug": "red-cloud",
+   "members": [
+    "red-cloud"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#9E1B32",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/red-cloud.png",
+   "logoOk": true
+  },
+  {
+   "team": "Leyton",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 25,
+   "coop": false,
+   "schoolSlug": "leyton",
+   "members": [
+    "leyton"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#C41E3A",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/leyton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Meridian",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 25,
+   "coop": false,
+   "schoolSlug": "meridian",
+   "members": [
+    "meridian"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/meridian.png",
+   "logoOk": true
+  },
+  {
+   "team": "South Platte",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 25,
+   "coop": false,
+   "schoolSlug": "south-platte",
+   "members": [
+    "south-platte"
+   ],
+   "mascot": "Blue Knights",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/south-platte.png",
+   "logoOk": true
+  },
+  {
+   "team": "Dorchester",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 24,
+   "coop": false,
+   "schoolSlug": "dorchester",
+   "members": [
+    "dorchester"
+   ],
+   "mascot": "Longhorns",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/dorchester.png",
+   "logoOk": true
+  },
+  {
+   "team": "Paxton",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 24,
+   "coop": false,
+   "schoolSlug": "paxton",
+   "members": [
+    "paxton"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#002147",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/paxton.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sumner-Eddyville-Miller",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 24,
+   "coop": false,
+   "schoolSlug": "sumner-eddyville-miller",
+   "members": [
+    "sumner-eddyville-miller"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/sumner-eddyville-miller.png",
+   "logoOk": true
+  },
+  {
+   "team": "Cody-Kilgore",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "cody-kilgore",
+   "members": [
+    "cody-kilgore"
+   ],
+   "mascot": "Cowboys",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/cody-kilgore.png",
+   "logoOk": true
+  },
+  {
+   "team": "Grand Island Lutheran",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "grand-island-lutheran",
+   "members": [
+    "grand-island-lutheran"
+   ],
+   "mascot": "Lightning",
+   "primaryColor": "#002147",
+   "secondaryColor": "#C5B358",
+   "logo": "logos/grand-island-lutheran.png",
+   "logoOk": true
+  },
+  {
+   "team": "Silver Lake",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 23,
+   "coop": false,
+   "schoolSlug": "silver-lake",
+   "members": [
+    "silver-lake"
+   ],
+   "mascot": "Mustangs",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/silver-lake.png",
+   "logoOk": true
+  },
+  {
+   "team": "Creek Valley",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 22,
+   "coop": false,
+   "schoolSlug": "creek-valley",
+   "members": [
+    "creek-valley"
+   ],
+   "mascot": "Storm",
+   "primaryColor": "#355E3B",
+   "secondaryColor": "#000000",
+   "logo": "logos/creek-valley.png",
+   "logoOk": true
+  },
+  {
+   "team": "High Plains",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 22,
+   "coop": false,
+   "schoolSlug": "high-plains-community",
+   "members": [
+    "high-plains-community"
+   ],
+   "mascot": "Storm",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/high-plains-community.png",
+   "logoOk": true
+  },
+  {
+   "team": "Stuart",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 22,
+   "coop": false,
+   "schoolSlug": "stuart",
+   "members": [
+    "stuart"
+   ],
+   "mascot": "Broncos",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/stuart.png",
+   "logoOk": true
+  },
+  {
+   "team": "Medicine Valley",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 21,
+   "coop": false,
+   "schoolSlug": "medicine-valley",
+   "members": [
+    "medicine-valley"
+   ],
+   "mascot": "Raiders",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/medicine-valley.png",
+   "logoOk": true
+  },
+  {
+   "team": "Parkview Christian",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 21,
+   "coop": false,
+   "schoolSlug": "parkview-christian",
+   "members": [
+    "parkview-christian"
+   ],
+   "mascot": "Patriots",
+   "primaryColor": "#BB0000",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/parkview-christian.png",
+   "logoOk": true
+  },
+  {
+   "team": "Riverside / Spalding Academy",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 21,
+   "coop": true,
+   "schoolSlug": "riverside",
+   "members": [
+    "riverside",
+    "spalding-academy"
+   ],
+   "mascot": "Chargers",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/riverside.png",
+   "logoOk": true
+  },
+  {
+   "team": "Crawford",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "crawford",
+   "members": [
+    "crawford"
+   ],
+   "mascot": "Rams",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#000000",
+   "logo": "logos/crawford.png",
+   "logoOk": true
+  },
+  {
+   "team": "Giltner",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "giltner",
+   "members": [
+    "giltner"
+   ],
+   "mascot": "Hornets",
+   "primaryColor": "#FF6A13",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/giltner.png",
+   "logoOk": true
+  },
+  {
+   "team": "Potter-Dix",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "potter-dix",
+   "members": [
+    "potter-dix"
+   ],
+   "mascot": "Coyotes",
+   "primaryColor": "#BB0000",
+   "secondaryColor": "#A2AAAD",
+   "logo": "logos/potter-dix.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sterling",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "sterling",
+   "members": [
+    "sterling"
+   ],
+   "mascot": "Jets",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/sterling.png",
+   "logoOk": true
+  },
+  {
+   "team": "Wallace",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 20,
+   "coop": false,
+   "schoolSlug": "wallace",
+   "members": [
+    "wallace"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/wallace.png",
+   "logoOk": true
+  },
+  {
+   "team": "Arthur County",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 19,
+   "coop": false,
+   "schoolSlug": "arthur-county",
+   "members": [
+    "arthur-county"
+   ],
+   "mascot": "Wolves",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/arthur-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Lewiston",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 19,
+   "coop": false,
+   "schoolSlug": "lewiston",
+   "members": [
+    "lewiston"
+   ],
+   "mascot": "Tigers",
+   "primaryColor": "#7A0019",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/lewiston.png",
+   "logoOk": true
+  },
+  {
+   "team": "Nebraska Lutheran",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 18,
+   "coop": false,
+   "schoolSlug": "nebraska-lutheran",
+   "members": [
+    "nebraska-lutheran"
+   ],
+   "mascot": "Knights",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFC72C",
+   "logo": "logos/nebraska-lutheran.png",
+   "logoOk": true
+  },
+  {
+   "team": "Santee",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 15,
+   "coop": false,
+   "schoolSlug": "santee",
+   "members": [
+    "santee"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#0033A0",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/santee.png",
+   "logoOk": true
+  },
+  {
+   "team": "Banner County",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 13,
+   "coop": false,
+   "schoolSlug": "banner-county",
+   "members": [
+    "banner-county"
+   ],
+   "mascot": "Wildcats",
+   "primaryColor": "#0047BB",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/banner-county.png",
+   "logoOk": true
+  },
+  {
+   "team": "Scribner-Snyder",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 13,
+   "coop": false,
+   "schoolSlug": "scribner-snyder",
+   "members": [
+    "scribner-snyder"
+   ],
+   "mascot": "Trojans",
+   "primaryColor": "#C8102E",
+   "secondaryColor": "#FFFFFF",
+   "logo": "logos/scribner-snyder.png",
+   "logoOk": true
+  },
+  {
+   "team": "Elba",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 12,
+   "coop": false,
+   "schoolSlug": "elba",
+   "members": [
+    "elba"
+   ],
+   "mascot": "Bluejays",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": "logos/elba.png",
+   "logoOk": true
+  },
+  {
+   "team": "Sioux County",
+   "footballClass": "D6",
+   "players": 6,
+   "boysEnrollment": 7,
+   "coop": false,
+   "schoolSlug": "sioux-county",
+   "members": [
+    "sioux-county"
+   ],
+   "mascot": "Warriors",
+   "primaryColor": "#582C83",
+   "secondaryColor": "#FFB81C",
+   "logo": null,
+   "logoOk": false
   }
  ]
 }

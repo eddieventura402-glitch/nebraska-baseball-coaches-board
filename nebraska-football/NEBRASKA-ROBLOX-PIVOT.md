@@ -47,3 +47,9 @@ NOT found, verify in the NSAA football manual (https://secure.nsaahome.org/textf
 - **The class column in the package is the 2026-27 BASKETBALL class**, not football. `footballClass` is empty until the NSAA football classification is added (A, B, C1, C2, D1, D2, D6).
 - Logos are resized to 192 px. 257 of 308 are used. Logos flagged in `missing.txt` (looks like pro/college clip art, shared stock art, another school's art, wordmark banners) are **disabled** (`logoOk: false`) and fall back to colors and mascot text. 14 schools have no logo at all.
 - Logos still need written permission before public launch.
+
+## Update: NSAA football classes 2026 & 2027 (official PDF, posted 12.15.25)
+- Source: https://nsaa-static.s3.amazonaws.com/textfile/fbl/2627class.pdf (copy in `data/nsaa/`). 247 teams: A 36, B 23, C1 27, C2 29 (11-man); D1 29, D2 33, D3 37 (8-man); D6 33 (6-man).
+- D3 is a new class not in the older NSAA material. 8-man and 6-man are not built yet; those teams play the 11-man game for now.
+- Co-op teams use the lead school's colors, mascot and logo (`data/nsaa/football-aliases.json`, hand-mapped; please check them).
+- The picker now has a class filter.

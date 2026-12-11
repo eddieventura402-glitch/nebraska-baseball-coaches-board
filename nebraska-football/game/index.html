@@ -19,6 +19,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #8d1f28}
 #pick h1{margin:0 0 8px;font-size:28px} #pick label{display:flex;flex-direction:column;gap:4px;font-weight:700;width:min(92vw,420px)}
 #pick select{font-size:17px;padding:10px;border-radius:10px}
 .prev{display:flex;align-items:center;gap:8px;height:52px}.prev img{height:48px;width:48px;object-fit:contain}.sw{width:22px;height:22px;border-radius:5px;border:2px solid #fff}
+.prev small{opacity:.8;font-weight:400}
 .fine{font-size:12px;opacity:.7;text-align:center;max-width:380px}
 @media (pointer:coarse){#stick,#act{display:block}}
 </style></head><body>
@@ -27,6 +28,7 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #8d1f28}
 <div id="msg"></div><div id="hint"></div>
 <div id="menu"></div>
 <div id="pick"><h1>Pick your schools</h1>
+<label>Class (NSAA football 2026-27)<select id="classSel"></select></label>
 <label>You play as<select id="homeSel"></select></label><div id="homePrev" class="prev"></div>
 <label>Opponent (CPU)<select id="awaySel"></select></label><div id="awayPrev" class="prev"></div>
 <button id="start">KICK OFF</button>
