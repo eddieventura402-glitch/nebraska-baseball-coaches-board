@@ -1,0 +1,401 @@
+{
+  "status": "Fronts, coverages and pressures are real and sourced. Front eligibility is a design judgment. matrix_defense_family maps each call to a column of matchup-matrix.json.",
+  "fronts": [
+    {
+      "id": "F01",
+      "name": "4-3 Over",
+      "source": "https://www.matchquarters.com/p/comprehensive-defensive-football-glossary"
+    },
+    {
+      "id": "F02",
+      "name": "4-3 Under",
+      "source": "https://sportstreatise.com/2018/02/a-glossary-of-modern-defensive-formations-pt-i/"
+    },
+    {
+      "id": "F03",
+      "name": "3-4",
+      "source": "https://sportmentary.com/football/football-basics/common-defensive-football-schemes/"
+    },
+    {
+      "id": "F04",
+      "name": "3-3-5 Stack",
+      "source": "https://cfbtrack.com/football-formations/defense"
+    },
+    {
+      "id": "F05",
+      "name": "Bear / 46",
+      "source": "https://blitzplaybook.com/fronts"
+    },
+    {
+      "id": "F06",
+      "name": "Nickel (4-2-5)",
+      "source": "https://sportmentary.com/football/football-basics/common-defensive-football-schemes/"
+    },
+    {
+      "id": "F07",
+      "name": "Dime (4-1-6)",
+      "source": "https://cfbtrack.com/football-formations/defense"
+    },
+    {
+      "id": "F08",
+      "name": "Goal Line",
+      "source": "https://sportmentary.com/football/football-basics/common-defensive-football-schemes/"
+    }
+  ],
+  "calls": [
+    {
+      "id": "COV-01",
+      "kind": "coverage",
+      "name": "Cover 0 (all-out man)",
+      "matrix_defense_family": "C0",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    },
+    {
+      "id": "COV-02",
+      "kind": "coverage",
+      "name": "Cover 1 (man-free)",
+      "matrix_defense_family": "C1",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    },
+    {
+      "id": "COV-03",
+      "kind": "coverage",
+      "name": "Cover 2",
+      "matrix_defense_family": "C2",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    },
+    {
+      "id": "COV-04",
+      "kind": "coverage",
+      "name": "Tampa 2",
+      "matrix_defense_family": "C2",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    },
+    {
+      "id": "COV-05",
+      "kind": "coverage",
+      "name": "Cover 3",
+      "matrix_defense_family": "C3",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.sportologyx.com/blog/football-coverages-explained/"
+    },
+    {
+      "id": "COV-06",
+      "kind": "coverage",
+      "name": "Cover 4 / Quarters",
+      "matrix_defense_family": "C4",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://madebyharold.com/football/quarters/"
+    },
+    {
+      "id": "COV-07",
+      "kind": "coverage",
+      "name": "Cover 6 (split field)",
+      "matrix_defense_family": "C4",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://www.sportologyx.com/blog/football-coverages-explained/"
+    },
+    {
+      "id": "COV-08",
+      "kind": "coverage",
+      "name": "Man Coverage (straight man)",
+      "matrix_defense_family": "C1",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    },
+    {
+      "id": "COV-09",
+      "kind": "coverage",
+      "name": "Zone Coverage (spot-drop)",
+      "matrix_defense_family": "C3",
+      "blitz_side": null,
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.matchquarters.com/p/unlocking-the-fangio-coverage-system"
+    },
+    {
+      "id": "COV-10",
+      "kind": "coverage",
+      "name": "Prevent",
+      "matrix_defense_family": "PRV",
+      "blitz_side": null,
+      "fronts": [
+        "F04",
+        "F06",
+        "F07"
+      ],
+      "source": "https://footballadvantage.com/prevent-defense/"
+    },
+    {
+      "id": "PRS-01",
+      "kind": "pressure",
+      "name": "Edge Blitz Left",
+      "matrix_defense_family": "EDG",
+      "blitz_side": "left",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-02",
+      "kind": "pressure",
+      "name": "Edge Blitz Right",
+      "matrix_defense_family": "EDG",
+      "blitz_side": "right",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-03",
+      "kind": "pressure",
+      "name": "A-Gap / Double A-Gap Pressure",
+      "matrix_defense_family": "AGP",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-04",
+      "kind": "pressure",
+      "name": "Double Mug Look",
+      "matrix_defense_family": "AGP",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F06"
+      ],
+      "source": "https://www.matchquarters.com/p/the-nfls-favorite-double-mug-pressure-texans-broncos-vikings"
+    },
+    {
+      "id": "PRS-05",
+      "kind": "pressure",
+      "name": "Overload Pressure",
+      "matrix_defense_family": "EDG",
+      "blitz_side": "left_or_right",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-06",
+      "kind": "pressure",
+      "name": "Cross Dog",
+      "matrix_defense_family": "EDG",
+      "blitz_side": "left_or_right",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "source": "https://www.matchquarters.com/p/how-to-manipulate-pass-protection-cross-dog-blitz-denver-broncos"
+    },
+    {
+      "id": "PRS-07",
+      "kind": "pressure",
+      "name": "Simulated (Sim) Pressure",
+      "matrix_defense_family": "ZBL",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-08",
+      "kind": "pressure",
+      "name": "Zone Blitz (Fire Zone)",
+      "matrix_defense_family": "ZBL",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "source": "https://americanfootballquarterly.com/article/3339-attacking-the-zone-blitz/"
+    },
+    {
+      "id": "PRS-09",
+      "kind": "pressure",
+      "name": "Corner Blitz",
+      "matrix_defense_family": "CRN",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F06",
+        "F07"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-10",
+      "kind": "pressure",
+      "name": "Safety Blitz",
+      "matrix_defense_family": "CRN",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "source": "https://www.4football.com/football-blog/blitz-types-and-pressure-packages/"
+    },
+    {
+      "id": "PRS-11",
+      "kind": "pressure",
+      "name": "Cover 0 All-Out Blitz",
+      "matrix_defense_family": "C0",
+      "blitz_side": "middle",
+      "fronts": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html"
+    }
+  ]
+}

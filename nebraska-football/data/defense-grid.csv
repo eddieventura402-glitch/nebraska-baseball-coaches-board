@@ -1,0 +1,22 @@
+type,call,4-3 Over,4-3 Under,3-4,3-3-5 Stack,Bear / 46,Nickel (4-2-5),Dime (4-1-6),Goal Line,fronts_that_can_run_it,source
+coverage,Cover 0 (all-out man),Y,Y,Y,Y,Y,Y,,,6,https://proplayvision.com/football-coverage-diagrams.html
+coverage,Cover 1 (man-free),Y,Y,Y,Y,Y,Y,Y,Y,8,https://proplayvision.com/football-coverage-diagrams.html
+coverage,Cover 2,Y,Y,Y,Y,Y,Y,Y,,7,https://proplayvision.com/football-coverage-diagrams.html
+coverage,Tampa 2,Y,Y,Y,Y,Y,Y,Y,,7,https://proplayvision.com/football-coverage-diagrams.html
+coverage,Cover 3,Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.sportologyx.com/blog/football-coverages-explained/
+coverage,Cover 4 / Quarters,Y,Y,Y,Y,Y,Y,Y,,7,https://madebyharold.com/football/quarters/
+coverage,Cover 6 (split field),Y,Y,Y,Y,Y,Y,Y,,7,https://www.sportologyx.com/blog/football-coverages-explained/
+coverage,Man Coverage (straight man),Y,Y,Y,Y,Y,Y,Y,Y,8,https://proplayvision.com/football-coverage-diagrams.html
+coverage,Zone Coverage (spot-drop),Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.matchquarters.com/p/unlocking-the-fangio-coverage-system
+coverage,Prevent,,,,Y,,Y,Y,,3,https://footballadvantage.com/prevent-defense/
+pressure,Edge Blitz Left,Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Edge Blitz Right,Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,A-Gap / Double A-Gap Pressure,Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Double Mug Look,Y,Y,Y,Y,,Y,,,5,https://www.matchquarters.com/p/the-nfls-favorite-double-mug-pressure-texans-broncos-vikings
+pressure,Overload Pressure,Y,Y,Y,Y,Y,Y,Y,Y,8,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Cross Dog,Y,Y,Y,Y,Y,Y,,,6,https://www.matchquarters.com/p/how-to-manipulate-pass-protection-cross-dog-blitz-denver-broncos
+pressure,Simulated (Sim) Pressure,Y,Y,Y,Y,Y,Y,Y,,7,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Zone Blitz (Fire Zone),Y,Y,Y,Y,Y,Y,Y,,7,https://americanfootballquarterly.com/article/3339-attacking-the-zone-blitz/
+pressure,Corner Blitz,Y,Y,Y,Y,,Y,Y,,6,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Safety Blitz,Y,Y,Y,Y,Y,Y,,,6,https://www.4football.com/football-blog/blitz-types-and-pressure-packages/
+pressure,Cover 0 All-Out Blitz,Y,Y,Y,Y,Y,Y,,,6,https://proplayvision.com/football-coverage-diagrams.html

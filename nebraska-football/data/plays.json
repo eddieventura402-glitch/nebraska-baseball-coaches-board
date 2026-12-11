@@ -1,0 +1,1140 @@
+{
+  "status": "48 concepts (21 original + 27 new). Formation eligibility = design judgment (see formation-grid.csv). Variants are design options.",
+  "variants_legend": {
+    "flip": "mirror left/right",
+    "motion": "pre-snap motion added",
+    "rpo": "run-pass option tag",
+    "hot_route": "one receiver can change route pre-snap (audible)",
+    "play-action": "run fake before the pass"
+  },
+  "plays": [
+    {
+      "id": "C01",
+      "concept": "Inside Zone",
+      "family": "Inside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run"
+      ],
+      "source": "https://www.4football.com/football-blog/the-run-game-inside-zone-outside-zone-and-power/",
+      "starter_level_1": true,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C02",
+      "concept": "Power",
+      "family": "Inside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "PI",
+        "WT",
+        "GL",
+        "HJ",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-complete-guide-to-the-power-play",
+      "starter_level_1": true,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C03",
+      "concept": "QB Sneak",
+      "family": "Inside run (short yardage)",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "PI",
+        "GL",
+        "HJ"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run-short-yardage"
+      ],
+      "source": "https://rollcoverage.com/tools/sneaks",
+      "starter_level_1": true,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C04",
+      "concept": "Outside Zone (Stretch)",
+      "family": "Outside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "WT",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "outside-run"
+      ],
+      "source": "https://openplayfootball.com/playbook/offense/outside-zone",
+      "starter_level_1": true,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C05",
+      "concept": "Midline / Triple Option",
+      "family": "Outside run (option)",
+      "play_type": "option",
+      "formations": [
+        "IF",
+        "PI",
+        "WT"
+      ],
+      "variants": [
+        "flip",
+        "motion",
+        "rpo"
+      ],
+      "tags": [
+        "outside-run-option"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-midline-option-the-complete-guide",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C06",
+      "concept": "Counter",
+      "family": "Misdirection run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "PI",
+        "WT",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "misdirection-run"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-complete-guide-to-the-counter-play",
+      "starter_level_1": false,
+      "matrix_offense_family": "counter_draw"
+    },
+    {
+      "id": "C07",
+      "concept": "Draw",
+      "family": "Misdirection run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "misdirection-run"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-complete-guide-to-the-draw-play",
+      "starter_level_1": true,
+      "matrix_offense_family": "counter_draw"
+    },
+    {
+      "id": "C08",
+      "concept": "Slant-Flat",
+      "family": "Quick game",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "quick-game"
+      ],
+      "source": "https://www.sportologyx.com/blog/slant-flat-concept/",
+      "starter_level_1": true,
+      "matrix_offense_family": "quick_game"
+    },
+    {
+      "id": "C09",
+      "concept": "Mesh",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://www.4football.com/football-blog/passing-concepts-mesh-smash-four-verticals-and-flood/",
+      "starter_level_1": true,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C10",
+      "concept": "Smash",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://www.4football.com/football-blog/passing-concepts-mesh-smash-four-verticals-and-flood/",
+      "starter_level_1": true,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C11",
+      "concept": "Four Verticals",
+      "family": "Dropback deep",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-deep"
+      ],
+      "source": "https://www.4football.com/football-blog/passing-concepts-mesh-smash-four-verticals-and-flood/",
+      "starter_level_1": true,
+      "matrix_offense_family": "dropback_deep"
+    },
+    {
+      "id": "C12",
+      "concept": "Flood",
+      "family": "Dropback deep",
+      "play_type": "pass",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-deep"
+      ],
+      "source": "https://www.4football.com/football-blog/passing-concepts-mesh-smash-four-verticals-and-flood/",
+      "starter_level_1": true,
+      "matrix_offense_family": "dropback_deep"
+    },
+    {
+      "id": "C13",
+      "concept": "Double Posts",
+      "family": "Dropback deep",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-deep"
+      ],
+      "source": "https://www.viqtorysports.com/cover-4-in-football-coverage-guide/",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_deep"
+    },
+    {
+      "id": "C14",
+      "concept": "Shallow Cross",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://www.viqtorysports.com/cover-4-in-football-coverage-guide/",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C15",
+      "concept": "RB Screen",
+      "family": "Screen",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "screen"
+      ],
+      "source": "https://coachesinsider.com/football/screen-and-draw-packages-article/",
+      "starter_level_1": true,
+      "matrix_offense_family": "screens"
+    },
+    {
+      "id": "C16",
+      "concept": "Bubble Screen",
+      "family": "Screen",
+      "play_type": "pass",
+      "formations": [
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "screen"
+      ],
+      "source": "https://americanfootballquarterly.com/article/5512-packaging-the-inside-zone-with-the-bubble-screen-o/",
+      "starter_level_1": false,
+      "matrix_offense_family": "screens"
+    },
+    {
+      "id": "C17",
+      "concept": "Play-Action Deep Shot",
+      "family": "Play-action",
+      "play_type": "pass",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "play-action"
+      ],
+      "source": "https://www.pff.com/news/fantasy-football-2026-how-play-action-pre-snap-motion-and-rpo-rates-define-2026-fantasy-value",
+      "starter_level_1": true,
+      "matrix_offense_family": "play_action"
+    },
+    {
+      "id": "C18",
+      "concept": "Bootleg (Flood off Boot)",
+      "family": "Play-action",
+      "play_type": "pass",
+      "formations": [
+        "IF",
+        "SB",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "play-action"
+      ],
+      "source": "https://www.4football.com/football-blog/the-run-game-inside-zone-outside-zone-and-power/",
+      "starter_level_1": false,
+      "matrix_offense_family": "play_action"
+    },
+    {
+      "id": "C19",
+      "concept": "Flea Flicker",
+      "family": "Trick",
+      "play_type": "trick",
+      "formations": [
+        "IF",
+        "SB",
+        "PA"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/understanding-the-flea-flicker-play-in-football-diagrams-and-video",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C20",
+      "concept": "Fake Punt",
+      "family": "Trick (special teams)",
+      "play_type": "special_teams",
+      "formations": [],
+      "variants": [],
+      "tags": [
+        "trick-special-teams"
+      ],
+      "source": "https://www.faniqsports.com/research/fakes-decoded.html",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C21",
+      "concept": "Fake Field Goal",
+      "family": "Trick (special teams)",
+      "play_type": "special_teams",
+      "formations": [],
+      "variants": [],
+      "tags": [
+        "trick-special-teams"
+      ],
+      "source": "https://www.faniqsports.com/research/fakes-decoded.html",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C22",
+      "concept": "Duo",
+      "family": "Inside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "PI",
+        "GL",
+        "HJ",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run"
+      ],
+      "source": "https://www.xandolabs.com/the-lab/offense/run-game/tight-zone-run-concepts/the-duo-concept-power-without-a-puller/",
+      "starter_level_1": false,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C23",
+      "concept": "Iso",
+      "family": "Inside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "WT",
+        "GL",
+        "HJ",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-iso-play-everything-you-need-to-know",
+      "starter_level_1": false,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C24",
+      "concept": "Trap",
+      "family": "Inside run (misdirection block)",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "WT",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "inside-run-misdirection-block"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-complete-guide-to-the-trap-play",
+      "starter_level_1": false,
+      "matrix_offense_family": "inside_run"
+    },
+    {
+      "id": "C25",
+      "concept": "Toss / Sweep",
+      "family": "Outside run",
+      "play_type": "run",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "WT",
+        "GL",
+        "HJ",
+        "WC",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "outside-run"
+      ],
+      "source": "https://www.samfleener.com/football/offense-fundamentals/plays-concepts/run-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C26",
+      "concept": "Jet Sweep (Fly)",
+      "family": "Outside run",
+      "play_type": "run",
+      "formations": [
+        "SG",
+        "TR",
+        "BN",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "outside-run"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/news/the-jet-sweep-everything-you-need-to-know",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C27",
+      "concept": "Pin and Pull",
+      "family": "Outside run",
+      "play_type": "run",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "motion"
+      ],
+      "tags": [
+        "outside-run"
+      ],
+      "source": "https://scoutingacademy.com/itp-glossary-pin-pull-sweep/",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C28",
+      "concept": "Zone Read",
+      "family": "Option",
+      "play_type": "option",
+      "formations": [
+        "SG",
+        "TR",
+        "PI",
+        "WC"
+      ],
+      "variants": [
+        "flip",
+        "motion",
+        "rpo"
+      ],
+      "tags": [
+        "option"
+      ],
+      "source": "https://www.bostonsportsjournal.com/2018/10/17/understanding-fundamentals-runpass-option-rpo",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C29",
+      "concept": "Speed Option",
+      "family": "Option",
+      "play_type": "option",
+      "formations": [
+        "SG",
+        "TR",
+        "PI",
+        "WT",
+        "WC"
+      ],
+      "variants": [
+        "flip",
+        "motion",
+        "rpo"
+      ],
+      "tags": [
+        "option"
+      ],
+      "source": "https://offensivecoordinatoracademy.com/understanding-the-option-and-its-complementary-pass-game/",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C30",
+      "concept": "Power Read",
+      "family": "Option",
+      "play_type": "option",
+      "formations": [
+        "SG",
+        "PI",
+        "WC"
+      ],
+      "variants": [
+        "flip",
+        "motion",
+        "rpo"
+      ],
+      "tags": [
+        "option"
+      ],
+      "source": "https://theqbschool.teachable.com/courses/1639806/lectures/38447980",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C31",
+      "concept": "Counter Bash (QB Counter)",
+      "family": "Option",
+      "play_type": "option",
+      "formations": [
+        "SG",
+        "PI",
+        "WC"
+      ],
+      "variants": [
+        "flip",
+        "motion",
+        "rpo"
+      ],
+      "tags": [
+        "option"
+      ],
+      "source": "https://www.bleedinggreennation.com/2024/11/8/24290542/eagles-film-room-concept-week-qb-counter-bash-jalen-hurts-jaguars",
+      "starter_level_1": false,
+      "matrix_offense_family": "outside_run"
+    },
+    {
+      "id": "C32",
+      "concept": "Stick",
+      "family": "Quick game",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "quick-game"
+      ],
+      "source": "https://cfbtrack.com/football-plays/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "quick_game"
+    },
+    {
+      "id": "C33",
+      "concept": "Snag",
+      "family": "Quick / intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "quick-intermediate"
+      ],
+      "source": "https://cfbtrack.com/football-plays/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "quick_game"
+    },
+    {
+      "id": "C34",
+      "concept": "Curl-Flat",
+      "family": "Quick game",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "quick-game"
+      ],
+      "source": "https://proplayvision.com/football-coverage-diagrams.html",
+      "starter_level_1": false,
+      "matrix_offense_family": "quick_game"
+    },
+    {
+      "id": "C35",
+      "concept": "Y-Cross",
+      "family": "Dropback intermediate/deep",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate-deep"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/y-cross",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C36",
+      "concept": "Dagger",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://cfbtrack.com/football-plays/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C37",
+      "concept": "Levels",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://cfbtrack.com/football-plays/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C38",
+      "concept": "Drive",
+      "family": "Dropback intermediate",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-intermediate"
+      ],
+      "source": "https://cfbtrack.com/football-plays/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C39",
+      "concept": "Sail",
+      "family": "Dropback deep (flood variant)",
+      "play_type": "pass",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-deep-flood-variant"
+      ],
+      "source": "https://www.footballplaybookdesigner.com/library/category/offensive-concepts/subcategory/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_deep"
+    },
+    {
+      "id": "C40",
+      "concept": "Wheel",
+      "family": "Dropback / quick (route tag)",
+      "play_type": "pass",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "dropback-quick-route-tag"
+      ],
+      "source": "https://www.footballplaybookdesigner.com/library/category/offensive-concepts/subcategory/pass-concepts",
+      "starter_level_1": false,
+      "matrix_offense_family": "dropback_intermediate"
+    },
+    {
+      "id": "C41",
+      "concept": "Tunnel Screen",
+      "family": "Screen",
+      "play_type": "pass",
+      "formations": [
+        "SG",
+        "TR",
+        "BN",
+        "EM",
+        "PI"
+      ],
+      "variants": [
+        "flip",
+        "play-action",
+        "hot_route",
+        "rpo"
+      ],
+      "tags": [
+        "screen"
+      ],
+      "source": "https://www.fieldgulls.com/football-breakdowns/2014/5/12/5693146/football-passing-schemes-route-tree-way-too-many-words-and-I-need-sleep",
+      "starter_level_1": false,
+      "matrix_offense_family": "screens"
+    },
+    {
+      "id": "C42",
+      "concept": "Double Pass",
+      "family": "Trick",
+      "play_type": "trick",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "TR",
+        "PI",
+        "PA"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick"
+      ],
+      "source": "https://www.ncaa.com/news/football/article/2017-10-20/what-just-happened-glossary-college-football-trick-plays",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C43",
+      "concept": "Hook and Lateral",
+      "family": "Trick",
+      "play_type": "trick",
+      "formations": [
+        "SB",
+        "SG",
+        "TR",
+        "PI"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick"
+      ],
+      "source": "https://madebyharold.com/football/trick-plays/",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C44",
+      "concept": "Statue of Liberty",
+      "family": "Trick",
+      "play_type": "trick",
+      "formations": [
+        "IF",
+        "SB",
+        "SG",
+        "PI",
+        "WC",
+        "PA"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty_play",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C45",
+      "concept": "Direct-Snap Trick Pass",
+      "family": "Trick (QB takes snap and goes out for a pass)",
+      "play_type": "trick",
+      "formations": [
+        "BN",
+        "EM",
+        "GL",
+        "HJ"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick-qb-takes-snap-and-goes-out-for-a-pass"
+      ],
+      "source": "https://www.nytimes.com/athletic/231378/2018/02/05/an-oral-history-of-philly-special-eagles-describe-the-trick-play-doug-pederson-busted-out-on-4th-and-goal/",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C46",
+      "concept": "Fumble-and-Pick-Up Trick (Fumblerooski)",
+      "family": "Trick (banned/penalized in most rules)",
+      "play_type": "trick",
+      "formations": [],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick-banned-penalized-in-most-rules"
+      ],
+      "source": "https://en.wikipedia.org/wiki/Fumblerooski",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick",
+      "excluded": true,
+      "exclusion_reason": "Banned in NCAA (1992) and NFHS (2006); NFL treats an intentional forward fumble as an incomplete pass."
+    },
+    {
+      "id": "C47",
+      "concept": "Fake Spike",
+      "family": "Trick",
+      "play_type": "trick",
+      "formations": [
+        "SG",
+        "EM"
+      ],
+      "variants": [
+        "flip"
+      ],
+      "tags": [
+        "trick"
+      ],
+      "source": "https://madebyharold.com/football/trick-plays/",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    },
+    {
+      "id": "C48",
+      "concept": "Swinging Gate (2-point)",
+      "family": "Trick (special teams / try)",
+      "play_type": "special_teams",
+      "formations": [],
+      "variants": [],
+      "tags": [
+        "trick-special-teams-try"
+      ],
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-swinging-gate-football-play-diagrams-video",
+      "starter_level_1": false,
+      "matrix_offense_family": "trick"
+    }
+  ]
+}

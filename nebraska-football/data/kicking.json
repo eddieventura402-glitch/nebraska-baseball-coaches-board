@@ -1,0 +1,96 @@
+{
+  "status": "real_calibration = sourced numbers. meter_design = DESIGN SUGGESTIONS/ESTIMATES, tune in playtesting.",
+  "real_calibration": {
+    "fg_pct_by_distance_nfl_2024": {
+      "under_30": 0.971,
+      "30_39": 0.943,
+      "40_49": 0.767,
+      "50_plus": 0.699,
+      "all": 0.84,
+      "source": "https://footballkickingstats.com/nfl/what-is-a-good-field-goal-percentage/"
+    },
+    "fg_pct_other_seasons": {
+      "2023": [
+        0.984,
+        0.945,
+        0.796,
+        0.687
+      ],
+      "2025": [
+        0.981,
+        0.93,
+        0.843,
+        0.688
+      ],
+      "bands": [
+        "under_30",
+        "30_39",
+        "40_49",
+        "50_plus"
+      ],
+      "source": "https://footballkickingstats.com/nfl/what-is-a-good-field-goal-percentage/"
+    },
+    "pat_pct_nfl_2024": {
+      "value": 0.958,
+      "made": 1189,
+      "attempts": 1241,
+      "source": "https://www.pro-football-reference.com/years/2024/kicking.htm"
+    },
+    "punt_2024": {
+      "gross": 47.3,
+      "net": 41.1,
+      "touchback_pct": 0.075,
+      "inside_20_pct": 0.413,
+      "source": "https://www.pro-football-reference.com/years/NFL/punting.htm"
+    },
+    "kickoff_2024": {
+      "avg_distance": 63.9,
+      "touchback_pct": 0.65,
+      "return_avg": 27.0,
+      "note": "old rule, touchback to 30",
+      "source": "https://footballkickingstats.com/nfl/rankings/kickoffs/2024/"
+    },
+    "wind_effect": {
+      "note": "About -0.32 accuracy points per extra mph; 10-14 mph about -2.5 pts, 15-19 mph about -3.4 pts vs calm",
+      "source": "https://overunderweather.com/research/nfl-kicker-weather-accuracy-study"
+    }
+  },
+  "meter_design": {
+    "type": "3-tap: tap 1 starts power, tap 2 sets power, tap 3 sets accuracy (classic SNES style)",
+    "sweet_spot_by_distance": {
+      "under_30": 1.0,
+      "30_39": 0.85,
+      "40_49": 0.55,
+      "50_plus": 0.42,
+      "note": "relative width of accuracy sweet spot; DESIGN ESTIMATE chosen so simulated make rates match the 2024 bands"
+    },
+    "meter_speed": {
+      "base": 1.0,
+      "per_extra_yard_over_30": 0.012,
+      "clutch_multiplier": 1.15,
+      "note": "clutch = last 2:00 of game/half or overtime; DESIGN ESTIMATE"
+    },
+    "wind": {
+      "shown_on_screen": true,
+      "max_mph": 20,
+      "aim_shift_per_mph_pct_of_sweet_spot": 0.015,
+      "note": "small effect, matches modest real wind effect"
+    },
+    "kicker_rating": {
+      "sweet_spot_pct_per_rating_point_above_70": 0.01
+    },
+    "defense_block_tap": {
+      "description": "Defense gets one timing tap during the kick; a hit in the block window on the meter can block the kick. DESIGN ESTIMATE: base block chance 2% for FG, 3% for PAT, 4% for punt, scaled by DL rating."
+    },
+    "punt": {
+      "power_sets_gross_yards": true,
+      "target_avg_gross": 47.3,
+      "accuracy_sets_direction_and_inside_20": true
+    },
+    "kickoff": {
+      "power_sets_distance": true,
+      "target_avg_distance": 63.9,
+      "touchback_rule": "pick one rule set (design choice: touchback placed at the 30, simple)"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "GAME_NAME": "Coach Clash",
+  "note": "Single source for the game name. The app's src/config/game.ts should mirror this value.",
+  "suggested_domains": [
+    {
+      "domain": "playcoachclash.com",
+      "rdap_status": "not found (not registered) as of 8:28 PM CT, Dec 9, 2026"
+    },
+    {
+      "domain": "coachclash.app",
+      "rdap_status": "not found (not registered) as of 8:28 PM CT, Dec 9, 2026"
+    }
+  ],
+  "other_domains": [
+    {
+      "domain": "coachclash.com",
+      "status": "registered by someone else; no site loads"
+    }
+  ],
+  "registered_by_us": false
+}

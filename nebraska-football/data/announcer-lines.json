@@ -1,0 +1,97 @@
+{
+  "status": "Big moments only. Audio in audio/announcer/.",
+  "voice": "ElevenLabs 'David - Sports Arena Announcer' (check ElevenLabs license terms for commercial use)",
+  "lines": [
+    {
+      "id": "td1",
+      "text": "Touchdown!",
+      "trigger": "touchdown",
+      "file": "audio/announcer/td1.mp3"
+    },
+    {
+      "id": "td2",
+      "text": "He's in! Touchdown!",
+      "trigger": "touchdown",
+      "file": "audio/announcer/td2.mp3"
+    },
+    {
+      "id": "sack",
+      "text": "Sacked! Brought down behind the line!",
+      "trigger": "sack",
+      "file": "audio/announcer/sack.mp3"
+    },
+    {
+      "id": "int",
+      "text": "Picked off! Interception!",
+      "trigger": "interception",
+      "file": "audio/announcer/int.mp3"
+    },
+    {
+      "id": "fum",
+      "text": "Fumble! The ball is loose!",
+      "trigger": "fumble",
+      "file": "audio/announcer/fum.mp3"
+    },
+    {
+      "id": "fum_rec",
+      "text": "They recover it! Turnover!",
+      "trigger": "fumble_recovery",
+      "file": "audio/announcer/fum_rec.mp3"
+    },
+    {
+      "id": "big",
+      "text": "Big gain! He breaks free!",
+      "trigger": "big_gain",
+      "file": "audio/announcer/big.mp3",
+      "transcript_check": "Auto-transcript heard 'Big game!'; listen and confirm it says 'gain'."
+    },
+    {
+      "id": "big2",
+      "text": "He's gone! Nobody's catching him!",
+      "trigger": "big_gain",
+      "file": "audio/announcer/big2.mp3"
+    },
+    {
+      "id": "fg_good",
+      "text": "The kick is up... and it's good!",
+      "trigger": "fg_good",
+      "file": "audio/announcer/fg_good.mp3"
+    },
+    {
+      "id": "fg_nogood",
+      "text": "The kick is up... no good!",
+      "trigger": "fg_no_good",
+      "file": "audio/announcer/fg_nogood.mp3"
+    },
+    {
+      "id": "safety",
+      "text": "Safety! Two points for the defense!",
+      "trigger": "safety",
+      "file": "audio/announcer/safety.mp3"
+    },
+    {
+      "id": "ot",
+      "text": "We're going to overtime!",
+      "trigger": "overtime",
+      "file": "audio/announcer/ot.mp3"
+    },
+    {
+      "id": "ot2",
+      "text": "Sudden death! Next score wins!",
+      "trigger": "overtime",
+      "file": "audio/announcer/ot2.mp3"
+    },
+    {
+      "id": "end",
+      "text": "And that's the ball game!",
+      "trigger": "game_over",
+      "file": "audio/announcer/end.mp3"
+    },
+    {
+      "id": "call",
+      "text": "What a call!",
+      "trigger": "great_call",
+      "file": "audio/announcer/call.mp3"
+    }
+  ]
+}

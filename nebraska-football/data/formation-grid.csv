@@ -1,0 +1,50 @@
+concept,family,I-Formation,"Singleback (Ace, under center)",Shotgun Spread,Trips (3x1),Bunch,Empty,Pistol,Wing-T,Goal Line,Heavy / Jumbo,Wildcat,Pro / Split Backs (Ace),formations_that_can_run_it
+Inside Zone,Inside run,Y,Y,Y,Y,,,Y,,,,,Y,6
+Power,Inside run,Y,Y,Y,,,,Y,Y,Y,Y,,Y,8
+QB Sneak,Inside run (short yardage),Y,Y,,,,,Y,,Y,Y,,,5
+Outside Zone (Stretch),Outside run,Y,Y,Y,Y,,,Y,Y,,,,Y,7
+Midline / Triple Option,Outside run (option),Y,,,,,,Y,Y,,,,,3
+Counter,Misdirection run,Y,Y,Y,,,,Y,Y,,,,Y,6
+Draw,Misdirection run,Y,Y,Y,Y,,,Y,,,,,Y,6
+Slant-Flat,Quick game,,Y,Y,Y,Y,Y,Y,,,,,Y,7
+Mesh,Dropback intermediate,,Y,Y,Y,Y,Y,,,,,,,5
+Smash,Dropback intermediate,,Y,Y,Y,Y,Y,Y,,,,,,6
+Four Verticals,Dropback deep,,Y,Y,Y,Y,Y,Y,,,,,,6
+Flood,Dropback deep,Y,Y,Y,Y,Y,,Y,,,,,Y,7
+Double Posts,Dropback deep,,Y,Y,Y,,Y,,,,,,,4
+Shallow Cross,Dropback intermediate,,Y,Y,Y,Y,Y,,,,,,,5
+RB Screen,Screen,,Y,Y,Y,,,Y,,,,,Y,5
+Bubble Screen,Screen,,,Y,Y,Y,Y,Y,,,,,,5
+Play-Action Deep Shot,Play-action,Y,Y,Y,Y,,,Y,,,,,Y,6
+Bootleg (Flood off Boot),Play-action,Y,Y,,,,,Y,,,,,Y,4
+Flea Flicker,Trick,Y,Y,,,,,,,,,,Y,3
+Fake Punt,Trick (special teams),,,,,,,,,,,,,0
+Fake Field Goal,Trick (special teams),,,,,,,,,,,,,0
+Duo,Inside run,Y,Y,Y,,,,Y,,Y,Y,,Y,7
+Iso,Inside run,Y,Y,,,,,,Y,Y,Y,,Y,6
+Trap,Inside run (misdirection block),Y,Y,,,,,,Y,,,,Y,4
+Toss / Sweep,Outside run,Y,Y,Y,Y,,,Y,Y,Y,Y,Y,Y,10
+Jet Sweep (Fly),Outside run,,,Y,Y,Y,,Y,,,,,,4
+Pin and Pull,Outside run,,Y,Y,Y,,,Y,,,,,Y,5
+Zone Read,Option,,,Y,Y,,,Y,,,,Y,,4
+Speed Option,Option,,,Y,Y,,,Y,Y,,,Y,,5
+Power Read,Option,,,Y,,,,Y,,,,Y,,3
+Counter Bash (QB Counter),Option,,,Y,,,,Y,,,,Y,,3
+Stick,Quick game,,Y,Y,Y,Y,Y,Y,,,,,,6
+Snag,Quick / intermediate,,Y,Y,Y,Y,Y,Y,,,,,,6
+Curl-Flat,Quick game,,Y,Y,Y,Y,Y,Y,,,,,Y,7
+Y-Cross,Dropback intermediate/deep,,Y,Y,Y,Y,Y,,,,,,,5
+Dagger,Dropback intermediate,,Y,Y,Y,Y,Y,,,,,,,5
+Levels,Dropback intermediate,,Y,Y,Y,Y,Y,Y,,,,,,6
+Drive,Dropback intermediate,,Y,Y,Y,Y,Y,,,,,,,5
+Sail,Dropback deep (flood variant),Y,Y,Y,Y,Y,,Y,,,,,Y,7
+Wheel,Dropback / quick (route tag),,Y,Y,Y,Y,Y,Y,,,,,,6
+Tunnel Screen,Screen,,,Y,Y,Y,Y,Y,,,,,,5
+Double Pass,Trick,Y,Y,Y,Y,,,Y,,,,,Y,6
+Hook and Lateral,Trick,,Y,Y,Y,,,Y,,,,,,4
+Statue of Liberty,Trick,Y,Y,Y,,,,Y,,,,Y,Y,6
+Direct-Snap Trick Pass,Trick (QB takes snap and goes out for a pass),,,,,Y,Y,,,Y,Y,,,4
+Fumble-and-Pick-Up Trick (Fumblerooski),Trick (banned/penalized in most rules),,,,,,,,,,,,,0
+Fake Spike,Trick,,,Y,,,Y,,,,,,,2
+Swinging Gate (2-point),Trick (special teams / try),,,,,,,,,,,,,0
+TOTAL,,18,34,37,30,19,18,33,8,6,6,6,20,235

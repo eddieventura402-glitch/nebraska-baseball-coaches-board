@@ -1,0 +1,106 @@
+{
+  "status": "DESIGN DRAFT. Rating scale 40-99; start at 60 for all.",
+  "positions": [
+    {
+      "id": "QB",
+      "name": "Quarterback",
+      "affects": [
+        "pass completion",
+        "deep ball",
+        "sack avoidance (pocket)",
+        "qb-run plays"
+      ],
+      "styles": [
+        "arm",
+        "speed",
+        "power"
+      ]
+    },
+    {
+      "id": "RB",
+      "name": "Running back",
+      "affects": [
+        "run yards",
+        "break tackle",
+        "screens"
+      ],
+      "moves": [
+        "juke",
+        "spin",
+        "stiff_arm",
+        "speed_burst",
+        "hurdle",
+        "break_tackle"
+      ]
+    },
+    {
+      "id": "WR1",
+      "name": "Top receiver",
+      "affects": [
+        "pass completion",
+        "big plays",
+        "catch in traffic"
+      ]
+    },
+    {
+      "id": "OL",
+      "name": "Offensive line",
+      "affects": [
+        "sack rate",
+        "run blocking",
+        "protection side"
+      ]
+    },
+    {
+      "id": "DL",
+      "name": "Defensive line",
+      "affects": [
+        "sack chance",
+        "run stops",
+        "kick block timing window"
+      ]
+    },
+    {
+      "id": "LB",
+      "name": "Linebackers",
+      "affects": [
+        "run fits",
+        "short pass coverage",
+        "blitz success"
+      ]
+    },
+    {
+      "id": "DB",
+      "name": "Defensive backs",
+      "affects": [
+        "coverage",
+        "interception chance",
+        "big-play prevention"
+      ]
+    },
+    {
+      "id": "K",
+      "name": "Kicker",
+      "affects": [
+        "kick meter sweet spot",
+        "meter speed"
+      ]
+    }
+  ],
+  "scale": {
+    "min": 40,
+    "max": 99,
+    "start": 60
+  },
+  "modifier_design": {
+    "per_point_above_60_yards": 0.04,
+    "per_point_rating_diff_sack_pct": -0.002,
+    "per_point_db_int_pct": 0.0004,
+    "note": "DESIGN ESTIMATES: +1 yd per 25 rating points on the unit's key rating; capped at +/-3 yards."
+  },
+  "moves_note": "Juke, spin, stiff arm, speed burst, hurdle and break tackle are ratings/perks that change the result automatically. They are never buttons.",
+  "xp": {
+    "source": "plays, wins, season progress",
+    "per_level_curve": "not defined - design gap"
+  }
+}

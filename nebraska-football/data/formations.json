@@ -1,0 +1,77 @@
+{
+  "status": "Formations are real and sourced. Eligibility of concepts by formation is in formation-grid.csv (design judgment).",
+  "formations": [
+    {
+      "id": "IF",
+      "name": "I-Formation",
+      "description": "Under center; fullback and tailback stacked. Downhill run and play-action home.",
+      "source": "https://thekickoffwire.com/offensive-formations-explained/"
+    },
+    {
+      "id": "SB",
+      "name": "Singleback (Ace, under center)",
+      "description": "One back deep behind the QB under center; mix of TEs and WRs.",
+      "source": "https://en.wikipedia.org/wiki/List_of_formations_in_American_football"
+    },
+    {
+      "id": "SG",
+      "name": "Shotgun Spread",
+      "description": "QB 5-7 yards deep, back beside him, four receivers spread.",
+      "source": "https://thekickoffwire.com/offensive-formations-explained/"
+    },
+    {
+      "id": "TR",
+      "name": "Trips (3x1)",
+      "description": "Three receivers to one side, one isolated on the other.",
+      "source": "https://throwdeeppublishing.com/blogs/football-glossary/the-complete-guide-to-offensive-football-formations"
+    },
+    {
+      "id": "BN",
+      "name": "Bunch",
+      "description": "Three receivers in a tight cluster, hard to press, natural traffic.",
+      "source": "https://thekickoffwire.com/offensive-formations-explained/"
+    },
+    {
+      "id": "EM",
+      "name": "Empty",
+      "description": "No backs; five receivers; QB in shotgun.",
+      "source": "https://thekickoffwire.com/offensive-formations-explained/"
+    },
+    {
+      "id": "PI",
+      "name": "Pistol",
+      "description": "QB about 4 yards deep, back directly behind him.",
+      "source": "https://thekickoffwire.com/offensive-formations-explained/"
+    },
+    {
+      "id": "WT",
+      "name": "Wing-T",
+      "description": "Fullback, halfback and a wingback outside the TE; misdirection runs.",
+      "source": "https://sportmentary.com/football/football-basics/common-offensive-football-formations/"
+    },
+    {
+      "id": "GL",
+      "name": "Goal Line",
+      "description": "Heavy formation for the goal line; run-first.",
+      "source": "https://en.wikipedia.org/wiki/List_of_formations_in_American_football"
+    },
+    {
+      "id": "HJ",
+      "name": "Heavy / Jumbo",
+      "description": "Extra lineman or tight ends; short-yardage power.",
+      "source": "https://en.wikipedia.org/wiki/List_of_formations_in_American_football"
+    },
+    {
+      "id": "WC",
+      "name": "Wildcat",
+      "description": "Direct snap to a runner in the shotgun; ten blockers.",
+      "source": "https://en.wikipedia.org/wiki/List_of_formations_in_American_football"
+    },
+    {
+      "id": "PA",
+      "name": "Pro / Split Backs (Ace)",
+      "description": "Under center, two backs side by side behind the QB.",
+      "source": "https://en.wikipedia.org/wiki/List_of_formations_in_American_football"
+    }
+  ]
+}

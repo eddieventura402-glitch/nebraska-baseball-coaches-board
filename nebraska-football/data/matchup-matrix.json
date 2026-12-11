@@ -1,0 +1,870 @@
+{
+  "status": "DESIGN DRAFT - not measured data. Tiers are from the offense's point of view.",
+  "tiers": {
+    "BW": "Big Win (offense)",
+    "W": "Win (offense)",
+    "N": "Neutral",
+    "L": "Loss (offense)",
+    "D": "Disaster (offense)"
+  },
+  "offense_families": [
+    {
+      "id": "inside_run",
+      "label": "Inside Run (IZ, Power, Sneak)"
+    },
+    {
+      "id": "outside_run",
+      "label": "Outside Run (OZ, Option)"
+    },
+    {
+      "id": "counter_draw",
+      "label": "Counter / Draw (misdirection)"
+    },
+    {
+      "id": "quick_game",
+      "label": "Quick Game"
+    },
+    {
+      "id": "dropback_intermediate",
+      "label": "Dropback Intermediate (Mesh, Smash, Shallow)"
+    },
+    {
+      "id": "dropback_deep",
+      "label": "Dropback Deep (4 Verts, Flood, Double Posts)"
+    },
+    {
+      "id": "screens",
+      "label": "Screens"
+    },
+    {
+      "id": "play_action",
+      "label": "Play-Action / Bootleg"
+    },
+    {
+      "id": "rpo",
+      "label": "RPO"
+    },
+    {
+      "id": "trick",
+      "label": "Trick Plays"
+    }
+  ],
+  "defense_families": [
+    {
+      "id": "STK",
+      "label": "Stack the Box / Goal Line"
+    },
+    {
+      "id": "C3",
+      "label": "Cover 3 Zone"
+    },
+    {
+      "id": "C2",
+      "label": "Cover 2 / Tampa 2"
+    },
+    {
+      "id": "C4",
+      "label": "Quarters (Cover 4 / Cover 6)"
+    },
+    {
+      "id": "C1",
+      "label": "Cover 1 Man-Free"
+    },
+    {
+      "id": "PRV",
+      "label": "Prevent"
+    },
+    {
+      "id": "EDG",
+      "label": "Edge Blitz (L/R, Overload)"
+    },
+    {
+      "id": "AGP",
+      "label": "A-Gap / Double-A Pressure"
+    },
+    {
+      "id": "ZBL",
+      "label": "Zone Blitz / Sim Pressure"
+    },
+    {
+      "id": "C0",
+      "label": "Cover 0 All-Out"
+    },
+    {
+      "id": "CRN",
+      "label": "Corner / Safety Blitz"
+    }
+  ],
+  "cells": [
+    {
+      "offense_family": "inside_run",
+      "defense_family": "STK",
+      "tier": "L",
+      "score": -1,
+      "logic": "Eight defenders near the line with one deep safety is built to stop inside runs; box count beats blocking angles."
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "C3",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": "Cover 2 keeps two safeties deep, so only six or seven defenders are near the box; runs are its classic weakness."
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "C4",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "PRV",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Prevent drops seven deep and concedes short gains, so inside runs eat yards (but burn clock)."
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "EDG",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "AGP",
+      "tier": "L",
+      "score": -1,
+      "logic": "Interior blitzers at the center and guards can meet zone/power blocking in the backfield; the run can be blown up."
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "C0",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "inside_run",
+      "defense_family": "CRN",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "STK",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "C3",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "C4",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "PRV",
+      "tier": "BW",
+      "score": 2,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "EDG",
+      "tier": "L",
+      "score": -1,
+      "logic": "Edge pressure sets the edge and forces the stretch run back inside or into a loss."
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "AGP",
+      "tier": "W",
+      "score": 1,
+      "logic": "Blitzers that crash inside leave the edge open for the stretch run to turn the corner."
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "C0",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "outside_run",
+      "defense_family": "CRN",
+      "tier": "L",
+      "score": -1,
+      "logic": "A blitzing corner is a free contain player on the exact spot a stretch run is aiming for."
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "STK",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "C4",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "PRV",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Draw into seven deep defenders is open space."
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "EDG",
+      "tier": "W",
+      "score": 1,
+      "logic": "Over-pursuing edge rushers are exactly what counter and draw punish."
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "AGP",
+      "tier": "L",
+      "score": -1,
+      "logic": "Counter and draw both develop slowly; an interior blitzer meets the back in the backfield. Draw is the worst case (design: draw vs A-gap = Disaster)."
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "C0",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "counter_draw",
+      "defense_family": "CRN",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "STK",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "C2",
+      "tier": "N",
+      "score": 0,
+      "logic": "Corners squat on the flats and take away quick outside throws, so quick game is only neutral."
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "C4",
+      "tier": "W",
+      "score": 1,
+      "logic": "Quarters is thin in the flats and on quick outs."
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "PRV",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "EDG",
+      "tier": "W",
+      "score": 1,
+      "logic": "The ball is out before the edge rusher arrives."
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "AGP",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": "Zone blitz hides who is rushing and who is dropping, which can undercut the slant; hot throws are still available."
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "C0",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Cover 0 has no help over the top, so a quick slant or hot route wins fast and can turn into a big gain after the catch."
+    },
+    {
+      "offense_family": "quick_game",
+      "defense_family": "CRN",
+      "tier": "BW",
+      "score": 2,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "STK",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": "Smash (hitch plus corner) puts the squat corner in a high-low bind."
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "C4",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "C1",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Mesh, crossers and rub routes are the classic answer to man coverage."
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "PRV",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "EDG",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "AGP",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "ZBL",
+      "tier": "L",
+      "score": -1,
+      "logic": "Fire-zone drops put hot defenders into the short zones the offense wanted; pre-snap reads are unreliable."
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "C0",
+      "tier": "BW",
+      "score": 2,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_intermediate",
+      "defense_family": "CRN",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "STK",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": "Three deep defenders can be outnumbered by four verticals or by a three-level flood."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": "Four verticals puts two receivers on each safety and attacks the seams."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "C4",
+      "tier": "L",
+      "score": -1,
+      "logic": "Quarters puts four defenders deep to match four vertical routes; this is its design answer."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "PRV",
+      "tier": "L",
+      "score": -1,
+      "logic": "A deep shell takes away exactly the routes this family targets."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "EDG",
+      "tier": "L",
+      "score": -1,
+      "logic": "Deep routes need time; edge pressure beats the protection unless the block matches the blitz side."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "AGP",
+      "tier": "L",
+      "score": -1,
+      "logic": ""
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "ZBL",
+      "tier": "D",
+      "score": -2,
+      "logic": "Long-developing routes into a fire zone invite sacks and turnovers because the QB cannot trust his pre-snap read."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "C0",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Nobody is deep; if protection holds one beat, the ball goes over the top."
+    },
+    {
+      "offense_family": "dropback_deep",
+      "defense_family": "CRN",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "STK",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "C3",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "C2",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "C4",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "C1",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "PRV",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "EDG",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Screens turn an aggressive pass rush against itself: rushers run past the play and blockers get out in space."
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "AGP",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": "Zone blitz drops linemen into short zones that can sniff the screen out."
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "C0",
+      "tier": "W",
+      "score": 1,
+      "logic": "Screen into Cover 0 leaves a back in space with only a rushing defense behind him, but man defenders can recover."
+    },
+    {
+      "offense_family": "screens",
+      "defense_family": "CRN",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "STK",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Defenders committed to the run bite on the fake and leave deep space behind them."
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "C4",
+      "tier": "W",
+      "score": 1,
+      "logic": "Safeties who come down on a run read leave a quarter of the deep field empty."
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "C1",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "PRV",
+      "tier": "L",
+      "score": -1,
+      "logic": "Nobody bites on a fake when everyone is already deep."
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "EDG",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "AGP",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "C0",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Cover 0 defenders cannot peek into the backfield without losing their man, so play-action is especially strong."
+    },
+    {
+      "offense_family": "play_action",
+      "defense_family": "CRN",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "STK",
+      "tier": "W",
+      "score": 1,
+      "logic": "The pass option exists to punish a loaded box."
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": "Straight zone coverage leaves the conflict defender unable to cover both run and pass."
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "C4",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "C1",
+      "tier": "L",
+      "score": -1,
+      "logic": "Man coverage is the standard answer to RPOs because the run fit stays sound while every receiver has a defender."
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "PRV",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "EDG",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "AGP",
+      "tier": "L",
+      "score": -1,
+      "logic": "Pressure through the middle hits the QB or running back before the read is finished."
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "ZBL",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "C0",
+      "tier": "L",
+      "score": -1,
+      "logic": ""
+    },
+    {
+      "offense_family": "rpo",
+      "defense_family": "CRN",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "STK",
+      "tier": "BW",
+      "score": 2,
+      "logic": "Aggressive run-stoppers and safeties are the audience trick plays are made for."
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "C3",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "C2",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "C4",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "C1",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "PRV",
+      "tier": "L",
+      "score": -1,
+      "logic": "Safeties already deep never bite on the fake."
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "EDG",
+      "tier": "L",
+      "score": -1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "AGP",
+      "tier": "D",
+      "score": -2,
+      "logic": "Flea flickers and reverses need time; interior pressure makes the play a big loss (design: Disaster)."
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "ZBL",
+      "tier": "L",
+      "score": -1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "C0",
+      "tier": "W",
+      "score": 1,
+      "logic": ""
+    },
+    {
+      "offense_family": "trick",
+      "defense_family": "CRN",
+      "tier": "N",
+      "score": 0,
+      "logic": ""
+    }
+  ]
+}

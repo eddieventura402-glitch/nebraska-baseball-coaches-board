@@ -1,0 +1,255 @@
+{
+  "status": "DESIGN DRAFT - unlock order and XP per level are not final.",
+  "ladder": [
+    {
+      "level": 1,
+      "unlocks": "Starter set: Formations Shotgun Spread and I-Form; 12 starter plays (Inside Zone, Outside Zone, Power, Draw, QB Sneak, Slant-Flat, Mesh, Smash, Four Verticals, Flood, RB Screen, Play-Action Deep Shot); defense fronts 4-3 Over and Nickel; 12 starter calls (Stack the Box, Cover 3, Cover 2, Cover 4, Cover 1, Prevent, Edge Blitz Left/Right, Double A-Gap, Zone Blitz, Corner Blitz, Cover 0); 1 audible slot",
+      "milestone": false
+    },
+    {
+      "level": 2,
+      "unlocks": "Concepts: Duo, Stick. Front: 4-3 Under",
+      "milestone": false
+    },
+    {
+      "level": 3,
+      "unlocks": "Formation: Singleback (Ace). Concepts: Curl-Flat, Y-Cross",
+      "milestone": false
+    },
+    {
+      "level": 4,
+      "unlocks": "Concepts: Trap, Toss/Sweep. Coverage: Tampa 2",
+      "milestone": false
+    },
+    {
+      "level": 5,
+      "unlocks": "MILESTONE: Formation: Trips (3x1). Style: West Coast. Coverage: Cover 6 (split field). +1 audible slot (2 total)",
+      "milestone": true
+    },
+    {
+      "level": 6,
+      "unlocks": "Concepts: Iso, Snag. Pressure: Simulated (Sim) Pressure",
+      "milestone": false
+    },
+    {
+      "level": 7,
+      "unlocks": "Concepts: Dagger, Levels. Formation: Pistol",
+      "milestone": false
+    },
+    {
+      "level": 8,
+      "unlocks": "Concepts: Jet Sweep, Pin and Pull. Pressure: Double Mug Look",
+      "milestone": false
+    },
+    {
+      "level": 9,
+      "unlocks": "Concepts: Drive, Sail. Coverage: Man Coverage",
+      "milestone": false
+    },
+    {
+      "level": 10,
+      "unlocks": "MILESTONE: Formation: Pro/Split Backs. Style: Air Raid. Front: 3-4. Variant: Flip/Mirror (left-right versions of directional plays). +1 hot-route slot",
+      "milestone": true
+    },
+    {
+      "level": 11,
+      "unlocks": "Concepts: Zone Read, Speed Option. Pressure: Overload Pressure",
+      "milestone": false
+    },
+    {
+      "level": 12,
+      "unlocks": "Concepts: Power Read, Counter Bash. Coverage: Zone Coverage (spot-drop)",
+      "milestone": false
+    },
+    {
+      "level": 13,
+      "unlocks": "Formation: Bunch. Concepts: Wheel, Tunnel Screen",
+      "milestone": false
+    },
+    {
+      "level": 14,
+      "unlocks": "Trick: Fake Spike. Pressure: Cross Dog",
+      "milestone": false
+    },
+    {
+      "level": 15,
+      "unlocks": "MILESTONE: Formation: Empty. Style: Spread Option. Variant: Motion. Front: 3-3-5 Stack. +1 audible slot (3 total)",
+      "milestone": true
+    },
+    {
+      "level": 16,
+      "unlocks": "Concepts: Midline/Triple Option (expanded). Trick: Double Pass",
+      "milestone": false
+    },
+    {
+      "level": 17,
+      "unlocks": "Formation: Wing-T. Concepts: Iso and Trap Wing-T versions (counter/sweep tags)",
+      "milestone": false
+    },
+    {
+      "level": 18,
+      "unlocks": "Trick: Hook and Lateral. Pressure: Safety Blitz",
+      "milestone": false
+    },
+    {
+      "level": 19,
+      "unlocks": "Formation: Wildcat. Concept: Speed Option (Wildcat snap)",
+      "milestone": false
+    },
+    {
+      "level": 20,
+      "unlocks": "MILESTONE: Style: Smashmouth/Power. Variant: Play-Action version of pass concepts. Front: Bear/46. +1 hot-route slot",
+      "milestone": true
+    },
+    {
+      "level": 21,
+      "unlocks": "Trick: Statue of Liberty. Coverage: Prevent variants for late leads",
+      "milestone": false
+    },
+    {
+      "level": 22,
+      "unlocks": "Concept: Bubble Screen (trips/bunch). Defensive package: 3-3-5 Stack + Double Mug",
+      "milestone": false
+    },
+    {
+      "level": 23,
+      "unlocks": "Formation: Goal Line. Concepts: Power and QB Sneak from Goal Line",
+      "milestone": false
+    },
+    {
+      "level": 24,
+      "unlocks": "Formation: Heavy/Jumbo. Concept: Toss/Sweep from Heavy",
+      "milestone": false
+    },
+    {
+      "level": 25,
+      "unlocks": "MILESTONE: Style: Run & Shoot. Variant: RPO tag (Inside Zone + Slant/Bubble and more). Front: Dime (4-1-6). +1 audible slot (4 total)",
+      "milestone": true
+    },
+    {
+      "level": 26,
+      "unlocks": "Trick: Direct-Snap Trick Pass (QB takes the snap and goes out for a pass). Defensive package: Nickel + Sim Pressure",
+      "milestone": false
+    },
+    {
+      "level": 27,
+      "unlocks": "Trick: Swinging Gate (2-point). Coverage: Cover 6 variants",
+      "milestone": false
+    },
+    {
+      "level": 28,
+      "unlocks": "Variant: Hot route (receiver turns route quick vs blitz). Defensive package: 4-3 Under + Safety Blitz",
+      "milestone": false
+    },
+    {
+      "level": 29,
+      "unlocks": "Concept: Play-Action Deep Shot (bootleg version). Defensive package: 3-4 + Overload",
+      "milestone": false
+    },
+    {
+      "level": 30,
+      "unlocks": "MILESTONE: Style: Wing-T/Triple Option. Special-teams trick: Fake Punt (real conversion 53.9%). Front: Goal Line package. +1 hot-route slot",
+      "milestone": true
+    },
+    {
+      "level": 31,
+      "unlocks": "Defensive style: 4-3 Base Zone (Cover 3). Playbook-builder: save 1 custom playbook",
+      "milestone": false
+    },
+    {
+      "level": 32,
+      "unlocks": "Trick: Flea Flicker (from I-Form). Defensive package: Bear/46 + Cover 1",
+      "milestone": false
+    },
+    {
+      "level": 33,
+      "unlocks": "Variant: Shift (pre-snap formation change, e.g., Trips to Bunch)",
+      "milestone": false
+    },
+    {
+      "level": 34,
+      "unlocks": "Defensive package: Dime + Prevent. Concept: Sail from Trips",
+      "milestone": false
+    },
+    {
+      "level": 35,
+      "unlocks": "MILESTONE: Defensive style: 3-4 Zone Blitz. Variant: Audible package (offense checks at the line). +1 audible slot (5 total)",
+      "milestone": true
+    },
+    {
+      "level": 36,
+      "unlocks": "Concept: Wheel from Bunch. Defensive package: 3-3-5 + Cross Dog",
+      "milestone": false
+    },
+    {
+      "level": 37,
+      "unlocks": "Playbook-builder: 2 custom playbooks. Defensive package: Nickel + Cover 6",
+      "milestone": false
+    },
+    {
+      "level": 38,
+      "unlocks": "Trick: Fake Field Goal (real conversion 27.9%; flagged risky). Defensive package: 4-3 Over + Sim Pressure",
+      "milestone": false
+    },
+    {
+      "level": 39,
+      "unlocks": "Variant: Tempo/hurry-up no-huddle (skips the tendency pause). Concept: Drive from Empty",
+      "milestone": false
+    },
+    {
+      "level": 40,
+      "unlocks": "MILESTONE: Defensive style: Press-Man Blitz. Variant: Audible defense check (adjust call after seeing the formation). +1 hot-route slot",
+      "milestone": true
+    },
+    {
+      "level": 41,
+      "unlocks": "Defensive package: 4-3 Under + Cover 2. Playbook-builder: 3 custom playbooks",
+      "milestone": false
+    },
+    {
+      "level": 42,
+      "unlocks": "Concept: Levels from Bunch. Defensive package: Bear/46 + Double Mug",
+      "milestone": false
+    },
+    {
+      "level": 43,
+      "unlocks": "Variant: Motion + RPO combination",
+      "milestone": false
+    },
+    {
+      "level": 44,
+      "unlocks": "Defensive package: 3-4 + Corner Blitz. Concept: Counter from Wing-T",
+      "milestone": false
+    },
+    {
+      "level": 45,
+      "unlocks": "MILESTONE: Defensive style: Two-High Match (Cover 4/Cover 6). Playbook-builder: 5 custom playbooks. +1 audible slot (6 total)",
+      "milestone": true
+    },
+    {
+      "level": 46,
+      "unlocks": "Concept: Y-Cross play-action version. Defensive package: Dime + Sim Pressure",
+      "milestone": false
+    },
+    {
+      "level": 47,
+      "unlocks": "Variant: Audible to protection side only (fast protection change)",
+      "milestone": false
+    },
+    {
+      "level": 48,
+      "unlocks": "Defensive package: Goal Line + Cover 0. Concept: Tunnel Screen from Empty",
+      "milestone": false
+    },
+    {
+      "level": 49,
+      "unlocks": "Playbook-builder: unlimited custom playbooks",
+      "milestone": false
+    },
+    {
+      "level": 50,
+      "unlocks": "MILESTONE: Master Coach: all formations, all concepts, all variants, all trick plays (except the fumblerooski, which is banned in most rules), all defensive packages and styles; +2 audible/hot-route slots",
+      "milestone": true
+    }
+  ]
+}

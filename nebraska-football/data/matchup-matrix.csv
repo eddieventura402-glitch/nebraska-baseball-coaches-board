@@ -1,0 +1,111 @@
+offense_family,defense_family,rating,score,football_logic_for_notable_cells,status
+"Inside Run (IZ, Power, Sneak)",Stack the Box / Goal Line,Loss,-1,Eight defenders near the line with one deep safety is built to stop inside runs; box count beats blocking angles.,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Cover 3 Zone,Neutral,0,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Cover 2 / Tampa 2,Win,1,"Cover 2 keeps two safeties deep, so only six or seven defenders are near the box; runs are its classic weakness.",DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Quarters (Cover 4 / Cover 6),Neutral,0,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Prevent,Big Win,2,"Prevent drops seven deep and concedes short gains, so inside runs eat yards (but burn clock).",DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)","Edge Blitz (L/R, Overload)",Win,1,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",A-Gap / Double-A Pressure,Loss,-1,Interior blitzers at the center and guards can meet zone/power blocking in the backfield; the run can be blown up.,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Zone Blitz / Sim Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Cover 0 All-Out,Win,1,,DESIGN DRAFT - not measured data
+"Inside Run (IZ, Power, Sneak)",Corner / Safety Blitz,Win,1,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Stack the Box / Goal Line,Neutral,0,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Cover 3 Zone,Neutral,0,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Cover 2 / Tampa 2,Win,1,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Quarters (Cover 4 / Cover 6),Neutral,0,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Prevent,Big Win,2,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)","Edge Blitz (L/R, Overload)",Loss,-1,Edge pressure sets the edge and forces the stretch run back inside or into a loss.,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",A-Gap / Double-A Pressure,Win,1,Blitzers that crash inside leave the edge open for the stretch run to turn the corner.,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Zone Blitz / Sim Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Cover 0 All-Out,Win,1,,DESIGN DRAFT - not measured data
+"Outside Run (OZ, Option)",Corner / Safety Blitz,Loss,-1,A blitzing corner is a free contain player on the exact spot a stretch run is aiming for.,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Stack the Box / Goal Line,Neutral,0,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Cover 3 Zone,Win,1,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Cover 2 / Tampa 2,Win,1,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Quarters (Cover 4 / Cover 6),Neutral,0,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Prevent,Big Win,2,Draw into seven deep defenders is open space.,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),"Edge Blitz (L/R, Overload)",Win,1,Over-pursuing edge rushers are exactly what counter and draw punish.,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),A-Gap / Double-A Pressure,Loss,-1,Counter and draw both develop slowly; an interior blitzer meets the back in the backfield. Draw is the worst case (design: draw vs A-gap = Disaster).,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Zone Blitz / Sim Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Cover 0 All-Out,Win,1,,DESIGN DRAFT - not measured data
+Counter / Draw (misdirection),Corner / Safety Blitz,Win,1,,DESIGN DRAFT - not measured data
+Quick Game,Stack the Box / Goal Line,Win,1,,DESIGN DRAFT - not measured data
+Quick Game,Cover 3 Zone,Win,1,,DESIGN DRAFT - not measured data
+Quick Game,Cover 2 / Tampa 2,Neutral,0,"Corners squat on the flats and take away quick outside throws, so quick game is only neutral.",DESIGN DRAFT - not measured data
+Quick Game,Quarters (Cover 4 / Cover 6),Win,1,Quarters is thin in the flats and on quick outs.,DESIGN DRAFT - not measured data
+Quick Game,Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+Quick Game,Prevent,Win,1,,DESIGN DRAFT - not measured data
+Quick Game,"Edge Blitz (L/R, Overload)",Win,1,The ball is out before the edge rusher arrives.,DESIGN DRAFT - not measured data
+Quick Game,A-Gap / Double-A Pressure,Win,1,,DESIGN DRAFT - not measured data
+Quick Game,Zone Blitz / Sim Pressure,Neutral,0,"Zone blitz hides who is rushing and who is dropping, which can undercut the slant; hot throws are still available.",DESIGN DRAFT - not measured data
+Quick Game,Cover 0 All-Out,Big Win,2,"Cover 0 has no help over the top, so a quick slant or hot route wins fast and can turn into a big gain after the catch.",DESIGN DRAFT - not measured data
+Quick Game,Corner / Safety Blitz,Big Win,2,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Stack the Box / Goal Line,Win,1,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Cover 3 Zone,Win,1,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Cover 2 / Tampa 2,Win,1,Smash (hitch plus corner) puts the squat corner in a high-low bind.,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Quarters (Cover 4 / Cover 6),Win,1,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Cover 1 Man-Free,Big Win,2,"Mesh, crossers and rub routes are the classic answer to man coverage.",DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Prevent,Win,1,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)","Edge Blitz (L/R, Overload)",Neutral,0,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",A-Gap / Double-A Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Zone Blitz / Sim Pressure,Loss,-1,Fire-zone drops put hot defenders into the short zones the offense wanted; pre-snap reads are unreliable.,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Cover 0 All-Out,Big Win,2,,DESIGN DRAFT - not measured data
+"Dropback Intermediate (Mesh, Smash, Shallow)",Corner / Safety Blitz,Win,1,,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Stack the Box / Goal Line,Win,1,,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Cover 3 Zone,Win,1,Three deep defenders can be outnumbered by four verticals or by a three-level flood.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Cover 2 / Tampa 2,Win,1,Four verticals puts two receivers on each safety and attacks the seams.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Quarters (Cover 4 / Cover 6),Loss,-1,Quarters puts four defenders deep to match four vertical routes; this is its design answer.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Prevent,Loss,-1,A deep shell takes away exactly the routes this family targets.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)","Edge Blitz (L/R, Overload)",Loss,-1,Deep routes need time; edge pressure beats the protection unless the block matches the blitz side.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",A-Gap / Double-A Pressure,Loss,-1,,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Zone Blitz / Sim Pressure,Disaster,-2,Long-developing routes into a fire zone invite sacks and turnovers because the QB cannot trust his pre-snap read.,DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Cover 0 All-Out,Big Win,2,"Nobody is deep; if protection holds one beat, the ball goes over the top.",DESIGN DRAFT - not measured data
+"Dropback Deep (4 Verts, Flood, Double Posts)",Corner / Safety Blitz,Neutral,0,,DESIGN DRAFT - not measured data
+Screens,Stack the Box / Goal Line,Win,1,,DESIGN DRAFT - not measured data
+Screens,Cover 3 Zone,Neutral,0,,DESIGN DRAFT - not measured data
+Screens,Cover 2 / Tampa 2,Neutral,0,,DESIGN DRAFT - not measured data
+Screens,Quarters (Cover 4 / Cover 6),Neutral,0,,DESIGN DRAFT - not measured data
+Screens,Cover 1 Man-Free,Neutral,0,,DESIGN DRAFT - not measured data
+Screens,Prevent,Win,1,,DESIGN DRAFT - not measured data
+Screens,"Edge Blitz (L/R, Overload)",Big Win,2,Screens turn an aggressive pass rush against itself: rushers run past the play and blockers get out in space.,DESIGN DRAFT - not measured data
+Screens,A-Gap / Double-A Pressure,Win,1,,DESIGN DRAFT - not measured data
+Screens,Zone Blitz / Sim Pressure,Neutral,0,Zone blitz drops linemen into short zones that can sniff the screen out.,DESIGN DRAFT - not measured data
+Screens,Cover 0 All-Out,Win,1,"Screen into Cover 0 leaves a back in space with only a rushing defense behind him, but man defenders can recover.",DESIGN DRAFT - not measured data
+Screens,Corner / Safety Blitz,Win,1,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Stack the Box / Goal Line,Big Win,2,Defenders committed to the run bite on the fake and leave deep space behind them.,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Cover 3 Zone,Win,1,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Cover 2 / Tampa 2,Win,1,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Quarters (Cover 4 / Cover 6),Win,1,Safeties who come down on a run read leave a quarter of the deep field empty.,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Cover 1 Man-Free,Win,1,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Prevent,Loss,-1,Nobody bites on a fake when everyone is already deep.,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,"Edge Blitz (L/R, Overload)",Neutral,0,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,A-Gap / Double-A Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Zone Blitz / Sim Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Cover 0 All-Out,Big Win,2,"Cover 0 defenders cannot peek into the backfield without losing their man, so play-action is especially strong.",DESIGN DRAFT - not measured data
+Play-Action / Bootleg,Corner / Safety Blitz,Win,1,,DESIGN DRAFT - not measured data
+RPO,Stack the Box / Goal Line,Win,1,The pass option exists to punish a loaded box.,DESIGN DRAFT - not measured data
+RPO,Cover 3 Zone,Win,1,Straight zone coverage leaves the conflict defender unable to cover both run and pass.,DESIGN DRAFT - not measured data
+RPO,Cover 2 / Tampa 2,Win,1,,DESIGN DRAFT - not measured data
+RPO,Quarters (Cover 4 / Cover 6),Neutral,0,,DESIGN DRAFT - not measured data
+RPO,Cover 1 Man-Free,Loss,-1,Man coverage is the standard answer to RPOs because the run fit stays sound while every receiver has a defender.,DESIGN DRAFT - not measured data
+RPO,Prevent,Win,1,,DESIGN DRAFT - not measured data
+RPO,"Edge Blitz (L/R, Overload)",Neutral,0,,DESIGN DRAFT - not measured data
+RPO,A-Gap / Double-A Pressure,Loss,-1,Pressure through the middle hits the QB or running back before the read is finished.,DESIGN DRAFT - not measured data
+RPO,Zone Blitz / Sim Pressure,Neutral,0,,DESIGN DRAFT - not measured data
+RPO,Cover 0 All-Out,Loss,-1,,DESIGN DRAFT - not measured data
+RPO,Corner / Safety Blitz,Neutral,0,,DESIGN DRAFT - not measured data
+Trick Plays,Stack the Box / Goal Line,Big Win,2,Aggressive run-stoppers and safeties are the audience trick plays are made for.,DESIGN DRAFT - not measured data
+Trick Plays,Cover 3 Zone,Win,1,,DESIGN DRAFT - not measured data
+Trick Plays,Cover 2 / Tampa 2,Win,1,,DESIGN DRAFT - not measured data
+Trick Plays,Quarters (Cover 4 / Cover 6),Win,1,,DESIGN DRAFT - not measured data
+Trick Plays,Cover 1 Man-Free,Win,1,,DESIGN DRAFT - not measured data
+Trick Plays,Prevent,Loss,-1,Safeties already deep never bite on the fake.,DESIGN DRAFT - not measured data
+Trick Plays,"Edge Blitz (L/R, Overload)",Loss,-1,,DESIGN DRAFT - not measured data
+Trick Plays,A-Gap / Double-A Pressure,Disaster,-2,Flea flickers and reverses need time; interior pressure makes the play a big loss (design: Disaster).,DESIGN DRAFT - not measured data
+Trick Plays,Zone Blitz / Sim Pressure,Loss,-1,,DESIGN DRAFT - not measured data
+Trick Plays,Cover 0 All-Out,Win,1,,DESIGN DRAFT - not measured data
+Trick Plays,Corner / Safety Blitz,Neutral,0,,DESIGN DRAFT - not measured data

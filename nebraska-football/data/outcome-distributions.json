@@ -1,0 +1,235 @@
+{
+  "status": "DESIGN ESTIMATE. Tier spread is invented for the game. The NEUTRAL tier is calibrated to real NFL numbers listed in calibration_targets; BW/W/L/D tiers are spaced around it by design.",
+  "tier_meaning": {
+    "BW": "Offense big win",
+    "W": "Offense win",
+    "N": "Neutral",
+    "L": "Offense loss",
+    "D": "Offense disaster"
+  },
+  "calibration_targets": [
+    {
+      "metric": "Net yards per pass play incl. sacks",
+      "value": 6.0,
+      "season": "2023 NFL",
+      "source": "https://neilpaine.substack.com/p/will-passing-still-be-king-in-2024"
+    },
+    {
+      "metric": "Yards per carry",
+      "value": [
+        4.2,
+        4.44,
+        4.36
+      ],
+      "season": "2023/2024/2025 NFL",
+      "source": "https://nfl-analytics-pbp.netlify.app/trends"
+    },
+    {
+      "metric": "Sack rate per dropback",
+      "value": [
+        0.071,
+        0.069,
+        0.069
+      ],
+      "season": "2023/2024/2025 NFL",
+      "source": "https://nfl-analytics-pbp.netlify.app/trends"
+    },
+    {
+      "metric": "Interception rate per attempt",
+      "value": [
+        0.023,
+        0.022,
+        0.022
+      ],
+      "season": "2023/2024/2025 NFL",
+      "source": "https://nfl-analytics-pbp.netlify.app/trends"
+    },
+    {
+      "metric": "4th-down conversion",
+      "value": 0.568,
+      "season": "2024 NFL",
+      "source": "https://endzoneapi.com/research/nfl-fourth-down-decisions/data.csv"
+    },
+    {
+      "metric": "2-point conversion",
+      "value": 0.41,
+      "season": "2024 NFL",
+      "source": "https://www.foxsports.com/stories/nfl/why-nfls-two-point-conversion-rate-15-year-low"
+    }
+  ],
+  "model": "For each tier: run yards = round(Normal(run_mu, run_sd)). Pass: sack with prob sack (-3 to -9 yds); else INT with prob int; else fumble with prob fum; else complete with prob comp (yards max(-3, Normal(pass_mu/comp, pass_sd))) else incomplete (0).",
+  "model_parameters": {
+    "BW": {
+      "run_mu": 8.0,
+      "run_sd": 5.0,
+      "pass_mu": 12.7,
+      "pass_sd": 9.0,
+      "comp": 0.78,
+      "sack": 0.03,
+      "int": 0.01,
+      "fum": 0.006,
+      "expl": 0.2
+    },
+    "W": {
+      "run_mu": 6.0,
+      "run_sd": 4.5,
+      "pass_mu": 9.7,
+      "pass_sd": 8.0,
+      "comp": 0.72,
+      "sack": 0.05,
+      "int": 0.015,
+      "fum": 0.007,
+      "expl": 0.12
+    },
+    "N": {
+      "run_mu": 4.3,
+      "run_sd": 4.0,
+      "pass_mu": 7.0,
+      "pass_sd": 7.5,
+      "comp": 0.65,
+      "sack": 0.069,
+      "int": 0.022,
+      "fum": 0.008,
+      "expl": 0.08
+    },
+    "L": {
+      "run_mu": 2.5,
+      "run_sd": 3.5,
+      "pass_mu": 4.4,
+      "pass_sd": 7.0,
+      "comp": 0.55,
+      "sack": 0.1,
+      "int": 0.032,
+      "fum": 0.01,
+      "expl": 0.05
+    },
+    "D": {
+      "run_mu": 0.8,
+      "run_sd": 3.0,
+      "pass_mu": 2.1,
+      "pass_sd": 6.0,
+      "comp": 0.45,
+      "sack": 0.15,
+      "int": 0.05,
+      "fum": 0.014,
+      "expl": 0.03
+    }
+  },
+  "simulated_results_200k_plays_per_tier": {
+    "pass": {
+      "BW": {
+        "mean_yards": 11.97,
+        "median_yards": 12.0,
+        "sack_rate": 0.03,
+        "int_rate": 0.01,
+        "fumble_rate": 0.005,
+        "explosive_15plus_rate": 0.431,
+        "p_loss_of_yards": 0.055,
+        "p_no_gain": 0.227,
+        "p_10plus": 0.575
+      },
+      "W": {
+        "mean_yards": 8.73,
+        "median_yards": 8.0,
+        "sack_rate": 0.05,
+        "int_rate": 0.014,
+        "fumble_rate": 0.006,
+        "explosive_15plus_rate": 0.298,
+        "p_loss_of_yards": 0.078,
+        "p_no_gain": 0.284,
+        "p_10plus": 0.461
+      },
+      "N": {
+        "mean_yards": 5.98,
+        "median_yards": 3.0,
+        "sack_rate": 0.07,
+        "int_rate": 0.02,
+        "fumble_rate": 0.007,
+        "explosive_15plus_rate": 0.182,
+        "p_loss_of_yards": 0.109,
+        "p_no_gain": 0.349,
+        "p_10plus": 0.333
+      },
+      "L": {
+        "mean_yards": 3.25,
+        "median_yards": 0.0,
+        "sack_rate": 0.101,
+        "int_rate": 0.029,
+        "fumble_rate": 0.009,
+        "explosive_15plus_rate": 0.084,
+        "p_loss_of_yards": 0.155,
+        "p_no_gain": 0.434,
+        "p_10plus": 0.195
+      },
+      "D": {
+        "mean_yards": 0.89,
+        "median_yards": 0.0,
+        "sack_rate": 0.15,
+        "int_rate": 0.043,
+        "fumble_rate": 0.012,
+        "explosive_15plus_rate": 0.018,
+        "p_loss_of_yards": 0.221,
+        "p_no_gain": 0.499,
+        "p_10plus": 0.075
+      }
+    },
+    "run": {
+      "BW": {
+        "mean_yards": 7.99,
+        "median_yards": 8.0,
+        "sack_rate": 0.0,
+        "int_rate": 0.0,
+        "fumble_rate": 0.006,
+        "explosive_15plus_rate": 0.096,
+        "p_loss_of_yards": 0.044,
+        "p_no_gain": 0.022,
+        "p_10plus": 0.381
+      },
+      "W": {
+        "mean_yards": 6.0,
+        "median_yards": 6.0,
+        "sack_rate": 0.0,
+        "int_rate": 0.0,
+        "fumble_rate": 0.007,
+        "explosive_15plus_rate": 0.03,
+        "p_loss_of_yards": 0.074,
+        "p_no_gain": 0.036,
+        "p_10plus": 0.218
+      },
+      "N": {
+        "mean_yards": 4.3,
+        "median_yards": 4.0,
+        "sack_rate": 0.0,
+        "int_rate": 0.0,
+        "fumble_rate": 0.008,
+        "explosive_15plus_rate": 0.005,
+        "p_loss_of_yards": 0.116,
+        "p_no_gain": 0.056,
+        "p_10plus": 0.097
+      },
+      "L": {
+        "mean_yards": 2.51,
+        "median_yards": 3.0,
+        "sack_rate": 0.0,
+        "int_rate": 0.0,
+        "fumble_rate": 0.01,
+        "explosive_15plus_rate": 0.0,
+        "p_loss_of_yards": 0.196,
+        "p_no_gain": 0.087,
+        "p_10plus": 0.023
+      },
+      "D": {
+        "mean_yards": 0.79,
+        "median_yards": 1.0,
+        "sack_rate": 0.0,
+        "int_rate": 0.0,
+        "fumble_rate": 0.014,
+        "explosive_15plus_rate": 0.0,
+        "p_loss_of_yards": 0.333,
+        "p_no_gain": 0.127,
+        "p_10plus": 0.002
+      }
+    }
+  },
+  "check": "Neutral pass mean = 5.98 yds (target 6.0); neutral run mean = 4.3 (target ~4.3); neutral sack 0.070 (target ~0.069)."
+}

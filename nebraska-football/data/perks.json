@@ -1,0 +1,105 @@
+{
+  "status": "DESIGN SUGGESTIONS - perk values are ideas, not tuned numbers.",
+  "milestone_perks": [
+    {
+      "level": 5,
+      "id": "perk_quick_read",
+      "name": "Quick Read",
+      "effect": "Quick-game passes +0.5 yd avg"
+    },
+    {
+      "level": 10,
+      "id": "perk_mirror",
+      "name": "Mirror",
+      "effect": "Unlock flip variants"
+    },
+    {
+      "level": 15,
+      "id": "perk_pocket",
+      "name": "Pocket Presence",
+      "effect": "Sack chance -1 pt"
+    },
+    {
+      "level": 20,
+      "id": "perk_play_action",
+      "name": "Sell the Fake",
+      "effect": "Play-action +0.5 yd avg"
+    },
+    {
+      "level": 25,
+      "id": "perk_sure_hands",
+      "name": "Sure Hands",
+      "effect": "Fumble chance -20% relative"
+    },
+    {
+      "level": 30,
+      "id": "perk_trickster",
+      "name": "Trickster",
+      "effect": "Trick plays one tier better in the matchup matrix"
+    },
+    {
+      "level": 35,
+      "id": "perk_ball_hawk",
+      "name": "Ball Hawk",
+      "effect": "INT chance on defense +0.5 pt"
+    },
+    {
+      "level": 40,
+      "id": "perk_check_call",
+      "name": "Defensive Check",
+      "effect": "Defense may switch coverage after seeing formation"
+    },
+    {
+      "level": 45,
+      "id": "perk_clutch_leg",
+      "name": "Clutch Leg",
+      "effect": "No clutch meter speed-up for your kicker"
+    },
+    {
+      "level": 50,
+      "id": "perk_master_coach",
+      "name": "Master Coach",
+      "effect": "All content unlocked + 2 audible/hot-route slots"
+    }
+  ],
+  "move_perks": [
+    {
+      "id": "juke",
+      "effect": "chance to add 2-4 yds after contact"
+    },
+    {
+      "id": "spin",
+      "effect": "chance to escape first tackler"
+    },
+    {
+      "id": "stiff_arm",
+      "effect": "power runners shed LB tackles"
+    },
+    {
+      "id": "speed_burst",
+      "effect": "extra chance of explosive run on outside plays"
+    },
+    {
+      "id": "hurdle",
+      "effect": "rare; big gain vs diving tackler"
+    },
+    {
+      "id": "break_tackle",
+      "effect": "short-yardage push"
+    }
+  ],
+  "qb_rb_styles": [
+    {
+      "id": "arm",
+      "bonus": "deep passes +1 tier step chance"
+    },
+    {
+      "id": "speed",
+      "bonus": "QB runs and scrambles gain more"
+    },
+    {
+      "id": "power",
+      "bonus": "short-yardage and sneak bonus"
+    }
+  ]
+}

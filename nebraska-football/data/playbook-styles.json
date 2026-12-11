@@ -1,0 +1,132 @@
+{
+  "status": "Styles and signature plays are real concepts with sources; perks are DESIGN SUGGESTIONS.",
+  "offense": [
+    {
+      "id": "air_raid",
+      "name": "Air Raid",
+      "signature": [
+        "Y-Cross",
+        "Mesh",
+        "Four Verticals",
+        "Shallow Cross",
+        "Stick"
+      ],
+      "perk": "Quick release: quick game and mesh +1 yd avg; run game slightly weaker",
+      "source": "https://nefootballjournal.com/xs-and-os-breaking-down-the-air-raid-from-the-beginning-to-now/"
+    },
+    {
+      "id": "spread_option",
+      "name": "Spread Option",
+      "signature": [
+        "Zone Read",
+        "Speed Option",
+        "Power Read",
+        "Counter Bash (QB Counter)",
+        "RPO"
+      ],
+      "perk": "Mobile QB: option/QB-run plays gain more; wrong-side blitzes punished"
+    },
+    {
+      "id": "smashmouth",
+      "name": "Smashmouth / Power",
+      "signature": [
+        "Power",
+        "Iso",
+        "Duo",
+        "Counter",
+        "QB Sneak",
+        "Play-Action Deep Shot"
+      ],
+      "perk": "Short yardage: power/iso stronger on 3rd/4th and short"
+    },
+    {
+      "id": "west_coast",
+      "name": "West Coast",
+      "signature": [
+        "Slant-Flat",
+        "Stick",
+        "Curl-Flat",
+        "Levels",
+        "RB Screen",
+        "Bootleg (Flood off Boot)"
+      ],
+      "perk": "Timing: small completion boost on quick/intermediate; less big-play upside"
+    },
+    {
+      "id": "run_and_shoot",
+      "name": "Run & Shoot",
+      "signature": [
+        "Four Verticals",
+        "Wheel",
+        "Bubble Screen",
+        "Tunnel Screen"
+      ],
+      "perk": "Coverage read: boost vs single-high; weak vs heavy pressure"
+    },
+    {
+      "id": "wing_t",
+      "name": "Wing-T / Triple Option",
+      "signature": [
+        "Trap",
+        "Toss / Sweep",
+        "Counter",
+        "Midline / Triple Option",
+        "Speed Option"
+      ],
+      "perk": "Misdirection: counter/trap gain vs aggressive defenses; limited passing"
+    }
+  ],
+  "defense": [
+    {
+      "id": "base_43_zone",
+      "name": "4-3 Base Zone",
+      "signature": [
+        "Cover 3",
+        "Cover 4 / Quarters"
+      ],
+      "perk": "Run defense vs inside runs; small weakness vs quick game"
+    },
+    {
+      "id": "zone_blitz_34",
+      "name": "3-4 Zone Blitz",
+      "signature": [
+        "Zone Blitz (Fire Zone)",
+        "Simulated (Sim) Pressure",
+        "Overload Pressure"
+      ],
+      "perk": "Disguise: tendency stats shown to offense are noisier; screen risk rises"
+    },
+    {
+      "id": "press_man_blitz",
+      "name": "Press-Man Blitz",
+      "signature": [
+        "Cover 1 (man-free)",
+        "Cover 0 (all-out man)",
+        "Corner Blitz",
+        "Safety Blitz"
+      ],
+      "perk": "Higher sack chance; gives up big plays to mesh/screens/play-action"
+    },
+    {
+      "id": "two_high_match",
+      "name": "Two-High Match",
+      "signature": [
+        "Cover 2",
+        "Tampa 2",
+        "Cover 4 / Quarters",
+        "Cover 6 (split field)"
+      ],
+      "perk": "Fewer explosive passes; weakness vs quick outs and flats"
+    },
+    {
+      "id": "goal_line_heavy",
+      "name": "Goal-Line / Heavy Front",
+      "signature": [
+        "Goal Line front",
+        "Bear / 46",
+        "Stack the Box"
+      ],
+      "perk": "Short-yardage inside the 5; poor vs play-action and deep passes"
+    }
+  ]
+}

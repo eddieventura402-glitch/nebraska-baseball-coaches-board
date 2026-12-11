@@ -1,0 +1,51 @@
+coach_level,unlocks,milestone_every_5,status
+1,"Starter set: Formations Shotgun Spread and I-Form; 12 starter plays (Inside Zone, Outside Zone, Power, Draw, QB Sneak, Slant-Flat, Mesh, Smash, Four Verticals, Flood, RB Screen, Play-Action Deep Shot); defense fronts 4-3 Over and Nickel; 12 starter calls (Stack the Box, Cover 3, Cover 2, Cover 4, Cover 1, Prevent, Edge Blitz Left/Right, Double A-Gap, Zone Blitz, Corner Blitz, Cover 0); 1 audible slot",,DESIGN DRAFT
+2,"Concepts: Duo, Stick. Front: 4-3 Under",,DESIGN DRAFT
+3,"Formation: Singleback (Ace). Concepts: Curl-Flat, Y-Cross",,DESIGN DRAFT
+4,"Concepts: Trap, Toss/Sweep. Coverage: Tampa 2",,DESIGN DRAFT
+5,MILESTONE: Formation: Trips (3x1). Style: West Coast. Coverage: Cover 6 (split field). +1 audible slot (2 total),YES,DESIGN DRAFT
+6,"Concepts: Iso, Snag. Pressure: Simulated (Sim) Pressure",,DESIGN DRAFT
+7,"Concepts: Dagger, Levels. Formation: Pistol",,DESIGN DRAFT
+8,"Concepts: Jet Sweep, Pin and Pull. Pressure: Double Mug Look",,DESIGN DRAFT
+9,"Concepts: Drive, Sail. Coverage: Man Coverage",,DESIGN DRAFT
+10,MILESTONE: Formation: Pro/Split Backs. Style: Air Raid. Front: 3-4. Variant: Flip/Mirror (left-right versions of directional plays). +1 hot-route slot,YES,DESIGN DRAFT
+11,"Concepts: Zone Read, Speed Option. Pressure: Overload Pressure",,DESIGN DRAFT
+12,"Concepts: Power Read, Counter Bash. Coverage: Zone Coverage (spot-drop)",,DESIGN DRAFT
+13,"Formation: Bunch. Concepts: Wheel, Tunnel Screen",,DESIGN DRAFT
+14,Trick: Fake Spike. Pressure: Cross Dog,,DESIGN DRAFT
+15,MILESTONE: Formation: Empty. Style: Spread Option. Variant: Motion. Front: 3-3-5 Stack. +1 audible slot (3 total),YES,DESIGN DRAFT
+16,Concepts: Midline/Triple Option (expanded). Trick: Double Pass,,DESIGN DRAFT
+17,Formation: Wing-T. Concepts: Iso and Trap Wing-T versions (counter/sweep tags),,DESIGN DRAFT
+18,Trick: Hook and Lateral. Pressure: Safety Blitz,,DESIGN DRAFT
+19,Formation: Wildcat. Concept: Speed Option (Wildcat snap),,DESIGN DRAFT
+20,MILESTONE: Style: Smashmouth/Power. Variant: Play-Action version of pass concepts. Front: Bear/46. +1 hot-route slot,YES,DESIGN DRAFT
+21,Trick: Statue of Liberty. Coverage: Prevent variants for late leads,,DESIGN DRAFT
+22,Concept: Bubble Screen (trips/bunch). Defensive package: 3-3-5 Stack + Double Mug,,DESIGN DRAFT
+23,Formation: Goal Line. Concepts: Power and QB Sneak from Goal Line,,DESIGN DRAFT
+24,Formation: Heavy/Jumbo. Concept: Toss/Sweep from Heavy,,DESIGN DRAFT
+25,MILESTONE: Style: Run & Shoot. Variant: RPO tag (Inside Zone + Slant/Bubble and more). Front: Dime (4-1-6). +1 audible slot (4 total),YES,DESIGN DRAFT
+26,Trick: Direct-Snap Trick Pass (QB takes the snap and goes out for a pass). Defensive package: Nickel + Sim Pressure,,DESIGN DRAFT
+27,Trick: Swinging Gate (2-point). Coverage: Cover 6 variants,,DESIGN DRAFT
+28,Variant: Hot route (receiver turns route quick vs blitz). Defensive package: 4-3 Under + Safety Blitz,,DESIGN DRAFT
+29,Concept: Play-Action Deep Shot (bootleg version). Defensive package: 3-4 + Overload,,DESIGN DRAFT
+30,MILESTONE: Style: Wing-T/Triple Option. Special-teams trick: Fake Punt (real conversion 53.9%). Front: Goal Line package. +1 hot-route slot,YES,DESIGN DRAFT
+31,Defensive style: 4-3 Base Zone (Cover 3). Playbook-builder: save 1 custom playbook,,DESIGN DRAFT
+32,Trick: Flea Flicker (from I-Form). Defensive package: Bear/46 + Cover 1,,DESIGN DRAFT
+33,"Variant: Shift (pre-snap formation change, e.g., Trips to Bunch)",,DESIGN DRAFT
+34,Defensive package: Dime + Prevent. Concept: Sail from Trips,,DESIGN DRAFT
+35,MILESTONE: Defensive style: 3-4 Zone Blitz. Variant: Audible package (offense checks at the line). +1 audible slot (5 total),YES,DESIGN DRAFT
+36,Concept: Wheel from Bunch. Defensive package: 3-3-5 + Cross Dog,,DESIGN DRAFT
+37,Playbook-builder: 2 custom playbooks. Defensive package: Nickel + Cover 6,,DESIGN DRAFT
+38,Trick: Fake Field Goal (real conversion 27.9%; flagged risky). Defensive package: 4-3 Over + Sim Pressure,,DESIGN DRAFT
+39,Variant: Tempo/hurry-up no-huddle (skips the tendency pause). Concept: Drive from Empty,,DESIGN DRAFT
+40,MILESTONE: Defensive style: Press-Man Blitz. Variant: Audible defense check (adjust call after seeing the formation). +1 hot-route slot,YES,DESIGN DRAFT
+41,Defensive package: 4-3 Under + Cover 2. Playbook-builder: 3 custom playbooks,,DESIGN DRAFT
+42,Concept: Levels from Bunch. Defensive package: Bear/46 + Double Mug,,DESIGN DRAFT
+43,Variant: Motion + RPO combination,,DESIGN DRAFT
+44,Defensive package: 3-4 + Corner Blitz. Concept: Counter from Wing-T,,DESIGN DRAFT
+45,MILESTONE: Defensive style: Two-High Match (Cover 4/Cover 6). Playbook-builder: 5 custom playbooks. +1 audible slot (6 total),YES,DESIGN DRAFT
+46,Concept: Y-Cross play-action version. Defensive package: Dime + Sim Pressure,,DESIGN DRAFT
+47,Variant: Audible to protection side only (fast protection change),,DESIGN DRAFT
+48,Defensive package: Goal Line + Cover 0. Concept: Tunnel Screen from Empty,,DESIGN DRAFT
+49,Playbook-builder: unlimited custom playbooks,,DESIGN DRAFT
+50,"MILESTONE: Master Coach: all formations, all concepts, all variants, all trick plays (except the fumblerooski, which is banned in most rules), all defensive packages and styles; +2 audible/hot-route slots",YES,DESIGN DRAFT

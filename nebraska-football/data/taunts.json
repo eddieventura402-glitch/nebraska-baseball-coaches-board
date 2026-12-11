@@ -1,0 +1,51 @@
+{
+  "status": "Preset only. No free chat.",
+  "rules": [
+    "Player picks from list",
+    "Rate limit 1 taunt per play, 3 per drive (design estimate)",
+    "Can be muted in settings",
+    "No user-generated text"
+  ],
+  "taunts": [
+    {
+      "id": "t01",
+      "text": "Nice call"
+    },
+    {
+      "id": "t02",
+      "text": "Run it back"
+    },
+    {
+      "id": "t03",
+      "text": "Good read!"
+    },
+    {
+      "id": "t04",
+      "text": "Wow!"
+    },
+    {
+      "id": "t05",
+      "text": "Touchdown dance!"
+    },
+    {
+      "id": "t06",
+      "text": "Defense wins!"
+    },
+    {
+      "id": "t07",
+      "text": "Great game"
+    },
+    {
+      "id": "t08",
+      "text": "Good luck!"
+    },
+    {
+      "id": "t09",
+      "text": "Rematch?"
+    },
+    {
+      "id": "t10",
+      "text": "What a kick!"
+    }
+  ]
+}
