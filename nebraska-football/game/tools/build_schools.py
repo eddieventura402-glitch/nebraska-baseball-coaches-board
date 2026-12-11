@@ -1,6 +1,6 @@
 """Build public/data/schools.json and resized logos from Eddie's NSAA package.
 Usage: python3 -I tools/build_schools.py <part1_dir> <part2_dir>
-Logos with a flag that suggests IP risk (pro/college art, stock art, other school's art) are NOT used (logoOk=false)."""
+All available logos are used (Eddie confirmed permission). Flags are kept in logoFlags."""
 import json, os, re, sys
 from PIL import Image
 p1, p2 = sys.argv[1], sys.argv[2]
@@ -17,11 +17,14 @@ for s in src:
     flags = s.get('flags') or ''
     ok = False; logo = None
     path = find(s['logo_file'])
-    if path and not BAD.search(flags):
-        try:
+    if path:  # Eddie confirmed permission for all logos; flags are kept in logoFlags for reference
+        if path.endswith('.svg'):
+            import shutil; shutil.copy(path, os.path.join(out_logos, f"{s['slug']}.svg")); logo = f"logos/{s['slug']}.svg"; ok = True
+        else:
+          try:
             im = Image.open(path).convert('RGBA'); im.thumbnail((192, 192))
             logo = f"logos/{s['slug']}.png"; im.save(os.path.join(out_logos, f"{s['slug']}.png"), optimize=True); ok = True
-        except Exception as e:
+          except Exception as e:
             print('skip logo', s['slug'], e)
     schools.append({
         'slug': s['slug'], 'name': s['display_name'], 'city': s['city'], 'mascot': s['mascot'],

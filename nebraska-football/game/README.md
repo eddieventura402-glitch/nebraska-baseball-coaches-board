@@ -3,8 +3,10 @@ Three.js + TypeScript + Vite. Real-time, Roblox-style blocky players, one drive 
 
     cd nebraska-football/game && npm install && npm run dev
 
-Controls: WASD/arrows to move, Space to juke (or throw on a pass), keys 1/2 pick Run/Pass. On phones: on-screen stick and button.
-Teams/colors load from `public/data/schools.json` (placeholder entries until Eddie's NSAA list arrives).
+Controls: WASD/arrows move, Space = juke or throw (offense) / dive tackle (defense). On phones: on-screen stick + button.
+Offense: pick RUN or PASS. Defense: pick BLITZ, ZONE or MAN, then you control the defender nearest the ball (yellow ring).
+Possession alternates; 4 quarters of 2:00 (clock runs on plays), halftime flips possession. CPU runs the other side.
+Teams/colors/logos come from `public/data/schools.json` (built by `tools/build_schools.py` from the NSAA package).
 Checks: `npm run typecheck`, `npm test`.
 
-Known gaps (prototype): 11v11 not full, no kicking, no clock/quarters, simple defense AI, no sound, no menus/school picker.
+Known gaps: no kicking/PAT (TD = 7), no penalties/OT/35-pt running clock, simple CPU AI, no sound, no football-class filter, no settings.

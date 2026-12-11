@@ -137,8 +137,8 @@
    "tertiaryColor": "#000000",
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/arapahoe.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -305,8 +305,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/battle-creek.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Wakefield)"
   },
   {
@@ -403,8 +403,8 @@
    "tertiaryColor": null,
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/bertrand.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Pleasanton)"
   },
   {
@@ -543,8 +543,8 @@
    "tertiaryColor": "#000000",
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/broken-bow.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Minden)"
   },
   {
@@ -557,8 +557,8 @@
    "tertiaryColor": "#000000",
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/bruning-davenport.png",
+   "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
   },
   {
@@ -697,8 +697,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/chadron.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -725,8 +725,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/chase-county.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -795,8 +795,8 @@
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/columbus-lakeview.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1005,8 +1005,8 @@
    "tertiaryColor": "#FFFFFF",
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/doniphan-trumbull.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1033,8 +1033,8 @@
    "tertiaryColor": "#A2AAAD",
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/douglas-county-west.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1327,8 +1327,8 @@
    "tertiaryColor": "#7BAFD4",
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/freeman.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1397,8 +1397,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/gibbon.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1551,8 +1551,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/hartington-newcastle.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1621,8 +1621,8 @@
    "tertiaryColor": null,
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/hayes-center.png",
+   "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
   },
   {
@@ -1691,8 +1691,8 @@
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/hitchcock-county.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1761,8 +1761,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/humphrey.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Pender)"
   },
   {
@@ -1775,8 +1775,8 @@
    "tertiaryColor": null,
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/hyannis.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image belongs to another school; not used"
   },
   {
@@ -1901,8 +1901,8 @@
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/lawrence-nelson.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -1929,8 +1929,8 @@
    "tertiaryColor": null,
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/lewiston.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Red Cloud)"
   },
   {
@@ -2475,8 +2475,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/minden.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Broken Bow)"
   },
   {
@@ -2531,8 +2531,8 @@
    "tertiaryColor": null,
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/mullen.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Hyannis)"
   },
   {
@@ -2671,8 +2671,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/north-bend-central.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -2881,8 +2881,8 @@
    "tertiaryColor": null,
    "bbClass": "B",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/omaha-gross-catholic.svg",
+   "logoOk": true,
    "logoFlags": "site SVG logo not visually checked"
   },
   {
@@ -2951,8 +2951,8 @@
    "tertiaryColor": "#CFB53B",
    "bbClass": "A",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/omaha-northwest.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -3203,8 +3203,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/pender.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Humphrey)"
   },
   {
@@ -3287,8 +3287,8 @@
    "tertiaryColor": null,
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/pleasanton.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Bertrand)"
   },
   {
@@ -3497,8 +3497,8 @@
    "tertiaryColor": "#A2AAAD",
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/sargent.png",
+   "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
   },
   {
@@ -3609,8 +3609,8 @@
    "tertiaryColor": null,
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/shickley.png",
+   "logoOk": true,
    "logoFlags": "site logo is a wordmark/banner, not a mascot mark"
   },
   {
@@ -3693,8 +3693,8 @@
    "tertiaryColor": "#FFFFFF",
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/southern.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Tri County)"
   },
   {
@@ -3973,8 +3973,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/tri-county.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Southern)"
   },
   {
@@ -4001,8 +4001,8 @@
    "tertiaryColor": null,
    "bbClass": "C1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/valentine.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -4043,8 +4043,8 @@
    "tertiaryColor": null,
    "bbClass": "C2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/wakefield.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps image is shared stock art (same file as Battle Creek)"
   },
   {
@@ -4099,8 +4099,8 @@
    "tertiaryColor": null,
    "bbClass": "D2",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/wausa.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
@@ -4211,8 +4211,8 @@
    "tertiaryColor": "#9BDDFF",
    "bbClass": "D1",
    "footballClass": null,
-   "logo": null,
-   "logoOk": false,
+   "logo": "logos/wilcox-hildreth.png",
+   "logoOk": true,
    "logoFlags": "MaxPreps logo looks like pro/college clip art; verify with school"
   },
   {
