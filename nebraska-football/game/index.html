@@ -14,12 +14,22 @@ button:active{transform:translateY(3px);box-shadow:0 1px 0 #8d1f28}
 #stick{position:fixed;left:24px;bottom:24px;width:120px;height:120px;border-radius:50%;background:#fff3;display:none}
 #nub{position:absolute;left:40px;top:40px;width:40px;height:40px;border-radius:50%;background:#fffc}
 #act{position:fixed;right:24px;bottom:36px;display:none}
+#pick{position:fixed;inset:0;background:#101820ee;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;z-index:5}
+#pick h1{margin:0 0 8px;font-size:28px} #pick label{display:flex;flex-direction:column;gap:4px;font-weight:700;width:min(92vw,420px)}
+#pick select{font-size:17px;padding:10px;border-radius:10px}
+.prev{display:flex;align-items:center;gap:8px;height:52px}.prev img{height:48px;width:48px;object-fit:contain}.sw{width:22px;height:22px;border-radius:5px;border:2px solid #fff}
+.fine{font-size:12px;opacity:.7;text-align:center;max-width:380px}
 @media (pointer:coarse){#stick,#act{display:block}}
 </style></head><body>
 <canvas id="c"></canvas>
 <div class="hud"><div id="score"></div><div id="down"></div></div>
 <div id="msg"></div>
 <div id="menu"></div>
+<div id="pick"><h1>Pick your schools</h1>
+<label>You play as<select id="homeSel"></select></label><div id="homePrev" class="prev"></div>
+<label>Opponent (CPU)<select id="awaySel"></select></label><div id="awayPrev" class="prev"></div>
+<button id="start">KICK OFF</button>
+<p class="fine">Unofficial fan game. Not affiliated with or endorsed by the NSAA or any school.</p></div>
 <div id="stick"><div id="nub"></div></div>
 <button id="act">JUKE / THROW</button>
 <script type="module" src="/src/main.ts"></script>

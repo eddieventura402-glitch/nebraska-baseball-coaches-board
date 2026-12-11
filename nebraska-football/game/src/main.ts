@@ -1,7 +1,9 @@
 import * as THREE from 'three';
 import { newDrive, endPlay, downText, DriveState, PlayEnd } from './rules';
 
-interface School { name: string; town: string; mascot: string; primaryColor: string; secondaryColor: string; nsaaClass: string }
+interface School { slug: string; name: string; city: string; mascot: string; primaryColor: string; secondaryColor: string; logo: string | null; logoOk: boolean; bbClass: string | null }
+let homeSchool: School = { slug: 'home', name: 'Home', city: '', mascot: 'Hawks', primaryColor: '#c8102e', secondaryColor: '#ffffff', logo: null, logoOk: false, bbClass: null };
+let awaySchool: School = { ...homeSchool, slug: 'away', name: 'Away', mascot: 'Wolves', primaryColor: '#1d3f8c', secondaryColor: '#f2c200' };
 
 const HALF_W = 26.5;          // field half width in yards
 const PLAYER_SPEED = 7, BURST_SPEED = 10.5, DEF_SPEED = 6.0;
@@ -34,6 +36,7 @@ function buildField() {
     const strip = box(53.3, 0.1, 5, ((i / 5) & 1) ? 0x3f9b3a : 0x47a842); strip.position.set(0, -0.05, i + 2.5); g.add(strip);
   }
   for (const z of [-5, 105]) { const ez = box(53.3, 0.12, 10, z < 0 ? homeColors.primary : awayColors.primary); ez.position.set(0, -0.04, z); g.add(ez); }
+  addDecals(g);
   for (let y = 0; y <= 100; y += 10) { const l = box(53.3, 0.13, 0.35, 0xffffff); l.position.set(0, 0, y); g.add(l); }
   for (const side of [-1, 1]) { const w = box(1, 0.8, 120, 0xffffff); w.position.set(side * 27.2, 0.3, 50); g.add(w);
     for (let r = 0; r < 4; r++) { const st = box(2, 1.2, 120, r % 2 ? homeColors.primary : '#cccccc'); st.position.set(side * (30 + r * 2), 1 + r * 1.2, 50); g.add(st); } }
@@ -41,7 +44,22 @@ function buildField() {
     const b = box(6, 0.3, 0.3, 0xf2c200); b.position.set(0, 7, z); g.add(b); }
   return g;
 }
-let field = buildField(); scene.add(field);
+function textTex(text: string, color: string) {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 160; const x = c.getContext('2d')!;
+  x.font = '900 120px system-ui,sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = color;
+  x.strokeStyle = '#0006'; x.lineWidth = 8; x.strokeText(text.toUpperCase(), 512, 84); x.fillText(text.toUpperCase(), 512, 84);
+  return new THREE.CanvasTexture(c);
+}
+function decal(tex: THREE.Texture, w: number, h: number, x: number, z: number, rotY = 0) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }));
+  m.rotation.x = -Math.PI / 2; m.rotation.z = rotY; m.position.set(x, 0.2, z); return m;
+}
+function addDecals(g: THREE.Group) {
+  const ez = (sch: School, z: number, rot: number) => { const t = textTex(sch.mascot, sch.secondaryColor); const d = decal(t, 40, 6.2, 0, z, rot); g.add(d); };
+  ez(homeSchool, -5, 0); ez(awaySchool, 105, Math.PI);
+  if (homeSchool.logoOk && homeSchool.logo) new THREE.TextureLoader().load('/' + homeSchool.logo, t => { const d = decal(t, 14, 14, 0, 50, Math.PI); (d.material as THREE.MeshBasicMaterial).opacity = 0.55; g.add(d); });
+}
+let field = new THREE.Group(); scene.add(field);
 
 // ---------- blocky avatars ----------
 class Avatar {
@@ -218,7 +236,7 @@ function resolveCatch() {
 }
 
 // ---------- loop ----------
-function hud() { $('score').textContent = `Points ${totalPoints}  ·  Drive ${driveNo}`; $('down').textContent = downText(drive); }
+function hud() { $('score').textContent = `${homeSchool.mascot} ${totalPoints}  ·  Drive ${driveNo}  ·  vs ${awaySchool.mascot}`; $('down').textContent = downText(drive); }
 function followCam(dt: number) {
   const tz = (carrier ? carrier.pos.y : drive.spot), tx = carrier ? carrier.pos.x * 0.6 : 0;
   camera.position.lerp(new THREE.Vector3(tx, 20, tz - 25), Math.min(1, dt * 5)); camera.lookAt(tx * 0.6, 0, tz + 9);
@@ -236,13 +254,32 @@ function loop(now: number) {
   hud(); renderer.render(scene, camera); requestAnimationFrame(loop);
 }
 
+function applySchools() {
+  homeColors = { primary: homeSchool.primaryColor, secondary: homeSchool.secondaryColor };
+  awayColors = { primary: awaySchool.primaryColor, secondary: awaySchool.secondaryColor };
+  // color clash: if the two jerseys look alike, the opponent wears its secondary color
+  const near = (a: string, b: string) => new THREE.Color(a).sub(new THREE.Color(b)).length() < 0.45;
+  if (near(homeColors.primary, awayColors.primary)) awayColors = { primary: awayColors.secondary, secondary: awayColors.primary };
+  scene.remove(field); field = buildField(); scene.add(field);
+}
+function startGame() {
+  applySchools(); $('pick').style.display = 'none'; drive = newDrive(); totalPoints = 0; driveNo = 1; showChoose();
+}
 async function boot() {
-  try { const r = await fetch('/data/schools.json'); const j = await r.json(); const s: School[] = j.schools;
-    if (s[0]) homeColors = { primary: s[0].primaryColor, secondary: s[0].secondaryColor };
-    if (s[1]) awayColors = { primary: s[1].primaryColor, secondary: s[1].secondaryColor };
-    scene.remove(field); field = buildField(); scene.add(field);
-  } catch { /* use defaults */ }
-  showChoose(); requestAnimationFrame(loop);
+  requestAnimationFrame(loop);
+  let list: School[] = [];
+  try { list = (await (await fetch('/data/schools.json')).json()).schools; } catch { /* defaults */ }
+  const homeSel = $('homeSel') as HTMLSelectElement, awaySel = $('awaySel') as HTMLSelectElement;
+  list.sort((a, b) => a.name.localeCompare(b.name));
+  const opts = list.map((x, i) => `<option value="${i}">${x.name} ${x.mascot} (${x.city})</option>`).join('');
+  homeSel.innerHTML = awaySel.innerHTML = opts;
+  const preview = (sel: HTMLSelectElement, id: string) => { const x = list[+sel.value]; if (!x) return;
+    $(id).innerHTML = `<span class="sw" style="background:${x.primaryColor}"></span><span class="sw" style="background:${x.secondaryColor}"></span>` +
+      (x.logoOk && x.logo ? `<img src="/${x.logo}" alt="">` : '') + `<b>${x.mascot}</b>`; };
+  const upd = () => { if (list.length) { homeSchool = list[+homeSel.value]; awaySchool = list[+awaySel.value]; } preview(homeSel, 'homePrev'); preview(awaySel, 'awayPrev'); };
+  if (list.length) awaySel.value = String(Math.min(1, list.length - 1));
+  homeSel.onchange = awaySel.onchange = upd; upd();
+  $('start').onclick = startGame; applySchools();
 }
 boot();
 // expose for tests/debug

@@ -1,0 +1,61 @@
+NSAA member high schools: 308 (NSAA directory, Dec 10 2026). District entries skipped: Bellevue, Lincoln, Millard, Omaha Public Schools.
+NSAA lists no co-ops as members; co-ops appear only as basketball class entries (see *_coop columns).
+Mascot + colors: from NSAA color.php for every school (school-submitted). Hex codes are best-match standard values; NSAA does not publish hex.
+Official full legal names (e.g. "X Junior-Senior High School") were not collected; school_name is the NSAA directory name.
+
+GAPS
+- Ansley: logo - no usable logo on school site or MaxPreps
+- Chambers: logo - no usable logo on school site or MaxPreps
+- Cornerstone Christian: logo - no usable logo on school site or MaxPreps
+- Keya Paha County: logo - no usable logo on school site or MaxPreps
+- Lindsay Academy: logo - no usable logo on school site or MaxPreps
+- Litchfield: logo - no usable logo on school site or MaxPreps
+- Loup City: logo - no usable logo on school site or MaxPreps
+- McPherson County: logo - no usable logo on school site or MaxPreps
+- Newman Grove: logo - no usable logo on school site or MaxPreps
+- Niobrara: logo - no usable logo on school site or MaxPreps
+- Omaha Street School: class - not on NSAA 2026-27 basketball class list
+- Omaha Westview: logo - no usable logo on school site or MaxPreps
+- Rock County: logo - no usable logo on school site or MaxPreps
+- Sandhills: logo - no usable logo on school site or MaxPreps
+- Sioux County: logo - no usable logo on school site or MaxPreps
+- Summerland: logo - no usable logo on school site or MaxPreps
+- Verdigre: logo - no usable logo on school site or MaxPreps
+- Winside: logo - no usable logo on school site or MaxPreps
+
+LOGO FLAGS (logo present but should be checked)
+- Arapahoe: MaxPreps logo looks like pro/college clip art; verify with school
+- Battle Creek: MaxPreps image is shared stock art (same file as Wakefield)
+- Bertrand: MaxPreps image is shared stock art (same file as Pleasanton)
+- Broken Bow: MaxPreps image is shared stock art (same file as Minden)
+- Bruning-Davenport: site logo is a wordmark/banner, not a mascot mark
+- Chadron: MaxPreps logo looks like pro/college clip art; verify with school
+- Chase County: MaxPreps logo looks like pro/college clip art; verify with school
+- Columbus Lakeview: MaxPreps logo looks like pro/college clip art; verify with school
+- Doniphan-Trumbull: MaxPreps logo looks like pro/college clip art; verify with school
+- Douglas County West: MaxPreps logo looks like pro/college clip art; verify with school
+- Freeman: MaxPreps logo looks like pro/college clip art; verify with school
+- Gibbon: MaxPreps logo looks like pro/college clip art; verify with school
+- Hartington-Newcastle: MaxPreps logo looks like pro/college clip art; verify with school
+- Hayes Center: site logo is a wordmark/banner, not a mascot mark
+- Hitchcock County: MaxPreps logo looks like pro/college clip art; verify with school
+- Humphrey: MaxPreps image is shared stock art (same file as Pender)
+- Hyannis: MaxPreps image belongs to another school; not used
+- Lawrence-Nelson: MaxPreps logo looks like pro/college clip art; verify with school
+- Lewiston: MaxPreps image is shared stock art (same file as Red Cloud)
+- Minden: MaxPreps image is shared stock art (same file as Broken Bow)
+- Mullen: MaxPreps image is shared stock art (same file as Hyannis)
+- North Bend Central: MaxPreps logo looks like pro/college clip art; verify with school
+- Omaha Gross Catholic: site SVG logo not visually checked
+- Omaha Northwest: MaxPreps logo looks like pro/college clip art; verify with school
+- Omaha Street School: no 2026-27 basketball class on NSAA list
+- Pender: MaxPreps image is shared stock art (same file as Humphrey)
+- Pleasanton: MaxPreps image is shared stock art (same file as Bertrand)
+- Sargent: site logo is a wordmark/banner, not a mascot mark
+- Shickley: site logo is a wordmark/banner, not a mascot mark
+- Southern: MaxPreps image is shared stock art (same file as Tri County)
+- Tri County: MaxPreps image is shared stock art (same file as Southern)
+- Valentine: MaxPreps logo looks like pro/college clip art; verify with school
+- Wakefield: MaxPreps image is shared stock art (same file as Battle Creek)
+- Wausa: MaxPreps logo looks like pro/college clip art; verify with school
+- Wilcox-Hildreth: MaxPreps logo looks like pro/college clip art; verify with school

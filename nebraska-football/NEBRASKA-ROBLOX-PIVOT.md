@@ -41,3 +41,9 @@ NOT found, verify in the NSAA football manual (https://secure.nsaahome.org/textf
 2. Single-player first, or online first?
 3. Control scheme: tap/drag on phones (virtual stick plus 2-3 buttons) and keyboard/gamepad on Chromebooks. Roblox-style football on mobile needs a very simple scheme.
 4. Game name: "Coach Clash" no longer fits a player-controlled game. Pick a new name, then re-run the trademark screen.
+
+## Update: NSAA school data received (Dec 2026)
+- 308 NSAA member schools, mascots and colors loaded into `game/public/data/schools.json` via `game/tools/build_schools.py`. Raw CSV and gap report: `data/nsaa/`.
+- **The class column in the package is the 2026-27 BASKETBALL class**, not football. `footballClass` is empty until the NSAA football classification is added (A, B, C1, C2, D1, D2, D6).
+- Logos are resized to 192 px. 257 of 308 are used. Logos flagged in `missing.txt` (looks like pro/college clip art, shared stock art, another school's art, wordmark banners) are **disabled** (`logoOk: false`) and fall back to colors and mascot text. 14 schools have no logo at all.
+- Logos still need written permission before public launch.
