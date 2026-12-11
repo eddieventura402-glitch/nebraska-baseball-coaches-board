@@ -1,0 +1,7 @@
+{
+  "_note": "Replace with the real NSAA list supplied by Eddie. Fields: name, town, nsaaClass (A|B|C1|C2|D1|D2|D6), mascot, primaryColor, secondaryColor (hex), logo (optional path under /logos), source.",
+  "schools": [
+    { "name": "Sample Home", "town": "Anytown", "nsaaClass": "A", "mascot": "Hawks", "primaryColor": "#c8102e", "secondaryColor": "#ffffff", "source": "placeholder" },
+    { "name": "Sample Away", "town": "Otherville", "nsaaClass": "A", "mascot": "Wolves", "primaryColor": "#1d3f8c", "secondaryColor": "#f2c200", "source": "placeholder" }
+  ]
+}

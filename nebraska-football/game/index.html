@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Nebraska Friday Night Football (working title)</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#101820;font-family:system-ui,sans-serif;touch-action:none;user-select:none}
+#c{position:fixed;inset:0;width:100%;height:100%}
+.hud{position:fixed;left:0;right:0;top:0;display:flex;justify-content:center;gap:12px;padding:8px;color:#fff;font-weight:700;pointer-events:none}
+.hud div{background:#0008;border-radius:10px;padding:6px 12px}
+#msg{position:fixed;left:50%;top:38%;transform:translate(-50%,-50%);color:#fff;font-size:clamp(28px,7vw,64px);font-weight:900;text-shadow:0 3px 0 #000;text-align:center;pointer-events:none}
+#menu{position:fixed;inset:auto 0 18px 0;display:flex;justify-content:center;gap:12px}
+button{min-width:120px;min-height:48px;font-size:18px;font-weight:800;border:0;border-radius:12px;background:#e63946;color:#fff;box-shadow:0 4px 0 #8d1f28}
+button:active{transform:translateY(3px);box-shadow:0 1px 0 #8d1f28}
+#stick{position:fixed;left:24px;bottom:24px;width:120px;height:120px;border-radius:50%;background:#fff3;display:none}
+#nub{position:absolute;left:40px;top:40px;width:40px;height:40px;border-radius:50%;background:#fffc}
+#act{position:fixed;right:24px;bottom:36px;display:none}
+@media (pointer:coarse){#stick,#act{display:block}}
+</style></head><body>
+<canvas id="c"></canvas>
+<div class="hud"><div id="score"></div><div id="down"></div></div>
+<div id="msg"></div>
+<div id="menu"></div>
+<div id="stick"><div id="nub"></div></div>
+<button id="act">JUKE / THROW</button>
+<script type="module" src="/src/main.ts"></script>
+</body></html>
