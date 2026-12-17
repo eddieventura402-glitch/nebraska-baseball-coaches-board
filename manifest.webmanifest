@@ -1,0 +1,2 @@
+{ "name": "Bored Games", "short_name": "Bored Games", "start_url": "/", "display": "standalone", "background_color": "#10122b", "theme_color": "#10122b",
+  "description": "Quick free games in your browser.", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }

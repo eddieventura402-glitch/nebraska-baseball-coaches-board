@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#10122b">
+<title>Bored Games</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/LilitaOne-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="playpage">
+<header class="bar">
+  <a class="iconbtn" href="/" aria-label="All games">‹</a>
+  <div class="gname" data-title></div>
+  <div class="scores"><div class="sc"><small>SCORE</small><b data-score>0</b></div><div class="sc best"><small>BEST</small><b data-best>0</b></div></div>
+  <button class="iconbtn" data-act="sound" aria-label="Sound on or off"><span class="on">🔊</span><span class="no">🔇</span></button>
+  <button class="iconbtn" data-act="pause" data-pause hidden aria-label="Pause">❚❚</button>
+</header>
+<div class="hud" data-hud></div>
+<main class="stage"><canvas></canvas><div class="overlay" data-over></div></main>
+<script type="module" src="/js/play.js"></script>
+</body>
+</html>

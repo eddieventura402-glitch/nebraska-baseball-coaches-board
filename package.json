@@ -1,0 +1,1 @@
+{ "name": "bored-games", "private": true, "type": "module", "description": "Bored Games: quick free browser games. Static site + one Netlify Function for leaderboards.", "dependencies": { "@netlify/blobs": "^11.1.13" } }
