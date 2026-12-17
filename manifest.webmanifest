@@ -1,0 +1,14 @@
+{
+  "name": "GAME NIGHT",
+  "short_name": "Game Night",
+  "description": "Party games for friends and family: one screen, everyone's phone is the controller.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0620",
+  "theme_color": "#0a0620",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/svg/app-icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

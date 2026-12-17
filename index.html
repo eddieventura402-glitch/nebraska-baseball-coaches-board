@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="theme-color" content="#0a0620">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="/assets/svg/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:title" content="GAME NIGHT · party games for friends &amp; family"><meta property="og:description" content="One screen, everyone's phone is the controller. Tap the link to join the game!"><meta property="og:image" content="/assets/icons/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><title>GAME NIGHT · Family party hub</title>
+<link rel="preload" href="/assets/fonts/Nunito-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/LilitaOne-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css"><link rel="stylesheet" href="/css/phone.css"><link rel="stylesheet" href="/css/polish.css" id="polish">
+<script src="/js/polish.js" defer></script>
+</head>
+<body><div class="phone"><div class="bg"></div><div class="stage landing">
+<div class="top"><div class="brand"><span class="g">GAME</span><span class="n">NIGHT</span></div><div class="pill roompill">No account needed</div></div>
+<main class="ctl">
+<h1>Game night with friends &amp; family</h1><div class="sub">One screen, everyone's phone is the controller. Trivia, drawing, space blasting and more.</div>
+<div class="livestats" data-stats hidden></div>
+<img class="hero" src="/assets/svg/hero.svg" alt="A TV game board with everyone's phones as controllers">
+<div class="showcase" data-showcase aria-hidden="true"></div>
+<a class="btn green joinbtn" href="/host.html">Host on a TV or laptop</a>
+<a class="btn purple bigbtn" href="/host.html?mode=phone">No TV? Host on this phone</a>
+<a class="btn ghost solobtn" href="/host.html?mode=phone&amp;new=1&amp;solo=1">Play solo</a>
+<label class="lbl" for="c">Have a room code?</label>
+<form class="joinrow" onsubmit="event.preventDefault();var v=this.c.value.toUpperCase().replace(/[^A-Z]/g,'').slice(0,4);if(v.length===4)location.href='/join/'+v;">
+<input id="c" name="c" class="name" maxlength="4" autocomplete="off" autocapitalize="characters" placeholder="ABCD"><button class="btn gold">Join</button></form>
+<section class="pubrooms" data-rooms hidden><div class="lbl">Public rooms <span class="tagnote">open to anyone</span></div><div class="prlist" data-list></div></section>
+<div class="feats"><span>No app</span><span>No sign-up</span><span>Up to 8 players</span><span>Ages 5 to 95</span></div>
+</main></div></div>
+<script type="module">import { GAME_ICONS } from '/js/art.js'; import { GAMES } from '/js/engine.js'; const el = document.querySelector('[data-showcase]'); el.innerHTML = GAMES.filter(g => g.ready).map(g => '<span title="' + g.name + '">' + (GAME_ICONS[g.id] || '') + '</span>').join('');
+// Live counters + public rooms from the room board (/api/board). Hidden if the board isn't available.
+const esc = (t) => String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const nm = (id) => GAMES.find(g => g.id === id)?.name || 'Game';
+async function loadBoard() {
+  try {
+    const r = await fetch('/api/board', { cache: 'no-store' }); if (!r.ok) return; const b = await r.json();
+    const st = document.querySelector('[data-stats]'); st.hidden = false;
+    st.innerHTML = '<span><b>' + b.gamesToday + '</b> ' + (b.gamesToday === 1 ? 'game' : 'games') + ' played today</span><span><i class="live"></i><b>' + b.open + '</b> ' + (b.open === 1 ? 'room' : 'rooms') + ' open</span>';
+    const box = document.querySelector('[data-rooms]'); box.hidden = false;
+    document.querySelector('[data-list]').innerHTML = b.rooms.length ? b.rooms.map(x => '<a class="pr" href="/join/' + esc(x.code) + '"><span class="prico">' + (GAME_ICONS[x.game] || '') + '</span><span class="prt"><b>' + esc(x.host) + '\'s room</b><small>' + esc(nm(x.game)) + ' · ' + x.players + '/8 players' + (x.phase === 'lobby' ? ' · in the lobby' : ' · playing') + (x.pin ? ' · PIN' : '') + '</small></span><span class="prjoin">Join</span></a>').join('')
+      : '<div class="prempty">No public rooms right now. Host one and pick <b>Public list</b> under "Who can join".</div>';
+  } catch {}
+}
+loadBoard(); setInterval(() => { if (document.visibilityState === 'visible') loadBoard(); }, 15000);</script>
+</body></html>

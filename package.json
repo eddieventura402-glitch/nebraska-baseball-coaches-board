@@ -1,0 +1,9 @@
+{
+  "name": "game-night",
+  "private": true,
+  "type": "module",
+  "description": "GAME NIGHT party games. Static site plus one Netlify Function (netlify/functions/board.mjs) for the public room list and counters.",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}

@@ -1,0 +1,66 @@
+/* Star Swarm: TV board + phone controller. Loaded on demand by js/swarmplay.js. */
+/* ---------- TV ---------- */
+.tv .swv{grid-template-rows:100px 1fr;gap:16px}
+.tv .swv .th{position:relative}
+.tv .swclock{min-width:150px;justify-content:center}
+.tv .swclock b{color:#fff;font-size:30px}
+.tv .swclock.hot{border-color:var(--red);background:rgba(255,59,92,.2);animation:swhot .9s ease-in-out infinite}
+@keyframes swhot{50%{transform:scale(1.07)}}
+.tv .swmain{display:grid;grid-template-columns:1fr 470px;gap:24px;min-height:0}
+.tv .swboard{position:relative;min-height:0;border-radius:30px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55),0 0 70px rgba(85,230,255,.18)}
+.tv .swboard canvas{position:absolute;inset:0;width:100%;height:100%}
+.tv .swover{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;opacity:0;pointer-events:none;transition:opacity .25s}
+.tv .swover.show{opacity:1}
+.tv .swover .cdn{font-family:var(--display);font-size:220px;line-height:1;color:#fff;text-shadow:0 10px 0 rgba(0,0,0,.4),0 0 60px rgba(85,230,255,.8);animation:swpop .9s cubic-bezier(.34,1.56,.64,1)}
+.tv .swover .cds{font-family:var(--display);font-size:40px;color:var(--cyan-text)}
+@keyframes swpop{from{transform:scale(1.8);opacity:0}}
+.tv .swside{padding:22px 22px;display:flex;flex-direction:column;gap:12px;min-height:0}
+.tv .swside>.lbl{font-size:22px}
+.tv .swside ol{list-style:none;display:flex;flex-direction:column;gap:8px;flex:1;min-height:0;overflow:hidden}
+.tv .swside li{display:flex;align-items:center;gap:12px;padding:6px 16px 6px 8px;border-radius:20px;background:rgba(255,255,255,.05)}
+.tv .swside li:first-child{background:linear-gradient(90deg,rgba(255,210,63,.22),rgba(255,210,63,.04));box-shadow:inset 0 0 0 2px rgba(255,210,63,.45)}
+.tv .swside li.away{opacity:.45}
+.tv .swside li.red{box-shadow:inset 4px 0 0 var(--red)} .tv .swside li.blue{box-shadow:inset 4px 0 0 var(--blue)}
+.tv .swside .rk{font-family:var(--display);font-size:24px;color:var(--lbl);width:22px;text-align:center}
+.tv .swside .nm{font-weight:900;font-size:24px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tv .swside li b{font-family:var(--display);font-size:30px;color:var(--gold);font-variant-numeric:tabular-nums}
+.tv .swside .tsum{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tv .swside .tsum:empty{display:none}
+.tv .swside .tsum>div{border-radius:18px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;font-family:var(--display);font-size:22px}
+.tv .swside .tsum .r{background:rgba(255,59,92,.2);border:2px solid rgba(255,59,92,.6)} .tv .swside .tsum .b{background:rgba(47,139,255,.2);border:2px solid rgba(47,139,255,.6)}
+.tv .swhow{font-size:19px;font-weight:700;line-height:1.4;color:var(--txt2);padding:14px 16px;border-radius:18px;background:rgba(0,0,0,.25)}
+.tv .swhow b{color:#fff}
+/* ---------- phone ---------- */
+.stage.swp{gap:8px}
+.swp .swhud{flex:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.swp .swhud .who{display:flex;align-items:center;gap:10px;min-width:0}
+.swp .swhud .sc{font-family:var(--display);font-size:30px;line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.swp .swhud .sub{font-size:13px;font-weight:800;color:var(--txt2);white-space:nowrap}
+.swp .swclk{font-family:var(--display);font-size:22px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16);font-variant-numeric:tabular-nums}
+.swp .swclk.hot{background:rgba(255,59,92,.25);border-color:var(--red);color:#ffb3c1;animation:swhot .9s ease-in-out infinite}
+.swp .swwrap{position:relative;flex:1;min-height:200px}
+.swp.tvm .swwrap{flex:.9}
+.swp .swwrap canvas{position:absolute;left:0;top:0}
+.swp .swcd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:96px;color:#fff;text-shadow:0 6px 0 rgba(0,0,0,.4),0 0 30px rgba(85,230,255,.8);opacity:0;pointer-events:none;transition:opacity .2s}
+.swp .swcd.show{opacity:1}
+.swp .swcd.msg{font-size:46px;color:var(--gold);animation:swpop .5s cubic-bezier(.34,1.56,.64,1)}
+.swp .swboost{position:relative;flex:none;height:54px;border-radius:18px;overflow:hidden;background:rgba(0,0,0,.4);border:3px solid rgba(255,255,255,.16);font-family:var(--display);font-size:20px;letter-spacing:.08em;color:var(--txt2);transition:transform .1s,border-color .2s,box-shadow .2s}
+.swp .swboost .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,rgba(255,210,63,.35),rgba(255,154,31,.55));transition:width .25s}
+.swp .swboost .txt{position:relative}
+.swp .swboost.ready{color:#2a1600;border-color:#fff;box-shadow:0 6px 0 #8a4f00,0 0 26px rgba(255,210,63,.6);animation:swready 1s ease-in-out infinite}
+.swp .swboost.ready .fill{background:linear-gradient(180deg,#ffe27a,#ffc02e 60%,#f09a10)}
+.swp .swboost.active{color:#fff;border-color:var(--gold)}
+.swp .swboost.fire{transform:translateY(4px) scale(.98)}
+@keyframes swready{50%{box-shadow:0 6px 0 #8a4f00,0 0 44px rgba(255,210,63,.9)}}
+.swp .swpad{position:relative;flex:none;height:132px;border-radius:26px;border:3px solid color-mix(in srgb,var(--c) 70%,#fff);background:radial-gradient(ellipse at 50% 120%,color-mix(in srgb,var(--c) 35%,transparent),rgba(255,255,255,.04));box-shadow:0 0 24px color-mix(in srgb,var(--c) 30%,transparent),inset 0 1px 0 rgba(255,255,255,.15);touch-action:none;user-select:none;-webkit-user-select:none}
+.swp.nt .swpad{height:110px}
+.swp .swpad .rail{position:absolute;left:24px;right:24px;top:50%;height:6px;margin-top:-3px;border-radius:3px;background:rgba(255,255,255,.14)}
+.swp .swpad .knob{position:absolute;top:50%;left:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,var(--c) 55%,color-mix(in srgb,var(--c) 60%,#000));border:3px solid #fff;box-shadow:0 6px 0 rgba(0,0,0,.35),0 0 26px var(--c);transition:transform .15s cubic-bezier(.34,1.56,.64,1);pointer-events:none}
+.swp .swpad.on .knob{transform:scale(1.15)}
+.swp .swpad .padtxt{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--display);font-size:16px;letter-spacing:.06em;color:rgba(255,255,255,.55);pointer-events:none;transition:opacity .3s}
+.swp .swwatch{flex:none;text-align:center;padding:16px;border-radius:20px;background:rgba(255,255,255,.06);font-weight:800;color:var(--txt2)}
+.hearts{display:inline-flex;gap:3px;margin-right:6px;vertical-align:-2px}
+.hearts i{width:12px;height:11px;background:rgba(255,255,255,.18);clip-path:path('M6 11 0 4.5C-1 1.5 2-1 4 1l2 2 2-2c2-2 5 .5 4 3.5z')}
+.hearts i.on{background:#ff3b5c}
+.tv .swside .hearts i{width:16px;height:15px;clip-path:path('M8 15 0 6C-1.3 2 2.6-1.3 5.3 1.3L8 4l2.7-2.7C13.4-1.3 17.3 2 16 6z')}
+.tv .swside li.out{opacity:.45}

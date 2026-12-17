@@ -1,0 +1,3698 @@
+{
+ "version": 1,
+ "updated": "2026-12-16",
+ "rules": "Original questions written for GAME NIGHT. No Husker or Nebraska football trivia. Items with a 'verify' field are left out of play until checked. Levels: easy (picture answers), medium, hard; the host picks one difficulty for the whole room.",
+ "categories": [
+  "animals",
+  "movies",
+  "food",
+  "geography",
+  "music",
+  "science",
+  "holidays",
+  "sports"
+ ],
+ "questions": [
+  {
+   "id": "k-an-1",
+   "level": "easy",
+   "category": "animals",
+   "q": "What animal says \"moo\"?",
+   "answers": [
+    "Dog",
+    "Cow",
+    "Cat",
+    "Pig"
+   ],
+   "pics": [
+    "dog",
+    "cow",
+    "cat",
+    "pig"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-an-2",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal says \"quack\"?",
+   "answers": [
+    "Frog",
+    "Sheep",
+    "Duck",
+    "Dog"
+   ],
+   "pics": [
+    "frog",
+    "sheep",
+    "duck",
+    "dog"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-an-3",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal has a long trunk?",
+   "answers": [
+    "Lion",
+    "Elephant",
+    "Fish",
+    "Cat"
+   ],
+   "pics": [
+    "lion",
+    "elephant",
+    "fish",
+    "cat"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-an-4",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal gives us wool for warm sweaters?",
+   "answers": [
+    "Sheep",
+    "Pig",
+    "Duck",
+    "Frog"
+   ],
+   "pics": [
+    "sheep",
+    "pig",
+    "duck",
+    "frog"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-an-5",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal lives in the water and has fins?",
+   "answers": [
+    "Dog",
+    "Cow",
+    "Bird",
+    "Fish"
+   ],
+   "pics": [
+    "dog",
+    "cow",
+    "bird",
+    "fish"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-mv-1",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Finding Nemo,\" what kind of animal is Nemo?",
+   "answers": [
+    "Fish",
+    "Dog",
+    "Bird",
+    "Cat"
+   ],
+   "pics": [
+    "fish",
+    "dog",
+    "bird",
+    "cat"
+   ],
+   "correct": 0,
+   "note": "Nemo is a clownfish."
+  },
+  {
+   "id": "k-mv-2",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"The Lion King,\" what animal is Simba?",
+   "answers": [
+    "Elephant",
+    "Pig",
+    "Lion",
+    "Frog"
+   ],
+   "pics": [
+    "elephant",
+    "pig",
+    "lion",
+    "frog"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-mv-3",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Frozen,\" what is Olaf?",
+   "answers": [
+    "A tree",
+    "A snowman",
+    "A pumpkin",
+    "A star"
+   ],
+   "pics": [
+    "tree",
+    "snowman",
+    "pumpkin",
+    "star"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-mv-4",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Dumbo,\" what animal is Dumbo?",
+   "answers": [
+    "Cow",
+    "Sheep",
+    "Lion",
+    "Elephant"
+   ],
+   "pics": [
+    "cow",
+    "sheep",
+    "lion",
+    "elephant"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-mv-5",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Charlotte's Web,\" what animal is Wilbur?",
+   "answers": [
+    "Pig",
+    "Duck",
+    "Dog",
+    "Cow"
+   ],
+   "pics": [
+    "pig",
+    "duck",
+    "dog",
+    "cow"
+   ],
+   "correct": 0,
+   "note": "Charlotte is the spider; Wilbur is the pig."
+  },
+  {
+   "id": "k-fd-1",
+   "level": "easy",
+   "category": "food",
+   "q": "Which fruit is yellow and curved?",
+   "answers": [
+    "Apple",
+    "Banana",
+    "Grapes",
+    "Watermelon"
+   ],
+   "pics": [
+    "apple",
+    "banana",
+    "grapes",
+    "watermelon"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-fd-2",
+   "level": "easy",
+   "category": "food",
+   "q": "Which vegetable is orange and crunchy?",
+   "answers": [
+    "Grapes",
+    "Banana",
+    "Carrot",
+    "Cheese"
+   ],
+   "pics": [
+    "grapes",
+    "banana",
+    "carrot",
+    "cheese"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-fd-3",
+   "level": "easy",
+   "category": "food",
+   "q": "What do chickens lay?",
+   "answers": [
+    "Apples",
+    "Carrots",
+    "Cheese",
+    "Eggs"
+   ],
+   "pics": [
+    "apple",
+    "carrot",
+    "cheese",
+    "egg"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-fd-4",
+   "level": "easy",
+   "category": "food",
+   "q": "Which fruit is green on the outside and red on the inside?",
+   "answers": [
+    "Watermelon",
+    "Banana",
+    "Carrot",
+    "Grapes"
+   ],
+   "pics": [
+    "watermelon",
+    "banana",
+    "carrot",
+    "grapes"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-fd-5",
+   "level": "easy",
+   "category": "food",
+   "q": "What do cows give us to drink?",
+   "answers": [
+    "Honey",
+    "Milk",
+    "Eggs",
+    "Apples"
+   ],
+   "pics": [
+    "honey",
+    "milk",
+    "egg",
+    "apple"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-ge-1",
+   "level": "easy",
+   "category": "geography",
+   "q": "What covers most of the Earth?",
+   "answers": [
+    "Sand",
+    "Snow",
+    "Water",
+    "Trees"
+   ],
+   "pics": [
+    "cactus",
+    "snowflake",
+    "water",
+    "tree"
+   ],
+   "correct": 2,
+   "note": "About 71% of Earth's surface is water."
+  },
+  {
+   "id": "k-ge-2",
+   "level": "easy",
+   "category": "geography",
+   "q": "Where would you find lots of cactus plants?",
+   "answers": [
+    "Ocean",
+    "Desert",
+    "Snowy place",
+    "Forest"
+   ],
+   "pics": [
+    "water",
+    "cactus",
+    "snowflake",
+    "tree"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-ge-3",
+   "level": "easy",
+   "category": "geography",
+   "q": "Which one is the tallest?",
+   "answers": [
+    "House",
+    "Tree",
+    "Car",
+    "Mountain"
+   ],
+   "pics": [
+    "house",
+    "tree",
+    "car",
+    "mountain"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-ge-4",
+   "level": "easy",
+   "category": "geography",
+   "q": "Which animal lives where it is very cold and icy?",
+   "answers": [
+    "Penguin",
+    "Lion",
+    "Cow",
+    "Pig"
+   ],
+   "pics": [
+    "penguin",
+    "lion",
+    "cow",
+    "pig"
+   ],
+   "correct": 0,
+   "note": "Many penguins live in icy Antarctica."
+  },
+  {
+   "id": "k-ge-5",
+   "level": "easy",
+   "category": "geography",
+   "q": "What shape is the Earth?",
+   "answers": [
+    "Square",
+    "Triangle",
+    "Round like a ball",
+    "Star"
+   ],
+   "pics": [
+    "square",
+    "triangle",
+    "earth",
+    "star"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-mu-1",
+   "level": "easy",
+   "category": "music",
+   "q": "Which instrument do you hit with sticks?",
+   "answers": [
+    "Guitar",
+    "Drum",
+    "Trumpet",
+    "Piano"
+   ],
+   "pics": [
+    "guitar",
+    "drum",
+    "trumpet",
+    "piano"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-mu-2",
+   "level": "easy",
+   "category": "music",
+   "q": "Which instrument has strings you strum?",
+   "answers": [
+    "Guitar",
+    "Drum",
+    "Trumpet",
+    "Piano"
+   ],
+   "pics": [
+    "guitar",
+    "drum",
+    "trumpet",
+    "piano"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-mu-3",
+   "level": "easy",
+   "category": "music",
+   "q": "Which instrument do you blow into?",
+   "answers": [
+    "Drum",
+    "Piano",
+    "Trumpet",
+    "Guitar"
+   ],
+   "pics": [
+    "drum",
+    "piano",
+    "trumpet",
+    "guitar"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-mu-4",
+   "level": "easy",
+   "category": "music",
+   "q": "Finish the song: \"Twinkle, twinkle, little...\"",
+   "answers": [
+    "Moon",
+    "Sun",
+    "Cloud",
+    "Star"
+   ],
+   "pics": [
+    "moon",
+    "sun",
+    "cloud",
+    "star"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-mu-5",
+   "level": "easy",
+   "category": "music",
+   "q": "Finish the song: \"Baa, baa, black...\"",
+   "answers": [
+    "Sheep",
+    "Cow",
+    "Duck",
+    "Pig"
+   ],
+   "pics": [
+    "sheep",
+    "cow",
+    "duck",
+    "pig"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-sc-1",
+   "level": "easy",
+   "category": "science",
+   "q": "What do plants need from the sky to grow?",
+   "answers": [
+    "Moon",
+    "Sunshine",
+    "Stars",
+    "Rainbows"
+   ],
+   "pics": [
+    "moon",
+    "sun",
+    "star",
+    "rainbow"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-sc-2",
+   "level": "easy",
+   "category": "science",
+   "q": "What is ice made of?",
+   "answers": [
+    "Milk",
+    "Honey",
+    "Water",
+    "Cheese"
+   ],
+   "pics": [
+    "milk",
+    "honey",
+    "drop",
+    "cheese"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-sc-3",
+   "level": "easy",
+   "category": "science",
+   "q": "What does a caterpillar turn into?",
+   "answers": [
+    "Bird",
+    "Frog",
+    "Fish",
+    "Butterfly"
+   ],
+   "pics": [
+    "bird",
+    "frog",
+    "fish",
+    "butterfly"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-sc-4",
+   "level": "easy",
+   "category": "science",
+   "q": "What do bees make?",
+   "answers": [
+    "Honey",
+    "Milk",
+    "Eggs",
+    "Cheese"
+   ],
+   "pics": [
+    "honey",
+    "milk",
+    "egg",
+    "cheese"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-sc-5",
+   "level": "easy",
+   "category": "science",
+   "q": "Which one can you see in the sky at night?",
+   "answers": [
+    "Sun",
+    "Moon",
+    "Rainbow",
+    "Flower"
+   ],
+   "pics": [
+    "sun",
+    "moon",
+    "rainbow",
+    "flower"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-ho-1",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do people carve faces into at Halloween?",
+   "answers": [
+    "Apple",
+    "Watermelon",
+    "Pumpkin",
+    "Snowman"
+   ],
+   "pics": [
+    "apple",
+    "watermelon",
+    "pumpkin",
+    "snowman"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-ho-2",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do many families decorate at Christmas?",
+   "answers": [
+    "Pumpkin",
+    "Christmas tree",
+    "Cactus",
+    "Carrot"
+   ],
+   "pics": [
+    "pumpkin",
+    "xmastree",
+    "cactus",
+    "carrot"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-ho-3",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What does the Easter Bunny hide?",
+   "answers": [
+    "Pumpkins",
+    "Presents",
+    "Snowmen",
+    "Eggs"
+   ],
+   "pics": [
+    "pumpkin",
+    "gift",
+    "snowman",
+    "eggpaint"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-ho-4",
+   "level": "easy",
+   "category": "holidays",
+   "q": "Which shape do you see a lot on Valentine's Day?",
+   "answers": [
+    "Heart",
+    "Square",
+    "Triangle",
+    "Star"
+   ],
+   "pics": [
+    "heart",
+    "square",
+    "triangle",
+    "star"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-ho-5",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do you blow out on a birthday cake?",
+   "answers": [
+    "Balloons",
+    "Presents",
+    "Candles",
+    "Stars"
+   ],
+   "pics": [
+    "balloon",
+    "gift",
+    "candle",
+    "star"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-sp-1",
+   "level": "easy",
+   "category": "sports",
+   "q": "Which ball do you kick in soccer?",
+   "answers": [
+    "Basketball",
+    "Soccer ball",
+    "Baseball",
+    "Balloon"
+   ],
+   "pics": [
+    "basketball",
+    "soccer",
+    "baseball",
+    "balloon"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "k-sp-2",
+   "level": "easy",
+   "category": "sports",
+   "q": "Which ball do you shoot through a hoop?",
+   "answers": [
+    "Soccer ball",
+    "Baseball",
+    "Basketball",
+    "Egg"
+   ],
+   "pics": [
+    "soccer",
+    "baseball",
+    "basketball",
+    "egg"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k-sp-3",
+   "level": "easy",
+   "category": "sports",
+   "q": "What do you swing to hit a baseball?",
+   "answers": [
+    "Bat",
+    "Banana",
+    "Carrot",
+    "Guitar"
+   ],
+   "pics": [
+    "bat",
+    "banana",
+    "carrot",
+    "guitar"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "k-sp-4",
+   "level": "easy",
+   "category": "sports",
+   "q": "What should you wear on your head when you ride a bike?",
+   "answers": [
+    "Cheese",
+    "Balloon",
+    "Pumpkin",
+    "Helmet"
+   ],
+   "pics": [
+    "cheese",
+    "balloon",
+    "pumpkin",
+    "helmet"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "k-sp-5",
+   "level": "easy",
+   "category": "sports",
+   "q": "Where do you go swimming?",
+   "answers": [
+    "In the water",
+    "In a desert",
+    "On a mountain",
+    "In a car"
+   ],
+   "pics": [
+    "water",
+    "cactus",
+    "mountain",
+    "car"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-an-1",
+   "level": "medium",
+   "category": "animals",
+   "q": "What is the fastest land animal?",
+   "answers": [
+    "Lion",
+    "Cheetah",
+    "Horse",
+    "Greyhound"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-an-2",
+   "level": "medium",
+   "category": "animals",
+   "q": "How many legs does a spider have?",
+   "answers": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-an-3",
+   "level": "medium",
+   "category": "animals",
+   "q": "What is a baby kangaroo called?",
+   "answers": [
+    "Cub",
+    "Kid",
+    "Joey",
+    "Calf"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-an-4",
+   "level": "medium",
+   "category": "animals",
+   "q": "What is the largest animal that has ever lived?",
+   "answers": [
+    "African elephant",
+    "T. rex",
+    "Giant squid",
+    "Blue whale"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-an-5",
+   "level": "medium",
+   "category": "animals",
+   "q": "Which of these is a mammal?",
+   "answers": [
+    "Dolphin",
+    "Shark",
+    "Salmon",
+    "Octopus"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-mv-1",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"Toy Story,\" what is the name of the space ranger toy?",
+   "answers": [
+    "Woody",
+    "Buzz Lightyear",
+    "Rex",
+    "Slinky"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-mv-2",
+   "level": "medium",
+   "category": "movies",
+   "q": "In the \"Harry Potter\" movies, what is the name of Harry's owl?",
+   "answers": [
+    "Hedwig",
+    "Errol",
+    "Crookshanks",
+    "Scabbers"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-mv-3",
+   "level": "medium",
+   "category": "movies",
+   "q": "What color is the ogre Shrek?",
+   "answers": [
+    "Blue",
+    "Purple",
+    "Green",
+    "Orange"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-mv-4",
+   "level": "medium",
+   "category": "movies",
+   "q": "In the movie \"Up,\" what does Carl use to lift his house into the sky?",
+   "answers": [
+    "A rocket",
+    "Kites",
+    "A helicopter",
+    "Balloons"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-mv-5",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"Star Wars,\" who is Luke Skywalker's father?",
+   "answers": [
+    "Obi-Wan Kenobi",
+    "Darth Vader",
+    "Han Solo",
+    "Yoda"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-fd-1",
+   "level": "medium",
+   "category": "food",
+   "q": "What is the main ingredient in guacamole?",
+   "answers": [
+    "Cucumber",
+    "Lime",
+    "Avocado",
+    "Green pepper"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-fd-2",
+   "level": "medium",
+   "category": "food",
+   "q": "Which country is pizza originally from?",
+   "answers": [
+    "Italy",
+    "France",
+    "Greece",
+    "United States"
+   ],
+   "correct": 0,
+   "note": "Modern pizza comes from Naples, Italy."
+  },
+  {
+   "id": "t-fd-3",
+   "level": "medium",
+   "category": "food",
+   "q": "What is tofu made from?",
+   "answers": [
+    "Rice",
+    "Soybeans",
+    "Milk",
+    "Wheat"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-fd-4",
+   "level": "medium",
+   "category": "food",
+   "q": "Popcorn is made from which grain?",
+   "answers": [
+    "Rice",
+    "Wheat",
+    "Oats",
+    "Corn"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-fd-5",
+   "level": "medium",
+   "category": "food",
+   "q": "Which nut is used to make marzipan?",
+   "answers": [
+    "Almond",
+    "Peanut",
+    "Cashew",
+    "Walnut"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-ge-1",
+   "level": "medium",
+   "category": "geography",
+   "q": "What is the largest ocean on Earth?",
+   "answers": [
+    "Atlantic",
+    "Pacific",
+    "Indian",
+    "Arctic"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-ge-2",
+   "level": "medium",
+   "category": "geography",
+   "q": "What is the capital of Canada?",
+   "answers": [
+    "Toronto",
+    "Vancouver",
+    "Ottawa",
+    "Montreal"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-ge-3",
+   "level": "medium",
+   "category": "geography",
+   "q": "In the most common way of counting, how many continents are there?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-ge-4",
+   "level": "medium",
+   "category": "geography",
+   "q": "Which U.S. state is made up entirely of islands?",
+   "answers": [
+    "Alaska",
+    "Florida",
+    "Rhode Island",
+    "Hawaii"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-ge-5",
+   "level": "medium",
+   "category": "geography",
+   "q": "Mount Everest sits on the border of Nepal and which country?",
+   "answers": [
+    "China",
+    "India",
+    "Bhutan",
+    "Pakistan"
+   ],
+   "correct": 0,
+   "note": "The north side is in Tibet, China."
+  },
+  {
+   "id": "t-mu-1",
+   "level": "medium",
+   "category": "music",
+   "q": "How many strings does a standard guitar have?",
+   "answers": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-mu-2",
+   "level": "medium",
+   "category": "music",
+   "q": "How many keys does a standard piano have?",
+   "answers": [
+    "76",
+    "88",
+    "92",
+    "100"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-mu-3",
+   "level": "medium",
+   "category": "music",
+   "q": "Which instrument family does the trumpet belong to?",
+   "answers": [
+    "Brass",
+    "Woodwind",
+    "Strings",
+    "Percussion"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-mu-4",
+   "level": "medium",
+   "category": "music",
+   "q": "How many musicians play in a quartet?",
+   "answers": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-mu-5",
+   "level": "medium",
+   "category": "music",
+   "q": "Which famous composer kept writing music after he lost his hearing?",
+   "answers": [
+    "Mozart",
+    "Beethoven",
+    "Bach",
+    "Vivaldi"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-sc-1",
+   "level": "medium",
+   "category": "science",
+   "q": "Which planet is known as the Red Planet?",
+   "answers": [
+    "Venus",
+    "Jupiter",
+    "Mars",
+    "Mercury"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-sc-2",
+   "level": "medium",
+   "category": "science",
+   "q": "Which gas do plants take in from the air to make their food?",
+   "answers": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Helium"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-sc-3",
+   "level": "medium",
+   "category": "science",
+   "q": "At sea level, water boils at how many degrees Celsius?",
+   "answers": [
+    "90",
+    "120",
+    "212",
+    "100"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-sc-4",
+   "level": "medium",
+   "category": "science",
+   "q": "What is the largest planet in our solar system?",
+   "answers": [
+    "Saturn",
+    "Jupiter",
+    "Neptune",
+    "Earth"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-sc-5",
+   "level": "medium",
+   "category": "science",
+   "q": "Which part of a cell is often called its \"powerhouse\"?",
+   "answers": [
+    "Nucleus",
+    "Ribosome",
+    "Mitochondria",
+    "Cell wall"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-ho-1",
+   "level": "medium",
+   "category": "holidays",
+   "q": "On what date is Halloween?",
+   "answers": [
+    "October 31",
+    "October 13",
+    "November 1",
+    "September 30"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-ho-2",
+   "level": "medium",
+   "category": "holidays",
+   "q": "Which reindeer is NOT named in the poem \"A Visit from St. Nicholas\" (\"'Twas the Night Before Christmas\")?",
+   "answers": [
+    "Dasher",
+    "Comet",
+    "Rudolph",
+    "Cupid"
+   ],
+   "correct": 2,
+   "note": "Rudolph came later, from a 1939 story."
+  },
+  {
+   "id": "t-ho-3",
+   "level": "medium",
+   "category": "holidays",
+   "q": "Which U.S. holiday falls on the fourth Thursday of November?",
+   "answers": [
+    "Veterans Day",
+    "Thanksgiving",
+    "Labor Day",
+    "Memorial Day"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t-ho-4",
+   "level": "medium",
+   "category": "holidays",
+   "q": "What is the Jewish festival of lights called?",
+   "answers": [
+    "Passover",
+    "Purim",
+    "Yom Kippur",
+    "Hanukkah"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-ho-5",
+   "level": "medium",
+   "category": "holidays",
+   "q": "What is the date of U.S. Independence Day?",
+   "answers": [
+    "July 4",
+    "July 14",
+    "June 4",
+    "August 4"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-sp-1",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many players does one soccer team have on the field at a time?",
+   "answers": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t-sp-2",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many points is a touchdown worth in American football?",
+   "answers": [
+    "3",
+    "6",
+    "7",
+    "2"
+   ],
+   "correct": 1,
+   "note": "The extra point or two-point try comes after."
+  },
+  {
+   "id": "t-sp-3",
+   "level": "medium",
+   "category": "sports",
+   "q": "In basketball, how many points is a shot from behind the three-point line worth?",
+   "answers": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t-sp-4",
+   "level": "medium",
+   "category": "sports",
+   "q": "In tennis, what is a score of zero called?",
+   "answers": [
+    "Love",
+    "Nil",
+    "Zip",
+    "Duck"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t-sp-5",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many bases are on a baseball field, counting home plate?",
+   "answers": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-an-1",
+   "level": "hard",
+   "category": "animals",
+   "q": "What is a group of crows called?",
+   "answers": [
+    "A pride",
+    "A murder",
+    "A pod",
+    "A gaggle"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-an-2",
+   "level": "hard",
+   "category": "animals",
+   "q": "How many hearts does an octopus have?",
+   "answers": [
+    "1",
+    "2",
+    "3",
+    "8"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-an-3",
+   "level": "hard",
+   "category": "animals",
+   "q": "What is the only mammal capable of true powered flight?",
+   "answers": [
+    "Bat",
+    "Flying squirrel",
+    "Sugar glider",
+    "Colugo"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-an-4",
+   "level": "hard",
+   "category": "animals",
+   "q": "What color is a polar bear's skin?",
+   "answers": [
+    "White",
+    "Pink",
+    "Gray",
+    "Black"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-an-5",
+   "level": "hard",
+   "category": "animals",
+   "q": "Which bird is the national bird of the United States?",
+   "answers": [
+    "Wild turkey",
+    "Bald eagle",
+    "Golden eagle",
+    "Red-tailed hawk"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-mv-1",
+   "level": "hard",
+   "category": "movies",
+   "q": "Which film won the very first Academy Award for Best Picture (then called Outstanding Picture)?",
+   "answers": [
+    "Sunrise",
+    "The Jazz Singer",
+    "Wings",
+    "Metropolis"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-mv-2",
+   "level": "hard",
+   "category": "movies",
+   "q": "Who directed \"Jaws\" (1975)?",
+   "answers": [
+    "Steven Spielberg",
+    "George Lucas",
+    "Francis Ford Coppola",
+    "Martin Scorsese"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-mv-3",
+   "level": "hard",
+   "category": "movies",
+   "q": "In \"The Wizard of Oz\" (1939), what color are Dorothy's slippers?",
+   "answers": [
+    "Silver",
+    "Gold",
+    "Emerald green",
+    "Ruby red"
+   ],
+   "correct": 3,
+   "note": "They are silver in the original book."
+  },
+  {
+   "id": "a-mv-4",
+   "level": "hard",
+   "category": "movies",
+   "q": "Which movie features the line \"Here's looking at you, kid\"?",
+   "answers": [
+    "Gone with the Wind",
+    "Casablanca",
+    "Citizen Kane",
+    "The Maltese Falcon"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-mv-5",
+   "level": "hard",
+   "category": "movies",
+   "q": "Which 1997 film was the first to earn more than $1 billion at the worldwide box office?",
+   "answers": [
+    "Jurassic Park",
+    "Star Wars",
+    "Titanic",
+    "The Lion King"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-fd-1",
+   "level": "hard",
+   "category": "food",
+   "q": "Which spice comes from the dried stigmas of a crocus flower?",
+   "answers": [
+    "Saffron",
+    "Turmeric",
+    "Paprika",
+    "Cumin"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-fd-2",
+   "level": "hard",
+   "category": "food",
+   "q": "What is the main ingredient in traditional hummus?",
+   "answers": [
+    "Lentils",
+    "Chickpeas",
+    "Fava beans",
+    "White beans"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-fd-3",
+   "level": "hard",
+   "category": "food",
+   "q": "Parmigiano-Reggiano cheese comes from which country?",
+   "answers": [
+    "France",
+    "Switzerland",
+    "Spain",
+    "Italy"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-fd-4",
+   "level": "hard",
+   "category": "food",
+   "q": "Traditional mozzarella di bufala is made from the milk of which animal?",
+   "answers": [
+    "Goat",
+    "Sheep",
+    "Water buffalo",
+    "Yak"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-fd-5",
+   "level": "hard",
+   "category": "food",
+   "q": "What is the Japanese name for thin slices of raw fish served without rice?",
+   "answers": [
+    "Sashimi",
+    "Sushi",
+    "Tempura",
+    "Udon"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-ge-1",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the capital of Australia?",
+   "answers": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-ge-2",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the smallest country in the world by area?",
+   "answers": [
+    "Monaco",
+    "San Marino",
+    "Vatican City",
+    "Liechtenstein"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-ge-3",
+   "level": "hard",
+   "category": "geography",
+   "q": "Which river flows through Baghdad?",
+   "answers": [
+    "Euphrates",
+    "Nile",
+    "Jordan",
+    "Tigris"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-ge-4",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the largest hot desert in the world?",
+   "answers": [
+    "Sahara",
+    "Gobi",
+    "Kalahari",
+    "Arabian"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-ge-5",
+   "level": "hard",
+   "category": "geography",
+   "q": "According to United Nations estimates, which country passed China in 2023 to have the most people?",
+   "answers": [
+    "United States",
+    "India",
+    "Indonesia",
+    "Pakistan"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-ge-x",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the longest river in the United States?",
+   "answers": [
+    "Mississippi",
+    "Missouri",
+    "Colorado",
+    "Ohio"
+   ],
+   "correct": 1,
+   "verify": "Sources measure the Missouri and Mississippi differently and the two are very close. Left out of play until checked."
+  },
+  {
+   "id": "a-mu-1",
+   "level": "hard",
+   "category": "music",
+   "q": "Which band released the album \"Abbey Road\"?",
+   "answers": [
+    "The Rolling Stones",
+    "The Who",
+    "The Beatles",
+    "Pink Floyd"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-mu-2",
+   "level": "hard",
+   "category": "music",
+   "q": "How many symphonies did Beethoven complete?",
+   "answers": [
+    "9",
+    "5",
+    "7",
+    "12"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-mu-3",
+   "level": "hard",
+   "category": "music",
+   "q": "Which singer was known as the \"Queen of Soul\"?",
+   "answers": [
+    "Diana Ross",
+    "Aretha Franklin",
+    "Whitney Houston",
+    "Tina Turner"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-mu-4",
+   "level": "hard",
+   "category": "music",
+   "q": "Which Italian music term means to play loudly?",
+   "answers": [
+    "Piano",
+    "Largo",
+    "Lento",
+    "Forte"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-mu-5",
+   "level": "hard",
+   "category": "music",
+   "q": "What is the name of Elvis Presley's home in Memphis?",
+   "answers": [
+    "Neverland",
+    "Paisley Park",
+    "Graceland",
+    "Sun Studio"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-sc-1",
+   "level": "hard",
+   "category": "science",
+   "q": "What is the chemical symbol for gold?",
+   "answers": [
+    "Au",
+    "Ag",
+    "Gd",
+    "Go"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-sc-2",
+   "level": "hard",
+   "category": "science",
+   "q": "Which mineral is the hardest on the Mohs scale?",
+   "answers": [
+    "Quartz",
+    "Diamond",
+    "Topaz",
+    "Corundum"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-sc-3",
+   "level": "hard",
+   "category": "science",
+   "q": "About how long does sunlight take to reach Earth?",
+   "answers": [
+    "8 seconds",
+    "8 hours",
+    "8 days",
+    "8 minutes"
+   ],
+   "correct": 3,
+   "note": "About 8 minutes and 20 seconds."
+  },
+  {
+   "id": "a-sc-4",
+   "level": "hard",
+   "category": "science",
+   "q": "What is the most common gas in Earth's atmosphere?",
+   "answers": [
+    "Oxygen",
+    "Carbon dioxide",
+    "Nitrogen",
+    "Argon"
+   ],
+   "correct": 2,
+   "note": "About 78% nitrogen."
+  },
+  {
+   "id": "a-sc-5",
+   "level": "hard",
+   "category": "science",
+   "q": "Who developed the theory of general relativity?",
+   "answers": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Niels Bohr",
+    "Stephen Hawking"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-ho-1",
+   "level": "hard",
+   "category": "holidays",
+   "q": "In 1863, which president proclaimed a national day of Thanksgiving for the last Thursday of November?",
+   "answers": [
+    "George Washington",
+    "Abraham Lincoln",
+    "Ulysses S. Grant",
+    "Andrew Johnson"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-ho-2",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Cinco de Mayo marks the Mexican army's 1862 victory at which battle?",
+   "answers": [
+    "The Alamo",
+    "Veracruz",
+    "Puebla",
+    "Mexico City"
+   ],
+   "correct": 2,
+   "note": "It is not Mexico's Independence Day (September 16)."
+  },
+  {
+   "id": "a-ho-3",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Which holiday is celebrated on March 17?",
+   "answers": [
+    "St. Patrick's Day",
+    "St. Valentine's Day",
+    "St. Andrew's Day",
+    "St. George's Day"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-ho-4",
+   "level": "hard",
+   "category": "holidays",
+   "q": "What does \"Feliz Navidad\" mean in English?",
+   "answers": [
+    "Happy New Year",
+    "Good night",
+    "Happy birthday",
+    "Merry Christmas"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-ho-5",
+   "level": "hard",
+   "category": "holidays",
+   "q": "The Christmas tree tradition as we know it is most often traced to which country?",
+   "answers": [
+    "England",
+    "Germany",
+    "Sweden",
+    "Italy"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-sp-1",
+   "level": "hard",
+   "category": "sports",
+   "q": "In golf, what is one stroke under par on a hole called?",
+   "answers": [
+    "Eagle",
+    "Bogey",
+    "Birdie",
+    "Albatross"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-sp-2",
+   "level": "hard",
+   "category": "sports",
+   "q": "During normal play, how many players does one ice hockey team have on the ice, including the goalie?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "11"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a-sp-3",
+   "level": "hard",
+   "category": "sports",
+   "q": "Which city hosted the 2016 Summer Olympics?",
+   "answers": [
+    "Rio de Janeiro",
+    "London",
+    "Tokyo",
+    "Beijing"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a-sp-4",
+   "level": "hard",
+   "category": "sports",
+   "q": "How long is a marathon?",
+   "answers": [
+    "13.1 miles",
+    "20 miles",
+    "30 miles",
+    "26.2 miles"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a-sp-5",
+   "level": "hard",
+   "category": "sports",
+   "q": "What is a perfect score in a single game of ten-pin bowling?",
+   "answers": [
+    "200",
+    "250",
+    "300",
+    "350"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a-sp-x",
+   "level": "hard",
+   "category": "sports",
+   "q": "Which country has won the most men's FIFA World Cups?",
+   "answers": [
+    "Germany",
+    "Brazil",
+    "Italy",
+    "Argentina"
+   ],
+   "correct": 1,
+   "verify": "Brazil had 5 titles before 2026. The 2026 World Cup result has not been checked, and a new winner could change or tie the count. Left out of play until checked."
+  },
+  {
+   "id": "r-an-1",
+   "level": "race",
+   "category": "animals",
+   "q": "Which is the biggest land animal?",
+   "answers": [
+    "Lion",
+    "Elephant",
+    "Cow",
+    "Dog"
+   ],
+   "pics": [
+    "lion",
+    "elephant",
+    "cow",
+    "dog"
+   ],
+   "correct": 1,
+   "note": "The African elephant."
+  },
+  {
+   "id": "r-an-2",
+   "level": "race",
+   "category": "animals",
+   "q": "Which animal can fly?",
+   "answers": [
+    "Pig",
+    "Cow",
+    "Bird",
+    "Fish"
+   ],
+   "pics": [
+    "pig",
+    "cow",
+    "bird",
+    "fish"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "r-an-3",
+   "level": "race",
+   "category": "animals",
+   "q": "Which animal makes honey?",
+   "answers": [
+    "Bee",
+    "Butterfly",
+    "Bird",
+    "Frog"
+   ],
+   "pics": [
+    "bee",
+    "butterfly",
+    "bird",
+    "frog"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "r-fd-1",
+   "level": "race",
+   "category": "food",
+   "q": "Which of these is a vegetable?",
+   "answers": [
+    "Apple",
+    "Banana",
+    "Grapes",
+    "Carrot"
+   ],
+   "pics": [
+    "apple",
+    "banana",
+    "grapes",
+    "carrot"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "r-fd-2",
+   "level": "race",
+   "category": "food",
+   "q": "Which fruit grows in bunches on a vine?",
+   "answers": [
+    "Grapes",
+    "Apple",
+    "Watermelon",
+    "Banana"
+   ],
+   "pics": [
+    "grapes",
+    "apple",
+    "watermelon",
+    "banana"
+   ],
+   "correct": 0,
+   "note": "Bananas grow in bunches too, but on a plant, not a vine."
+  },
+  {
+   "id": "r-sc-1",
+   "level": "race",
+   "category": "science",
+   "q": "Which one do we live on?",
+   "answers": [
+    "The Moon",
+    "The Sun",
+    "Earth",
+    "A star"
+   ],
+   "pics": [
+    "moon",
+    "sun",
+    "earth",
+    "star"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "r-sc-2",
+   "level": "race",
+   "category": "science",
+   "q": "Which shape has three sides?",
+   "answers": [
+    "Square",
+    "Triangle",
+    "Circle",
+    "Star"
+   ],
+   "pics": [
+    "square",
+    "triangle",
+    "circle",
+    "star"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "r-sc-3",
+   "level": "race",
+   "category": "science",
+   "q": "Which one gives us light during the day?",
+   "answers": [
+    "Moon",
+    "Cloud",
+    "Rainbow",
+    "Sun"
+   ],
+   "pics": [
+    "moon",
+    "cloud",
+    "rainbow",
+    "sun"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "r-mu-1",
+   "level": "race",
+   "category": "music",
+   "q": "Which instrument has black and white keys?",
+   "answers": [
+    "Drum",
+    "Guitar",
+    "Piano",
+    "Trumpet"
+   ],
+   "pics": [
+    "drum",
+    "guitar",
+    "piano",
+    "trumpet"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "r-ho-1",
+   "level": "race",
+   "category": "holidays",
+   "q": "Which holiday has jack-o'-lanterns?",
+   "answers": [
+    "Halloween",
+    "Christmas",
+    "Valentine's Day",
+    "Easter"
+   ],
+   "pics": [
+    "pumpkin",
+    "xmastree",
+    "heart",
+    "eggpaint"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "r-sp-1",
+   "level": "race",
+   "category": "sports",
+   "q": "Which ball is orange with black lines?",
+   "answers": [
+    "Soccer ball",
+    "Basketball",
+    "Baseball",
+    "Balloon"
+   ],
+   "pics": [
+    "soccer",
+    "basketball",
+    "baseball",
+    "balloon"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "r-ge-1",
+   "level": "race",
+   "category": "geography",
+   "q": "Which one is a mountain?",
+   "answers": [
+    "House",
+    "Water",
+    "Mountain",
+    "Cactus"
+   ],
+   "pics": [
+    "house",
+    "water",
+    "mountain",
+    "cactus"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "k2-ani-1",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal says \"oink\"?",
+   "answers": [
+    "Pig",
+    "Cow",
+    "Duck",
+    "Cat"
+   ],
+   "correct": 0,
+   "pics": [
+    "pig",
+    "cow",
+    "duck",
+    "cat"
+   ]
+  },
+  {
+   "id": "k2-ani-2",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal says \"meow\"?",
+   "answers": [
+    "Dog",
+    "Cat",
+    "Frog",
+    "Sheep"
+   ],
+   "correct": 1,
+   "pics": [
+    "dog",
+    "cat",
+    "frog",
+    "sheep"
+   ]
+  },
+  {
+   "id": "k2-ani-3",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal hops and says \"ribbit\"?",
+   "answers": [
+    "Lion",
+    "Cow",
+    "Frog",
+    "Bird"
+   ],
+   "correct": 2,
+   "pics": [
+    "lion",
+    "cow",
+    "frog",
+    "bird"
+   ]
+  },
+  {
+   "id": "k2-ani-4",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which animal has a big mane and a loud roar?",
+   "answers": [
+    "Sheep",
+    "Duck",
+    "Fish",
+    "Lion"
+   ],
+   "correct": 3,
+   "pics": [
+    "sheep",
+    "duck",
+    "fish",
+    "lion"
+   ]
+  },
+  {
+   "id": "k2-ani-5",
+   "level": "easy",
+   "category": "animals",
+   "q": "Which bird can't fly but is a great swimmer?",
+   "answers": [
+    "Penguin",
+    "Duck",
+    "Bee",
+    "Butterfly"
+   ],
+   "correct": 0,
+   "pics": [
+    "penguin",
+    "duck",
+    "bee",
+    "butterfly"
+   ]
+  },
+  {
+   "id": "k2-foo-1",
+   "level": "easy",
+   "category": "food",
+   "q": "Which fruit is red, crunchy and grows on trees?",
+   "answers": [
+    "Banana",
+    "Apple",
+    "Grapes",
+    "Watermelon"
+   ],
+   "correct": 1,
+   "pics": [
+    "banana",
+    "apple",
+    "grapes",
+    "watermelon"
+   ]
+  },
+  {
+   "id": "k2-foo-2",
+   "level": "easy",
+   "category": "food",
+   "q": "What do mice love to eat in cartoons?",
+   "answers": [
+    "Carrot",
+    "Honey",
+    "Cheese",
+    "Egg"
+   ],
+   "correct": 2,
+   "pics": [
+    "carrot",
+    "honey",
+    "cheese",
+    "egg"
+   ]
+  },
+  {
+   "id": "k2-foo-3",
+   "level": "easy",
+   "category": "food",
+   "q": "What do rabbits love to munch on?",
+   "answers": [
+    "Cheese",
+    "Egg",
+    "Milk",
+    "Carrot"
+   ],
+   "correct": 3,
+   "pics": [
+    "cheese",
+    "egg",
+    "milk",
+    "carrot"
+   ]
+  },
+  {
+   "id": "k2-geo-1",
+   "level": "easy",
+   "category": "geography",
+   "q": "Where do fish live?",
+   "answers": [
+    "Water",
+    "Tree",
+    "House",
+    "Cloud"
+   ],
+   "correct": 0,
+   "pics": [
+    "water",
+    "tree",
+    "house",
+    "cloud"
+   ]
+  },
+  {
+   "id": "k2-geo-2",
+   "level": "easy",
+   "category": "geography",
+   "q": "Which plant can grow very tall with a trunk and leaves?",
+   "answers": [
+    "Flower",
+    "Tree",
+    "Carrot",
+    "Grapes"
+   ],
+   "correct": 1,
+   "pics": [
+    "flower",
+    "tree",
+    "carrot",
+    "grapes"
+   ]
+  },
+  {
+   "id": "k2-sci-1",
+   "level": "easy",
+   "category": "science",
+   "q": "What can you see in the sky after rain when the sun comes out?",
+   "answers": [
+    "Moon",
+    "Star",
+    "Rainbow",
+    "Snowman"
+   ],
+   "correct": 2,
+   "pics": [
+    "moon",
+    "star",
+    "rainbow",
+    "snowman"
+   ]
+  },
+  {
+   "id": "k2-sci-2",
+   "level": "easy",
+   "category": "science",
+   "q": "What falls from the clouds when it is very cold?",
+   "answers": [
+    "Sun",
+    "Flower",
+    "Star",
+    "Snowflake"
+   ],
+   "correct": 3,
+   "pics": [
+    "sun",
+    "flower",
+    "star",
+    "snowflake"
+   ]
+  },
+  {
+   "id": "k2-sci-3",
+   "level": "easy",
+   "category": "science",
+   "q": "Which shape has four equal sides?",
+   "answers": [
+    "Square",
+    "Circle",
+    "Triangle",
+    "Heart"
+   ],
+   "correct": 0,
+   "pics": [
+    "square",
+    "circle",
+    "triangle",
+    "heart"
+   ]
+  },
+  {
+   "id": "k2-sci-4",
+   "level": "easy",
+   "category": "science",
+   "q": "Which shape is perfectly round?",
+   "answers": [
+    "Square",
+    "Circle",
+    "Triangle",
+    "Star"
+   ],
+   "correct": 1,
+   "pics": [
+    "square",
+    "circle",
+    "triangle",
+    "star"
+   ]
+  },
+  {
+   "id": "k2-hol-1",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do you build out of snow?",
+   "answers": [
+    "House",
+    "Car",
+    "Snowman",
+    "Tree"
+   ],
+   "correct": 2,
+   "pics": [
+    "house",
+    "car",
+    "snowman",
+    "tree"
+   ]
+  },
+  {
+   "id": "k2-hol-2",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do people give each other wrapped in paper on birthdays?",
+   "answers": [
+    "Egg",
+    "Drum",
+    "Cloud",
+    "Gift"
+   ],
+   "correct": 3,
+   "pics": [
+    "egg",
+    "drum",
+    "cloud",
+    "gift"
+   ]
+  },
+  {
+   "id": "k2-hol-3",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do kids decorate with bright colors at Easter?",
+   "answers": [
+    "Eggs",
+    "Pumpkins",
+    "Trees",
+    "Hearts"
+   ],
+   "correct": 0,
+   "pics": [
+    "eggpaint",
+    "pumpkin",
+    "xmastree",
+    "heart"
+   ]
+  },
+  {
+   "id": "k2-hol-4",
+   "level": "easy",
+   "category": "holidays",
+   "q": "What do you fill with air for a party?",
+   "answers": [
+    "Cheese",
+    "Balloon",
+    "Cactus",
+    "Drum"
+   ],
+   "correct": 1,
+   "pics": [
+    "cheese",
+    "balloon",
+    "cactus",
+    "drum"
+   ]
+  },
+  {
+   "id": "k2-mov-1",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Winnie the Pooh,\" what is Pooh's favorite food?",
+   "answers": [
+    "Cheese",
+    "Carrot",
+    "Honey",
+    "Apple"
+   ],
+   "correct": 2,
+   "pics": [
+    "cheese",
+    "carrot",
+    "honey",
+    "apple"
+   ]
+  },
+  {
+   "id": "k2-mov-2",
+   "level": "easy",
+   "category": "movies",
+   "q": "In \"Madagascar,\" what animal is Alex?",
+   "answers": [
+    "Elephant",
+    "Cow",
+    "Penguin",
+    "Lion"
+   ],
+   "correct": 3,
+   "pics": [
+    "elephant",
+    "cow",
+    "penguin",
+    "lion"
+   ]
+  },
+  {
+   "id": "k2-mus-1",
+   "level": "easy",
+   "category": "music",
+   "q": "Finish the song: \"Mary had a little...\"",
+   "answers": [
+    "Lamb",
+    "Pig",
+    "Cow",
+    "Duck"
+   ],
+   "correct": 0,
+   "pics": [
+    "sheep",
+    "pig",
+    "cow",
+    "duck"
+   ],
+   "note": "A lamb is a baby sheep."
+  },
+  {
+   "id": "k2-mus-2",
+   "level": "easy",
+   "category": "music",
+   "q": "Finish the song: \"Five little speckled...\"",
+   "answers": [
+    "Ducks",
+    "Frogs",
+    "Fish",
+    "Cats"
+   ],
+   "correct": 1,
+   "pics": [
+    "duck",
+    "frog",
+    "fish",
+    "cat"
+   ]
+  },
+  {
+   "id": "k2-spo-1",
+   "level": "easy",
+   "category": "sports",
+   "q": "Which ball is white with red stitches?",
+   "answers": [
+    "Basketball",
+    "Soccer ball",
+    "Baseball",
+    "Egg"
+   ],
+   "correct": 2,
+   "pics": [
+    "basketball",
+    "soccer",
+    "baseball",
+    "egg"
+   ]
+  },
+  {
+   "id": "k2-spo-2",
+   "level": "easy",
+   "category": "sports",
+   "q": "Which one zooms around a race track?",
+   "answers": [
+    "House",
+    "Tree",
+    "Cow",
+    "Car"
+   ],
+   "correct": 3,
+   "pics": [
+    "house",
+    "tree",
+    "cow",
+    "car"
+   ]
+  },
+  {
+   "id": "r2-foo-1",
+   "level": "race",
+   "category": "food",
+   "q": "Which one is a fruit?",
+   "answers": [
+    "Apple",
+    "Car",
+    "Drum",
+    "House"
+   ],
+   "correct": 0,
+   "pics": [
+    "apple",
+    "car",
+    "drum",
+    "house"
+   ]
+  },
+  {
+   "id": "r2-ani-1",
+   "level": "race",
+   "category": "animals",
+   "q": "Which animal barks?",
+   "answers": [
+    "Cat",
+    "Dog",
+    "Fish",
+    "Bee"
+   ],
+   "correct": 1,
+   "pics": [
+    "cat",
+    "dog",
+    "fish",
+    "bee"
+   ]
+  },
+  {
+   "id": "r2-spo-1",
+   "level": "race",
+   "category": "sports",
+   "q": "Which one has wheels?",
+   "answers": [
+    "Tree",
+    "Cloud",
+    "Car",
+    "Cheese"
+   ],
+   "correct": 2,
+   "pics": [
+    "tree",
+    "cloud",
+    "car",
+    "cheese"
+   ]
+  },
+  {
+   "id": "r2-sci-1",
+   "level": "race",
+   "category": "science",
+   "q": "Which one is cold?",
+   "answers": [
+    "Sun",
+    "Candle",
+    "Heart",
+    "Snowman"
+   ],
+   "correct": 3,
+   "pics": [
+    "sun",
+    "candle",
+    "heart",
+    "snowman"
+   ]
+  },
+  {
+   "id": "r2-hol-1",
+   "level": "race",
+   "category": "holidays",
+   "q": "Which one is a birthday present?",
+   "answers": [
+    "Gift",
+    "Cactus",
+    "Fish",
+    "Mountain"
+   ],
+   "correct": 0,
+   "pics": [
+    "gift",
+    "cactus",
+    "fish",
+    "mountain"
+   ]
+  },
+  {
+   "id": "r2-geo-1",
+   "level": "race",
+   "category": "geography",
+   "q": "Which one is wet?",
+   "answers": [
+    "Cactus",
+    "Water",
+    "Sun",
+    "Star"
+   ],
+   "correct": 1,
+   "pics": [
+    "cactus",
+    "water",
+    "sun",
+    "star"
+   ]
+  },
+  {
+   "id": "t2-ani-1",
+   "level": "medium",
+   "category": "animals",
+   "q": "How many legs does an insect have?",
+   "answers": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-ani-2",
+   "level": "medium",
+   "category": "animals",
+   "q": "What do you call an animal that eats only plants?",
+   "answers": [
+    "Carnivore",
+    "Omnivore",
+    "Herbivore",
+    "Predator"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-ani-3",
+   "level": "medium",
+   "category": "animals",
+   "q": "Which animal is famous for changing the color of its skin?",
+   "answers": [
+    "Iguana",
+    "Gecko",
+    "Salamander",
+    "Chameleon"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-ani-4",
+   "level": "medium",
+   "category": "animals",
+   "q": "What is a baby cow called?",
+   "answers": [
+    "Calf",
+    "Foal",
+    "Kid",
+    "Cub"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-ani-5",
+   "level": "medium",
+   "category": "animals",
+   "q": "What is the largest bird in the world?",
+   "answers": [
+    "Eagle",
+    "Ostrich",
+    "Emu",
+    "Albatross"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-foo-1",
+   "level": "medium",
+   "category": "food",
+   "q": "What is the main ingredient in an omelet?",
+   "answers": [
+    "Flour",
+    "Rice",
+    "Eggs",
+    "Cheese"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-foo-2",
+   "level": "medium",
+   "category": "food",
+   "q": "Which fruit wears its seeds on the outside?",
+   "answers": [
+    "Blueberry",
+    "Kiwi",
+    "Grape",
+    "Strawberry"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-foo-3",
+   "level": "medium",
+   "category": "food",
+   "q": "Sushi is a famous food from which country?",
+   "answers": [
+    "Japan",
+    "China",
+    "Thailand",
+    "Korea"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-foo-4",
+   "level": "medium",
+   "category": "food",
+   "q": "What is a dried grape called?",
+   "answers": [
+    "Prune",
+    "Raisin",
+    "Date",
+    "Fig"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-foo-5",
+   "level": "medium",
+   "category": "food",
+   "q": "Which vegetable can make your eyes water when you cut it?",
+   "answers": [
+    "Carrot",
+    "Celery",
+    "Onion",
+    "Potato"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-geo-1",
+   "level": "medium",
+   "category": "geography",
+   "q": "What is the capital of France?",
+   "answers": [
+    "Lyon",
+    "Nice",
+    "Marseille",
+    "Paris"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-geo-2",
+   "level": "medium",
+   "category": "geography",
+   "q": "Which country is the largest in the world by area?",
+   "answers": [
+    "Russia",
+    "Canada",
+    "China",
+    "United States"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-geo-3",
+   "level": "medium",
+   "category": "geography",
+   "q": "On which continent is Egypt?",
+   "answers": [
+    "Asia",
+    "Africa",
+    "Europe",
+    "South America"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-geo-4",
+   "level": "medium",
+   "category": "geography",
+   "q": "What is the largest U.S. state by area?",
+   "answers": [
+    "Texas",
+    "California",
+    "Alaska",
+    "Montana"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-geo-5",
+   "level": "medium",
+   "category": "geography",
+   "q": "Which river flows through London?",
+   "answers": [
+    "Seine",
+    "Danube",
+    "Rhine",
+    "Thames"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-hol-1",
+   "level": "medium",
+   "category": "holidays",
+   "q": "On what date is New Year's Day?",
+   "answers": [
+    "January 1",
+    "December 31",
+    "January 6",
+    "February 1"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-hol-2",
+   "level": "medium",
+   "category": "holidays",
+   "q": "Which plant do people kiss under at Christmas?",
+   "answers": [
+    "Holly",
+    "Mistletoe",
+    "Ivy",
+    "Poinsettia"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-hol-3",
+   "level": "medium",
+   "category": "holidays",
+   "q": "Which holiday is celebrated on February 14?",
+   "answers": [
+    "Presidents' Day",
+    "Groundhog Day",
+    "Valentine's Day",
+    "Mardi Gras"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-hol-4",
+   "level": "medium",
+   "category": "holidays",
+   "q": "What is the name of the famous groundhog in Punxsutawney, Pennsylvania?",
+   "answers": [
+    "Gus",
+    "Chuck",
+    "Frank",
+    "Phil"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-hol-5",
+   "level": "medium",
+   "category": "holidays",
+   "q": "What do people traditionally hang by the fireplace for Santa to fill?",
+   "answers": [
+    "Stockings",
+    "Mittens",
+    "Hats",
+    "Boots"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-mov-1",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"Frozen,\" what is the name of Anna's sister?",
+   "answers": [
+    "Ariel",
+    "Elsa",
+    "Belle",
+    "Moana"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-mov-2",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"The Lion King,\" who is Simba's father?",
+   "answers": [
+    "Scar",
+    "Rafiki",
+    "Mufasa",
+    "Zazu"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-mov-3",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"Finding Nemo,\" what kind of fish is Dory?",
+   "answers": [
+    "Clownfish",
+    "Goldfish",
+    "Pufferfish",
+    "Blue tang"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-mov-4",
+   "level": "medium",
+   "category": "movies",
+   "q": "In \"Monsters, Inc.,\" what is the name of the little girl?",
+   "answers": [
+    "Boo",
+    "Bea",
+    "Molly",
+    "Dot"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-mov-5",
+   "level": "medium",
+   "category": "movies",
+   "q": "What is the name of the cowboy toy in \"Toy Story\"?",
+   "answers": [
+    "Buzz",
+    "Woody",
+    "Rex",
+    "Hamm"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-mus-1",
+   "level": "medium",
+   "category": "music",
+   "q": "How many lines are on a standard music staff?",
+   "answers": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-mus-2",
+   "level": "medium",
+   "category": "music",
+   "q": "Which is the largest instrument in the violin family?",
+   "answers": [
+    "Violin",
+    "Viola",
+    "Cello",
+    "Double bass"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-mus-3",
+   "level": "medium",
+   "category": "music",
+   "q": "What do you call a group of people who sing together?",
+   "answers": [
+    "Choir",
+    "Band",
+    "Orchestra",
+    "Ensemble"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-mus-4",
+   "level": "medium",
+   "category": "music",
+   "q": "Which instrument has pipes and pedals and is often found in churches?",
+   "answers": [
+    "Harp",
+    "Organ",
+    "Accordion",
+    "Tuba"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-mus-5",
+   "level": "medium",
+   "category": "music",
+   "q": "What do you call the person who leads an orchestra?",
+   "answers": [
+    "Soloist",
+    "Composer",
+    "Conductor",
+    "Drummer"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-sci-1",
+   "level": "medium",
+   "category": "science",
+   "q": "What is H2O better known as?",
+   "answers": [
+    "Salt",
+    "Air",
+    "Sugar",
+    "Water"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-sci-2",
+   "level": "medium",
+   "category": "science",
+   "q": "What force keeps us on the ground?",
+   "answers": [
+    "Gravity",
+    "Magnetism",
+    "Friction",
+    "Wind"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-sci-3",
+   "level": "medium",
+   "category": "science",
+   "q": "How many planets are in our solar system?",
+   "answers": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-sci-4",
+   "level": "medium",
+   "category": "science",
+   "q": "What is the closest star to Earth?",
+   "answers": [
+    "Polaris",
+    "Sirius",
+    "The Sun",
+    "Alpha Centauri"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-sci-5",
+   "level": "medium",
+   "category": "science",
+   "q": "Which organ pumps blood around your body?",
+   "answers": [
+    "Lungs",
+    "Brain",
+    "Liver",
+    "Heart"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-spo-1",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many holes are on a standard golf course?",
+   "answers": [
+    "18",
+    "9",
+    "12",
+    "24"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "t2-spo-2",
+   "level": "medium",
+   "category": "sports",
+   "q": "In which sport would you do a slam dunk?",
+   "answers": [
+    "Volleyball",
+    "Basketball",
+    "Tennis",
+    "Baseball"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "t2-spo-3",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many rings are on the Olympic flag?",
+   "answers": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "t2-spo-4",
+   "level": "medium",
+   "category": "sports",
+   "q": "Which sport uses a shuttlecock?",
+   "answers": [
+    "Squash",
+    "Tennis",
+    "Ping-pong",
+    "Badminton"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "t2-spo-5",
+   "level": "medium",
+   "category": "sports",
+   "q": "How many players does one basketball team have on the court at a time?",
+   "answers": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-ani-1",
+   "level": "hard",
+   "category": "animals",
+   "q": "Which mammal lays eggs?",
+   "answers": [
+    "Beaver",
+    "Platypus",
+    "Bat",
+    "Otter"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-ani-2",
+   "level": "hard",
+   "category": "animals",
+   "q": "What type of animal is a Komodo dragon?",
+   "answers": [
+    "Snake",
+    "Crocodile",
+    "Lizard",
+    "Dinosaur"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-ani-3",
+   "level": "hard",
+   "category": "animals",
+   "q": "How many chambers does a cow's stomach have?",
+   "answers": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-ani-4",
+   "level": "hard",
+   "category": "animals",
+   "q": "What is the largest species of shark?",
+   "answers": [
+    "Whale shark",
+    "Great white",
+    "Hammerhead",
+    "Tiger shark"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-ani-5",
+   "level": "hard",
+   "category": "animals",
+   "q": "Which land mammal has the longest pregnancy, nearly two years?",
+   "answers": [
+    "Giraffe",
+    "Elephant",
+    "Rhinoceros",
+    "Hippo"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-foo-1",
+   "level": "hard",
+   "category": "food",
+   "q": "Which nut is used in traditional pesto Genovese?",
+   "answers": [
+    "Walnuts",
+    "Almonds",
+    "Pine nuts",
+    "Cashews"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-foo-2",
+   "level": "hard",
+   "category": "food",
+   "q": "What is traditional Japanese miso mainly made from?",
+   "answers": [
+    "Rice flour",
+    "Seaweed",
+    "Fish",
+    "Soybeans"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-foo-3",
+   "level": "hard",
+   "category": "food",
+   "q": "Which pasta's name means \"little ears\" in Italian?",
+   "answers": [
+    "Orecchiette",
+    "Farfalle",
+    "Fusilli",
+    "Penne"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-foo-4",
+   "level": "hard",
+   "category": "food",
+   "q": "Which country grows the most coffee in the world?",
+   "answers": [
+    "Colombia",
+    "Brazil",
+    "Vietnam",
+    "Ethiopia"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-foo-5",
+   "level": "hard",
+   "category": "food",
+   "q": "Which yellow spice gives many curries their color?",
+   "answers": [
+    "Paprika",
+    "Cumin",
+    "Turmeric",
+    "Saffron"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-geo-1",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the capital of New Zealand?",
+   "answers": [
+    "Auckland",
+    "Christchurch",
+    "Queenstown",
+    "Wellington"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-geo-2",
+   "level": "hard",
+   "category": "geography",
+   "q": "Which African country was once known as Abyssinia?",
+   "answers": [
+    "Ethiopia",
+    "Kenya",
+    "Sudan",
+    "Somalia"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-geo-3",
+   "level": "hard",
+   "category": "geography",
+   "q": "What is the highest mountain in North America?",
+   "answers": [
+    "Mount Whitney",
+    "Denali",
+    "Mount Rainier",
+    "Mount Logan"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-geo-4",
+   "level": "hard",
+   "category": "geography",
+   "q": "The Strait of Gibraltar separates Spain from which country?",
+   "answers": [
+    "Algeria",
+    "Portugal",
+    "Morocco",
+    "Tunisia"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-geo-5",
+   "level": "hard",
+   "category": "geography",
+   "q": "Which country has more natural lakes than any other?",
+   "answers": [
+    "Finland",
+    "Russia",
+    "United States",
+    "Canada"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-hol-1",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Diwali is known as the festival of what?",
+   "answers": [
+    "Lights",
+    "Colors",
+    "Harvest",
+    "Kites"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-hol-2",
+   "level": "hard",
+   "category": "holidays",
+   "q": "What is the day before Ash Wednesday, famous for parades in New Orleans, called?",
+   "answers": [
+    "Palm Sunday",
+    "Mardi Gras",
+    "Good Friday",
+    "Epiphany"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-hol-3",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Which holiday marks the end of the fasting month of Ramadan?",
+   "answers": [
+    "Eid al-Adha",
+    "Rosh Hashanah",
+    "Eid al-Fitr",
+    "Nowruz"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-hol-4",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Día de los Muertos (Day of the Dead) is mainly celebrated on which dates?",
+   "answers": [
+    "October 30-31",
+    "December 24-25",
+    "September 15-16",
+    "November 1-2"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-hol-5",
+   "level": "hard",
+   "category": "holidays",
+   "q": "Boxing Day, the day after Christmas, began in which country?",
+   "answers": [
+    "United Kingdom",
+    "Canada",
+    "Australia",
+    "Ireland"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-mov-1",
+   "level": "hard",
+   "category": "movies",
+   "q": "What was Walt Disney's first full-length animated movie (1937)?",
+   "answers": [
+    "Pinocchio",
+    "Snow White and the Seven Dwarfs",
+    "Cinderella",
+    "Bambi"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-mov-2",
+   "level": "hard",
+   "category": "movies",
+   "q": "In \"Back to the Future,\" how fast must the DeLorean go to travel in time?",
+   "answers": [
+    "66 mph",
+    "77 mph",
+    "88 mph",
+    "99 mph"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-mov-3",
+   "level": "hard",
+   "category": "movies",
+   "q": "Which movie won the first Academy Award for Best Animated Feature?",
+   "answers": [
+    "Toy Story",
+    "Monsters, Inc.",
+    "Spirited Away",
+    "Shrek"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-mov-4",
+   "level": "hard",
+   "category": "movies",
+   "q": "What is the name of the hidden African nation in \"Black Panther\"?",
+   "answers": [
+    "Wakanda",
+    "Zamunda",
+    "Genovia",
+    "Latveria"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-mov-5",
+   "level": "hard",
+   "category": "movies",
+   "q": "In \"Jurassic Park\" (1993), which dinosaurs hunt the kids in the kitchen?",
+   "answers": [
+    "T. rex",
+    "Velociraptors",
+    "Dilophosaurus",
+    "Triceratops"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-mus-1",
+   "level": "hard",
+   "category": "music",
+   "q": "How many strings does a standard violin have?",
+   "answers": [
+    "3",
+    "5",
+    "4",
+    "6"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-mus-2",
+   "level": "hard",
+   "category": "music",
+   "q": "Which composer wrote \"The Four Seasons\"?",
+   "answers": [
+    "Bach",
+    "Mozart",
+    "Handel",
+    "Vivaldi"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-mus-3",
+   "level": "hard",
+   "category": "music",
+   "q": "What does \"a cappella\" mean?",
+   "answers": [
+    "Singing without instruments",
+    "Singing very fast",
+    "Singing in a round",
+    "Singing very softly"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-mus-4",
+   "level": "hard",
+   "category": "music",
+   "q": "Reggae music comes from which country?",
+   "answers": [
+    "Cuba",
+    "Jamaica",
+    "Brazil",
+    "Trinidad"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-mus-5",
+   "level": "hard",
+   "category": "music",
+   "q": "In 4/4 time, how many beats does a whole note get?",
+   "answers": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-sci-1",
+   "level": "hard",
+   "category": "science",
+   "q": "What is the chemical symbol for iron?",
+   "answers": [
+    "Ir",
+    "In",
+    "I",
+    "Fe"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-sci-2",
+   "level": "hard",
+   "category": "science",
+   "q": "About how fast does light travel?",
+   "answers": [
+    "300,000 km per second",
+    "30,000 km per second",
+    "3,000 km per second",
+    "3 million km per second"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-sci-3",
+   "level": "hard",
+   "category": "science",
+   "q": "How many bones are in the adult human body?",
+   "answers": [
+    "186",
+    "206",
+    "226",
+    "256"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-sci-4",
+   "level": "hard",
+   "category": "science",
+   "q": "What is the most common element in the universe?",
+   "answers": [
+    "Oxygen",
+    "Helium",
+    "Hydrogen",
+    "Carbon"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-sci-5",
+   "level": "hard",
+   "category": "science",
+   "q": "Which blood type is known as the universal donor?",
+   "answers": [
+    "AB positive",
+    "A negative",
+    "B positive",
+    "O negative"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-spo-1",
+   "level": "hard",
+   "category": "sports",
+   "q": "How many players does a baseball team have on the field on defense?",
+   "answers": [
+    "9",
+    "8",
+    "10",
+    "11"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "a2-spo-2",
+   "level": "hard",
+   "category": "sports",
+   "q": "In which sport is the Stanley Cup awarded?",
+   "answers": [
+    "Football",
+    "Ice hockey",
+    "Basketball",
+    "Lacrosse"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "a2-spo-3",
+   "level": "hard",
+   "category": "sports",
+   "q": "How many minutes long is a regulation NBA game?",
+   "answers": [
+    "40",
+    "60",
+    "48",
+    "54"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "a2-spo-4",
+   "level": "hard",
+   "category": "sports",
+   "q": "In cricket, how many balls are in a standard over?",
+   "answers": [
+    "4",
+    "5",
+    "8",
+    "6"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "a2-spo-5",
+   "level": "hard",
+   "category": "sports",
+   "q": "What is the diameter of a basketball hoop, in inches?",
+   "answers": [
+    "18",
+    "16",
+    "20",
+    "24"
+   ],
+   "correct": 0
+  }
+ ]
+}

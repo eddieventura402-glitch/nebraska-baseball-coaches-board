@@ -1,0 +1,52 @@
+/* Builder 4: Putt Party + Puck Rush. Loaded only when one of these games starts (see js/games/extra.js). */
+.b4load{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;flex:1;min-height:200px;font-family:var(--display);font-size:22px;color:var(--txt2)}
+.b4load .spin{width:44px;height:44px;border-radius:50%;border:5px solid rgba(255,255,255,.15);border-top-color:var(--gold);animation:b4spin .8s linear infinite}
+@keyframes b4spin{to{transform:rotate(360deg)}}
+/* ---- Putt Party: phone ---- */
+.ghead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;margin:2px 0 6px}
+.gh-l{min-width:0}
+.gh-n{font-family:var(--display);font-size:30px;line-height:1;color:var(--gold)}
+.gh-n small{font-size:18px;color:var(--txt2);margin-left:2px}
+.gh-s{font-weight:900;font-size:13px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+.gh-r{text-align:right;flex:none}
+.gh-big{display:flex;align-items:baseline;gap:5px;justify-content:flex-end}
+.gh-big b{font-family:var(--display);font-weight:400;font-size:40px;line-height:1}
+.gh-big span{font-weight:900;font-size:12px;color:var(--txt2)}
+.gh-tot{font-weight:900;font-size:12px;color:var(--cyan-text);white-space:nowrap}
+.golfwrap{position:relative;flex:1;min-height:260px;border-radius:22px;overflow:hidden;background:rgba(5,2,20,.55);border:2px solid rgba(255,255,255,.14);touch-action:none;user-select:none;-webkit-user-select:none}
+.golfwrap.on{border-color:var(--gold)}
+.golfwrap canvas{position:absolute;inset:0;display:block}
+.ghint{position:absolute;left:0;right:0;bottom:16%;text-align:center;font-family:var(--display);font-size:19px;color:#fff;pointer-events:none;transition:opacity .3s;line-height:1.2;text-shadow:0 2px 0 rgba(0,0,0,.6)}
+.ghint small{display:block;font-family:var(--body);font-weight:900;font-size:13px;color:rgba(255,255,255,.75)}
+.ghint.gone{opacity:0}
+.gmini{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:5px;justify-content:center;flex-wrap:wrap;pointer-events:none}
+.gmini span{font-family:var(--display);font-size:13px;background:rgba(10,4,30,.72);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.gmini span.me{background:var(--gold);color:#2a1600}.gmini span.done{box-shadow:inset 0 0 0 2px #4ff08a}
+.gfoot{flex:none;display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.pmeter{display:flex;align-items:center;gap:8px}
+.pmeter span{font-family:var(--display);font-size:13px;color:var(--txt2);letter-spacing:.06em}
+.pbar{flex:1;height:16px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden;border:2px solid rgba(255,255,255,.14)}
+.pbar i{display:block;height:100%;width:0;background:#3ee36e;border-radius:999px;box-shadow:0 0 12px #3ee36e}
+.pbar i.mid{background:var(--gold);box-shadow:0 0 12px var(--gold)}.pbar i.hi{background:var(--red);box-shadow:0 0 12px var(--red)}
+.gstat{font-weight:900;font-size:14px;color:var(--txt2);text-align:center;min-height:20px}
+.stage.play .golfwrap .bcd.msg{font-size:30px}
+/* ---- Putt Party: TV ---- */
+.golfv .gcard{position:absolute;top:16px;left:16px;width:360px;background:rgba(10,4,30,.72);border:2px solid rgba(255,255,255,.14);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.gc-h{font-family:var(--display);font-size:26px;color:var(--gold);letter-spacing:.06em}.gc-h span{color:var(--txt2);font-size:20px}
+.gc-n{font-family:var(--display);font-size:40px;line-height:1.05}
+.gc-p{font-family:var(--display);font-size:28px;color:var(--cyan)}
+.gc-dots{display:flex;gap:8px;margin:4px 0}
+.gc-dots i{font-style:normal;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:18px;background:rgba(255,255,255,.08);color:var(--txt2)}
+.gc-dots i.done{background:rgba(62,227,110,.25);color:#9dffb0}.gc-dots i.cur{background:var(--gold);color:#2a1600}
+.gc-how{font-weight:800;font-size:17px;color:var(--txt3);line-height:1.3}.gc-how b{display:block;font-family:var(--display);font-weight:400;font-size:20px;color:#fff}
+.lbr .gst{font-family:var(--body);font-weight:900;font-size:15px;color:var(--txt2);min-width:30px;text-align:center}
+.lbr .gst.in{color:#4ff08a}.lbr .gst.in svg{width:20px;height:20px;vertical-align:-4px}.lbr .gst.out{color:#ff6b86;font-size:12px}
+.gintro{font-family:var(--display);font-size:96px;text-align:center;line-height:1;background:rgba(10,4,30,.82);padding:28px 56px;border-radius:32px;border:3px solid var(--gold);box-shadow:0 0 40px rgba(255,210,63,.4)}
+.gintro small{display:block;font-size:34px;color:var(--gold);letter-spacing:.1em;margin-bottom:10px}.gintro em{display:block;font-style:normal;font-size:44px;color:var(--cyan);margin-top:12px}
+.grecap{background:rgba(10,4,30,.88);padding:22px 34px;border-radius:28px;border:3px solid var(--cyan);min-width:560px}
+.grecap .lbl{margin-bottom:10px}
+.grecap .gr{display:flex;align-items:center;gap:16px;font-family:var(--display);font-size:30px;padding:4px 0}
+.grecap .gr .nm{flex:1}.grecap .gr b{font-weight:400;color:var(--gold);width:40px;text-align:right}.grecap .gr em{font-style:normal;font-size:22px;color:var(--cyan);width:200px}
+.away-t{color:#ff9aac}
+/* ---- Puck Rush ---- */
+.courthint.hk{bottom:12%}

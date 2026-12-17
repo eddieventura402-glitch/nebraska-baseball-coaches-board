@@ -1,0 +1,43 @@
+/* Sled Dash (phone + TV). Loaded on demand by js/sledplay.js. */
+.sledhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;margin-bottom:8px}
+.sledhead .who{min-width:0}
+.sledscore{display:flex;flex-direction:column;align-items:flex-end;flex:none}
+.sledscore .sl-top{display:flex;align-items:center;gap:8px}
+.sledscore b{font-family:var(--display);font-weight:400;font-size:40px;line-height:1;color:var(--gold);display:inline-block;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.sledscore b.bump{animation:bump .25s ease-out}
+.sledscore .sl-bot{display:flex;align-items:center;gap:8px;margin-top:2px}
+.sledscore .pts{font-weight:900;font-size:13px;color:var(--txt2)}
+.multb{font-family:var(--display);font-size:16px;padding:2px 9px;border-radius:999px;background:rgba(255,255,255,.08);color:var(--txt2);border:2px solid rgba(255,255,255,.14)}
+.multb.hot{background:linear-gradient(180deg,#ff7ad9,#c2189e);color:#fff;border-color:#ffd1f3;box-shadow:0 0 14px rgba(255,79,216,.6)}
+.sh-hearts{display:inline-flex;gap:3px;vertical-align:middle}
+.sh-hearts i{display:inline-flex;width:18px;height:18px}
+.sh-hearts svg{width:100%;height:100%;fill:rgba(255,255,255,.14)}
+.sh-hearts i.on svg{fill:#ff4d6d;filter:drop-shadow(0 0 4px rgba(255,77,109,.8))}
+.sledwrap{position:relative;flex:1;min-height:240px;border-radius:22px;overflow:hidden;border:2px solid rgba(255,255,255,.16);touch-action:none;user-select:none;-webkit-user-select:none}
+.sledwrap.mini{flex:0 0 31%;min-height:170px}
+.sledwrap canvas{position:absolute;inset:0;display:block}
+.sledtop{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:6px;justify-content:center;pointer-events:none;flex-wrap:wrap}
+.sledtop span{font-family:var(--display);font-size:13px;background:rgba(10,4,30,.7);padding:2px 9px;border-radius:999px;white-space:nowrap}
+.sledtop span.me{background:var(--gold);color:#2a1600}.sledtop span.out{opacity:.5;text-decoration:line-through}
+.minilbl{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-weight:900;font-size:12px;color:rgba(255,255,255,.7);pointer-events:none;text-shadow:0 1px 0 rgba(0,0,0,.6)}
+.steerpad{position:relative;flex:1;min-height:180px;margin-top:10px;border-radius:28px;border:3px solid var(--c);display:flex;align-items:center;justify-content:space-between;touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--c) 18%,transparent),rgba(255,255,255,.03) 38%,rgba(255,255,255,.03) 62%,color-mix(in srgb,var(--c) 18%,transparent));box-shadow:0 0 26px color-mix(in srgb,var(--c) 30%,transparent)}
+.steerpad.small{flex:none;min-height:132px}
+.steerpad::after{content:"";position:absolute;left:50%;top:14%;bottom:14%;width:2px;background:rgba(255,255,255,.12);pointer-events:none}
+.steerpad .arr{width:22%;height:100%;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:background .1s}
+.steerpad .arr svg{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.steerpad.L .arr.l,.steerpad.R .arr.r{background:color-mix(in srgb,var(--c) 40%,transparent)}
+.steerpad.L .arr.l svg,.steerpad.R .arr.r svg{opacity:1;filter:drop-shadow(0 0 8px #fff)}
+.sp-mid{flex:1;text-align:center;pointer-events:none;padding:0 4px;z-index:1}
+.sp-big{font-family:var(--display);font-size:30px;line-height:1}
+.steerpad.small .sp-big{font-size:24px}
+.sp-sub{font-weight:900;font-size:13px;color:var(--txt2);margin-top:6px}
+.steerpad.small .sp-sub{font-size:12px;margin-top:3px}
+.steerpad .knob{position:absolute;left:50%;bottom:12px;width:54px;height:14px;transform:translateX(-50%);border-radius:7px;background:var(--gold);box-shadow:0 0 16px rgba(255,210,63,.75);pointer-events:none;transition:left .05s}
+.steerpad.dead{border-color:rgba(255,255,255,.2);box-shadow:none;filter:saturate(.3)}
+.stage.play.sled.nt .sledhead{margin-bottom:6px}
+/* TV */
+.sledtv .lboard{width:380px}
+.sledtv .lbr .lbn{display:flex;flex-direction:column;line-height:1.05}
+.sledtv .lbr .sh-hearts i{width:16px;height:16px}
+.sledtv .hint2 b{font-weight:900}.sledtv .hint2 b.o{color:#ffb020}.sledtv .hint2 b.m{color:#ff7ad9}.sledtv .hint2 b.c{color:#9fe9ff}.sledtv .hint2 b.g{color:var(--gold)}

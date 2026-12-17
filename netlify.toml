@@ -1,0 +1,25 @@
+# GAME NIGHT on Netlify: a static site plus one small function (netlify/functions/board.mjs) for the public room
+# list and the "games played today" / "rooms open" counters. Deploy from GitHub or with the Netlify CLI
+# (drag-and-drop deploys skip functions; the games still work, just without the room list and counters).
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Fonts never change: cache them for a year. Vendor libraries: a week. App files (html/js/css/json) use
+# Netlify's default (always revalidated), so a new deploy shows up right away.
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+[[headers]]
+  for = "/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
