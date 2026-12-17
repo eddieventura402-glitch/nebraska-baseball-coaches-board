@@ -9,6 +9,7 @@ export const PT = {
   dist: [5, 6, 7, 8, 9, 9.6, 10.2], wind: [0, 0.6, 0.9, 1.2, 1.4, 1.6, 1.8],
   pts: { in: 100, swish: 150, rim: 75, streak: 25 }, goldMul: 2, fireAt: 3,
   move: { amp: 0.75, speed: 1.15 }, // later rounds: the can slides side to side (sin wave)
+  powSpread: 4.2, // metres the ball lands long/short per unit of power off the sweet spot (sweet zone about +-0.08)
 };
 export function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 
@@ -19,6 +20,8 @@ export function launch(aim, d) {
   const yaw = Math.max(-PT.maxAim, Math.min(PT.maxAim, aim)); const t = flightTime(d);
   return { vx: Math.tan(yaw) * d / t, vy: (PT.rimH - PT.h0 + 0.5 * PT.g * t * t) / t, vz: d / t };
 }
+// Flick power (0..1) that lands right at a can this far away: farther cans need a harder flick.
+export const powNeeded = (z) => Math.max(0.2, Math.min(0.85, 0.3 + 0.5 * (z - 5) / 5.2));
 export const canXAt = (can, t) => can.x + (can.amp ? can.amp * Math.sin(can.speed * t) : 0); // t = seconds since the round started
 export function posAt(th, t) { return { x: th.vx * t + 0.5 * th.ax * t * t, y: PT.h0 + th.vy * t - 0.5 * PT.g * t * t, z: th.vz * t }; }
 const timeToY = (vy, y) => { const d = vy * vy + 2 * PT.g * (PT.h0 - y); return d < 0 ? null : (vy + Math.sqrt(d)) / PT.g; };
@@ -33,19 +36,21 @@ export class PaperTossSim {
   }
   layout() { return { rounds: this.total, throws: PT.throws }; }
   setConnected(m) { this.conn = m || {}; }
-  // m = { aim: flick angle in radians, 0 = straight ahead, negative = left }
+  // m = { aim: flick angle in radians (0 = straight, negative = left), pow: flick strength 0..1 }
   setInput(pid, m) {
     const p = this.ps.find(q => q.id === pid); if (!p || this.ph !== 'toss' || !m || p.left <= 0 || p.busy > this.t) return;
     const aim = Number(m.aim); if (!isFinite(aim)) return;
+    const need = powNeeded(this.can.z); const pw = m.pow == null || !isFinite(Number(m.pow)) ? need : Math.max(0, Math.min(1, Number(m.pow)));
+    const zLand = Math.max(1.2, Math.min(14, this.can.z + (pw - need) * PT.powSpread)); // too soft lands short, too hard goes long
     const gold = p.left === 1, fire = p.streak >= PT.fireAt;
-    const th = { ...launch(aim, this.can.z), ax: this.wind }; p.left--; p.tries++;
+    const th = { ...launch(aim, zLand), ax: this.wind }; p.left--; p.tries++;
     const t1 = timeToY(th.vy, PT.rimH); const at = posAt(th, t1); const cx = canXAt(this.can, this.t - this.roundT0 + t1); const r = Math.hypot(at.x - cx, at.z - this.can.z);
     let res = 'miss', tEnd;
     if (r < PT.rSwish) res = 'swish'; else if (r < PT.rIn) res = 'in'; else if (r < PT.rRim) res = this.r() < 0.45 ? 'rimin' : 'rimout';
     if (res === 'miss') tEnd = timeToY(th.vy, 0.06); else tEnd = t1 + (res === 'rimout' ? 0.55 : 0.35);
     const id = ++this.n; p.busy = this.t + Math.min(tEnd, 1.2); // one ball in the air at a time per player (a quick re-throw is fine)
     this.pending.push({ id, pid, res, at: this.t + tEnd, r, gold });
-    this.events.push({ e: 'toss', id, pid, th: [+th.vx.toFixed(3), +th.vy.toFixed(3), +th.vz.toFixed(3), +th.ax.toFixed(3)], t1: +t1.toFixed(3), tEnd: +tEnd.toFixed(3), res, can: [+cx.toFixed(3), this.can.z], gold, fire });
+    this.events.push({ e: 'toss', id, pid, th: [+th.vx.toFixed(3), +th.vy.toFixed(3), +th.vz.toFixed(3), +th.ax.toFixed(3)], t1: +t1.toFixed(3), tEnd: +tEnd.toFixed(3), res, can: [+cx.toFixed(3), this.can.z], gold, fire, pw: +(pw - need).toFixed(2) });
   }
   _score(q) {
     const p = this.ps.find(x => x.id === q.pid); if (!p) return; const made = q.res !== 'miss' && q.res !== 'rimout';

@@ -3,7 +3,7 @@
 import { avatar, esc } from './art.js';
 import { sfx } from './sfx.js';
 import { gameName } from './engine.js';
-import { PT, posAt, canXAt } from './games/papertoss.js';
+import { PT, posAt, canXAt, powNeeded } from './games/papertoss.js';
 
 const css = new Promise((res) => { if (document.querySelector('link[data-minis]')) return res(); const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/css/minis.css'; l.dataset.minis = '1'; l.onload = l.onerror = () => res(); document.head.appendChild(l); });
 export const ready = css;
@@ -158,7 +158,7 @@ export function mountPaperTossPhone(root, { send, getState, top }) {
   root.innerHTML = '<div class="bg"></div><div class="stage play ptph' + (playing ? '' : ' watch') + '">' + top
     + '<div class="qdhud"><div class="who">' + avatar(meP(), 40, { teamRing: play.mode === 'teams' }) + '<div><div class="sc" data-sc>0 pts</div><div class="sub" data-rd>Get ready</div></div></div><div class="ptleft" data-left></div></div>'
     + '<div class="ptview"><canvas data-cv></canvas><div class="ptwind" data-wind></div></div>'
-    + '<div class="ptpad" data-pad><svg class="ptaim" data-aim viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="100" x2="50" y2="100" /></svg><div class="ptres" data-res></div><div class="ptball" data-ball></div><div class="pthint" data-hint>Flick up toward the can</div></div></div>';
+    + '<div class="ptpad" data-pad><svg class="ptaim" data-aim viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="100" x2="50" y2="100" /></svg><div class="ptres" data-res></div><div class="ptpow" data-pow><div class="bar"><i class="zone"></i><i class="mark"></i></div><span></span></div><div class="ptball" data-ball></div><div class="pthint" data-hint>Flick up toward the can</div></div></div>';
   const cv = root.querySelector('[data-cv]'), pad = root.querySelector('[data-pad]'), hint = root.querySelector('[data-hint]'), aimLine = root.querySelector('[data-aim] line'), ballEl = root.querySelector('[data-ball]'), resEl = root.querySelector('[data-res]'); const sc = makeScene(cv);
   const L = { ph: 'countdown', left: 0, r: 0, wind: 0, c: 3, streak: 0, moving: false }; let raf = 0, dead = false, resT = 0;
   const ro = new ResizeObserver(() => sc.size()); ro.observe(cv);
@@ -170,25 +170,38 @@ export function mountPaperTossPhone(root, { send, getState, top }) {
     const can = playing && L.ph === 'toss' && L.left > 0;
     pad.classList.toggle('off', !can); ballEl.classList.toggle('gold', can && L.left === 1); ballEl.classList.toggle('fire', can && L.streak >= PT.fireAt);
     hint.textContent = !playing ? 'Watching this one' : L.ph === 'countdown' ? 'Get ready... ' + Math.max(1, L.c)
-      : L.ph === 'toss' ? (L.left <= 0 ? 'Out of paper! Watch the others' : L.left === 1 ? 'GOLDEN paper: double points!' : L.streak >= PT.fireAt ? 'You\'re on fire! Keep it going' : L.wind ? 'Aim ' + (L.wind > 0 ? 'left' : 'right') + ' of the can: the wind pushes it' : 'Flick up toward the can')
+      : L.ph === 'toss' ? (L.left <= 0 ? 'Out of paper! Watch the others' : L.left === 1 ? 'GOLDEN paper: double points!' : L.streak >= PT.fireAt ? 'You\'re on fire! Keep it going' : L.wind ? 'Aim ' + (L.wind > 0 ? 'left' : 'right') + ' of the can: the wind pushes it' : L.r <= 1 ? 'Flick up: harder = farther' : 'Farther can = flick harder')
       : L.ph === 'reveal' ? 'Next round coming...' : '';
   }
   // flick: direction from where the finger went down to where it let go
-  let start = null;
-  pad.addEventListener('pointerdown', (e) => { if (pad.classList.contains('off')) return; start = { x: e.clientX, y: e.clientY }; pad.setPointerCapture?.(e.pointerId); });
-  pad.addEventListener('pointermove', (e) => { if (!start) return; const r = pad.getBoundingClientRect(); const dx = e.clientX - start.x, dy = e.clientY - start.y;
+  // power = how fast the finger is moving when it lets go (pad heights per second over the last ~90 ms)
+  let start = null, trail = []; const myPw = {};
+  const powEl = root.querySelector('[data-pow]'); let powT = 0, lastPow = null;
+  function showPow(p, need, verdict) {
+    const z = powEl.querySelector('.zone'), m = powEl.querySelector('.mark');
+    z.style.left = Math.max(0, (need - 0.09) * 100) + '%'; z.style.width = '18%'; m.style.left = (Math.max(0, Math.min(1, p)) * 100) + '%';
+    powEl.querySelector('span').textContent = verdict; powEl.className = 'ptpow show ' + (verdict === 'Good power' ? 'ok' : 'off');
+    clearTimeout(powT); powT = setTimeout(() => { powEl.className = 'ptpow'; }, 2200);
+  }
+  pad.addEventListener('pointerdown', (e) => { if (pad.classList.contains('off')) return; start = { x: e.clientX, y: e.clientY }; trail = [{ t: performance.now(), x: e.clientX, y: e.clientY }]; pad.setPointerCapture?.(e.pointerId); });
+  pad.addEventListener('pointermove', (e) => { if (!start) return; trail.push({ t: performance.now(), x: e.clientX, y: e.clientY }); if (trail.length > 12) trail.shift(); const r = pad.getBoundingClientRect(); const dx = e.clientX - start.x, dy = e.clientY - start.y;
     aimLine.setAttribute('x2', 50 + (dx / r.width) * 100); aimLine.setAttribute('y2', 100 + (dy / r.height) * 100); });
   pad.addEventListener('pointerup', (e) => {
     if (!start) return; const dx = e.clientX - start.x, dy = e.clientY - start.y; start = null; aimLine.setAttribute('x2', 50); aimLine.setAttribute('y2', 100);
     if (dy > -40) { hint.textContent = 'Flick UP toward the can'; return; }
-    const aim = Math.atan2(dx, -dy); send({ t: 'in', aim: +aim.toFixed(4) }); buzz(15); pad.classList.remove('tossed'); void pad.offsetWidth; pad.classList.add('tossed');
+    const now = performance.now(); trail.push({ t: now, x: e.clientX, y: e.clientY });
+    const a = trail.find(q => now - q.t <= 110) || trail[0]; const dt = Math.max(16, now - a.t); const h = pad.getBoundingClientRect().height || 300;
+    const v = Math.max(0, (a.y - e.clientY) / dt * 1000 / h); // pad heights per second, upward
+    const pow = Math.max(0, Math.min(1, (v - 1) / 7));
+    lastPow = pow; const aim = Math.atan2(dx, -dy); send({ t: 'in', aim: +aim.toFixed(4), pow: +pow.toFixed(3) }); buzz(15); pad.classList.remove('tossed'); void pad.offsetWidth; pad.classList.add('tossed');
   });
   pad.addEventListener('pointercancel', () => { start = null; });
   function onRt(m) {
     if (m.id !== play.id) return; const d = m.d; const w = Object.fromEntries(st.players.map(q => [q.id, q]));
     for (const e of m.ev || []) {
-      if (e.e === 'toss') sc.add(e, w[e.pid]?.color || '#ff4f9a', e.pid === me);
+      if (e.e === 'toss') { sc.add(e, w[e.pid]?.color || '#ff4f9a', e.pid === me); if (e.pid === me) myPw[e.id] = e.pw; }
       else if (e.e === 'land') { sc.land(e, '', e.pid !== me);
+        const pw = myPw[e.id]; if (e.pid === me && pw != null && lastPow != null) showPow(lastPow, lastPow - pw, pw < -0.09 ? 'Too soft' : pw > 0.09 ? 'Too hard' : 'Good power');
         if (e.pid === me) { if (e.pts > 0) { buzz([20, 40, 20]); (e.res === 'swish' ? sfx.correct : sfx.ding)(); result((e.gold ? 'GOLD ' : '') + SAY[e.res] + ' +' + e.pts, true); } else { sfx.close(); result(SAY[e.res], false); } } }
       else if (e.e === 'round') { sc.set(e.can, e.wind, 0); }
     }
