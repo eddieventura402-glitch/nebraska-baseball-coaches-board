@@ -46,6 +46,35 @@ export const HOLES = [
   H('Bank Shot', 'hard', 3, rect(90, 70, 510, 950), [180, 880], [180, 170], { walls: [[90, 520, 400, 520]], sand: [[300, 300, 48]], bumpers: [[460, 700, 22]] }),
   H('Windmill Island', 'hard', 3, rect(100, 70, 500, 950), [300, 880], [300, 170], { walls: [[100, 400, 240, 400], [360, 400, 500, 400]], spin: [[300, 400, 72, 1.7, 3]], water: [[100, 470, 240, 570], [360, 470, 500, 570]] }),
 ];
+// ---------- Harder pass (Dec 2026): no free holes. ----------
+// Cup guards: three short walls around the cup, one side open (usually away from the tee), so you have to bank or
+// go around instead of firing straight in. Tunnels drop you somewhere useful, but never with a free putt.
+function guard(cx, cy, open, r = 46) {
+  const w = { up: [cx - r, cy - r, cx + r, cy - r], down: [cx - r, cy + r, cx + r, cy + r], left: [cx - r, cy - r, cx - r, cy + r], right: [cx + r, cy - r, cx + r, cy + r] };
+  return Object.entries(w).filter(([k]) => k !== open).map(([, v]) => v);
+}
+const HARDER = {
+  'Launch Lane':      { par: 3, walls: guard(300, 190, 'left'), bumpers: [[300, 520, 40], [200, 300, 20]] },
+  'Straight Shot':    { par: 3, walls: guard(300, 200, 'right'), bumpers: [[300, 330, 22]] },
+  'Easy Hill':        { par: 3, walls: guard(300, 185, 'left') },
+  'Split Lane':       { par: 3, bumpers: [[300, 270, 24], [190, 330, 18], [410, 330, 18]], sand: [[300, 380, 34]] },
+  'Pebble Path':      { par: 3, walls: guard(300, 180, 'right'), bumpers: [[220, 410, 22], [380, 410, 22], [300, 570, 22], [300, 300, 22]] },
+  'Shortcut Tunnel':  { par: 3, portal: [[175, 560, 140, 260]], walls: guard(430, 200, 'left'), bumpers: [[320, 222, 24]], sand: [[175, 300, 40], [300, 285, 34]] },
+  'Little Windmill':  { par: 3, spin: [[300, 470, 115, 2.1, 3]], walls: guard(300, 180, 'left') },
+  'Dogleg Drift':     { walls: guard(440, 185, 'up', 44), bumpers: [[185, 560, 26], [350, 170, 22]] },
+  'Bumper Garden':    { walls: [[90, 230, 170, 150], [430, 150, 510, 230], ...guard(300, 150, 'left', 44)] },
+  'Moat Bridge':      { walls: [[160, 250, 245, 300], [440, 250, 355, 300], ...guard(300, 165, 'right', 44)] },
+  'Side Slope':       { walls: guard(400, 165, 'left', 44) },
+  'Twin Tunnels':     { portal: [[180, 640, 130, 300], [420, 640, 470, 300]], spin: [[300, 250, 78, 2.3, 3]], walls: guard(300, 165, 'up', 44).filter((_, i) => i !== 0) },
+  'Pinball':          { bumpers: [[200, 300, 28], [330, 250, 28], [260, 440, 28], [400, 400, 28], [180, 600, 26], [420, 620, 26], [450, 255, 22]], walls: guard(450, 170, 'left', 44) },
+  'Slider Gate':      { walls: guard(300, 160, 'right', 44) },
+  'Island Green':     { par: 4, bumpers: [[300, 330, 26]], walls: guard(300, 230, 'up') },
+  'Volcano':          { par: 4, walls: guard(300, 300, 'up', 48) },
+  'Bank Shot':        { par: 4, walls: [[90, 520, 400, 520], ...guard(180, 170, 'right', 44)], bumpers: [[460, 700, 22], [300, 170, 20]] },
+};
+for (const h of HOLES) { const x = HARDER[h.name]; if (!x) continue;
+  for (const k of ['walls', 'bumpers', 'sand', 'spin', 'portal']) if (x[k]) h[k] = (k === 'walls' && !['Bumper Garden', 'Moat Bridge', 'Bank Shot'].includes(h.name)) ? [...(h[k] || []), ...x[k]] : x[k];
+  if (x.par) h.par = x.par; }
 // Hole helper: anything not given is empty. New obstacle types (beyond the originals):
 //   spin: windmill [cx, cy, bladeLength, speed rad/s (minus = other way), blades]
 //   portal: tunnel [inX, inY, outX, outY] (one way, keeps the ball's speed)
