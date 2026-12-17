@@ -33,7 +33,8 @@ function purge(page) {
   for (const [cid, l] of links) if (l.a === page || l.b === page) { links.delete(cid); deliver(l.a === page ? l.b : l.a, { kind: 'close', cid }); }
 }
 export async function installFakePeer(ctx) {
-  if (!process.env.INTRO) await ctx.addInitScript(() => { try { localStorage.setItem('gn-intro-join', '1'); localStorage.setItem('gn-intro-host', '1'); } catch {} }); // tests skip the first-run walkthrough unless INTRO=1
+  if (!process.env.INTRO) await ctx.addInitScript(() => { try { localStorage.setItem('gn-intro-join', '1'); localStorage.setItem('gn-intro-host', '1'); } catch {} });
+  if (!process.env.OPENING) await ctx.addInitScript(() => { try { localStorage.setItem('gn-nointro', '1'); } catch {} }); // tests skip the opening animation unless OPENING=1 // tests skip the first-run walkthrough unless INTRO=1
   await ctx.route('**/vendor/peerjs.min.js', r => r.fulfill({ status: 200, contentType: 'text/javascript', body: PAGE_SCRIPT }));
   await ctx.exposeBinding('__fpRegister', ({ page }, id) => { if ((held.get(id) || 0) > Date.now()) return false; const cur = registry.get(id); if (cur && !cur.isClosed() && cur !== page) return false; registry.set(id, page); return true; });
   await ctx.exposeBinding('__fpUnregister', ({ page }, id) => { if (registry.get(id) === page) { registry.delete(id); held.delete(id); } });
